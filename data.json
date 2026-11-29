@@ -1,365 +1,5 @@
 [
     {
-        "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes into Proxies",
-        "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-        "timestamp": "2026-11-03T16:28:12.197989",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Ceph in Linux 7.4 Adds Global Mount Option for Lazy I/O",
-        "url": "https://www.phoronix.com/news/Linux-7.4-Ceph",
-        "timestamp": "2026-11-03T16:28:12.198017",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Ask HN: Will cheap high-quality AI end this December?",
-        "url": "https://news.ycombinator.com/item?id=50353859",
-        "timestamp": "2026-11-03T16:28:12.198031",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Why We're Moving the PowerSync Service from FSL to Apache 2.0",
-        "url": "https://powersync.com/blog/moving-the-powersync-service-to-apache",
-        "timestamp": "2026-11-03T16:28:12.198045",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Trying to Cure My Cystic Fibrosis",
-        "url": "https://press.asimov.com/articles/cystic-fibrosis",
-        "timestamp": "2026-11-03T16:28:12.198059",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Binance hackers used fake job interview to breach PC before $6.3B attack",
-        "url": "https://www.reuters.com/world/binance-says-hackers-used-fake-job-interview-compromise-computer-before-63-2026-11-03/",
-        "timestamp": "2026-11-03T16:28:12.198073",
-        "source": "Hacker News"
-    },
-    {
-        "title": "How governments worldwide are shaping what AI can say about politics",
-        "url": "https://theconversation.com/how-governments-worldwide-are-shaping-what-ai-can-say-about-politics-294097",
-        "timestamp": "2026-11-03T16:28:12.198087",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The History of Djgpp",
-        "url": "https://www.delorie.com/djgpp/history.html",
-        "timestamp": "2026-11-03T16:28:12.198101",
-        "source": "Hacker News"
-    },
-    {
-        "title": "LLMs running locally on a C64, PS2, Wii, ESP32 and other unlikely hardware",
-        "url": "https://github.com/emrehangorgec/awesome-llm-on-anything",
-        "timestamp": "2026-11-03T16:28:12.198114",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Dog a Fake Hero.; Pushes Children into the Seine to Rescue Them",
-        "url": "https://www.nytimes.com/1908/02/02/archives/dog-a-fake-hero-pushes-children-into-the-seine-to-rescue-them-and.html",
-        "timestamp": "2026-11-03T16:28:12.198128",
-        "source": "Hacker News"
-    },
-    {
-        "title": "What my nothing phone does in the background",
-        "url": "https://www.animesh.us/blog/nothing-os-background?embed=1",
-        "timestamp": "2026-11-03T16:28:12.198142",
-        "source": "Hacker News"
-    },
-    {
-        "title": "An Introduction to Bε-Trees and Write-Optimization",
-        "url": "https://www.usenix.org/publications/login/oct15/bender",
-        "timestamp": "2026-11-03T16:28:12.198156",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Use it, or lose it 🧠",
-        "url": "https://dev.to/fm/use-it-or-lose-it-42l",
-        "timestamp": "2026-11-02T22:11:07Z",
-        "source": "Dev.to"
-    },
-    {
-        "title": "I Built a Visual System Design Reference — Switch Any Architecture Between AWS, Azure, GCP & Open Source",
-        "url": "https://dev.to/amananandrai/i-built-a-visual-system-design-reference-switch-any-architecture-between-aws-azure-gcp-open-55og",
-        "timestamp": "2026-11-02T20:40:43Z",
-        "source": "Dev.to"
-    },
-    {
-        "title": "My reflections on raising a daughter in the age of AI",
-        "url": "https://dev.to/p0rt/i-use-ai-what-should-i-teach-my-daughter-3efp",
-        "timestamp": "2026-11-01T12:17:36Z",
-        "source": "Dev.to"
-    },
-    {
-        "title": "Synter Canvas",
-        "url": "https://www.producthunt.com/products/synter-canvas",
-        "timestamp": "2026-10-20T10:07:34-07:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "IQ",
-        "url": "https://www.producthunt.com/products/iq-code",
-        "timestamp": "2026-10-27T16:21:31-07:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Beamfy",
-        "url": "https://www.producthunt.com/products/beamfy",
-        "timestamp": "2026-10-28T13:55:52-07:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Peji",
-        "url": "https://www.producthunt.com/products/peji",
-        "timestamp": "2026-11-01T14:31:50-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "nana",
-        "url": "https://www.producthunt.com/products/nana-2",
-        "timestamp": "2026-11-02T16:12:59-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "kwant",
-        "url": "https://www.producthunt.com/products/kwant",
-        "timestamp": "2026-10-30T15:10:47-07:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Remote Gaze",
-        "url": "https://www.producthunt.com/products/remote-gaze",
-        "timestamp": "2026-11-01T21:11:35-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "BRCKS Chat",
-        "url": "https://www.producthunt.com/products/brcks",
-        "timestamp": "2026-10-29T07:48:27-07:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Corvo",
-        "url": "https://www.producthunt.com/products/corvo-3",
-        "timestamp": "2026-11-02T21:37:15-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "New York City’s Mamdani criticizes Madison Square Garden owner over surveillance tech",
-        "url": "https://techcrunch.com/2026/11/03/new-york-citys-mamdani-criticizes-madison-square-garden-owner-over-surveillance-tech/",
-        "timestamp": "Tue, 03 Nov 2026 16:04:55 +0000",
-        "source": "TechCrunch"
-    },
-    {
-        "title": "Apple restricts dating apps and AI companions to users 18 and up",
-        "url": "https://techcrunch.com/2026/11/03/apple-restricts-dating-apps-and-ai-companions-to-users-18-and-up/",
-        "timestamp": "Tue, 03 Nov 2026 15:38:27 +0000",
-        "source": "TechCrunch"
-    },
-    {
-        "title": "The TechCrunch Founder Summit agenda is only half the reason to be in Boston on Nov. 4",
-        "url": "https://techcrunch.com/2026/11/03/the-techcrunch-founder-summit-agenda-is-only-half-the-reason-to-be-in-boston-on-nov-4/",
-        "timestamp": "Tue, 03 Nov 2026 14:30:00 +0000",
-        "source": "TechCrunch"
-    },
-    {
-        "title": "Tomorrow: TechCrunch Founder Summit takes over Boston and when pass rates increase",
-        "url": "https://techcrunch.com/2026/11/03/tomorrow-techcrunch-founder-summit-takes-over-boston-and-when-pass-rates-increase/",
-        "timestamp": "Tue, 03 Nov 2026 14:00:00 +0000",
-        "source": "TechCrunch"
-    },
-    {
-        "title": "Modern CSS Might Make Your Front-End More Complex",
-        "url": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
-        "timestamp": "Tue, 03 Nov 2026 10:00:00 GMT",
-        "source": "Articles on Smashing Magazine — For Web Designers And Developers"
-    },
-    {
-        "title": "Re-Implementing :nth-child() With Modern CSS",
-        "url": "https://css-tricks.com/re-implementing-nth-child-with-modern-css/",
-        "timestamp": "Tue, 03 Nov 2026 14:50:32 +0000",
-        "source": "CSS-Tricks"
-    },
-    {
-        "title": "Safari introduces Adaptive Dark Mode in 27.3",
-        "url": "https://webkit.org/blog/18541/introducing-adaptive-dark-mode/",
-        "timestamp": "2026-11-03T21:55:52.664210",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-        "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
-        "timestamp": "2026-11-03T21:55:52.664383",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
-        "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
-        "timestamp": "2026-11-03T21:55:52.664413",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Introduction to Programming in ATS",
-        "url": "https://ats-lang.sourceforge.net/DOCUMENT/INT2PROGINATS/HTML/book1.html",
-        "timestamp": "2026-11-03T21:55:52.664494",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
-        "url": "https://arxiv.org/abs/2605.29713",
-        "timestamp": "2026-11-03T21:55:52.664547",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Preparing for the Flipper One Kickstarter and opening pre-orders",
-        "url": "https://flipper.net/pages/flipper-one",
-        "timestamp": "2026-11-03T21:55:52.664573",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Kairos – Open-source risk and fraud decisioning platform",
-        "url": "https://github.com/finic-ai/kairos",
-        "timestamp": "2026-11-03T21:55:52.664600",
-        "source": "Hacker News"
-    },
-    {
-        "title": "We're Training a Figma-Fluent Editing Model",
-        "url": "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
-        "timestamp": "2026-11-03T21:55:52.664627",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Japan's Jimi 'Mundane' Halloween Costumes of 2026",
-        "url": "https://spoon-tamago.com/japan-jimi-mundane-halloween-costumes-2026/",
-        "timestamp": "2026-11-03T21:55:52.664653",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Ashby (YC W19) Is Hiring EMs",
-        "url": "https://www.ashbyhq.com/careers?ashby_jid=695b1ce6-c375-4fad-94ef-61b50a3fbd28&utm_source=hn",
-        "timestamp": "2026-11-03T21:55:52.664705",
-        "source": "Hacker News"
-    },
-    {
-        "title": "I dumped Apple’s word list",
-        "url": "https://helgesver.re/articles/macos-vulgar-word-flags",
-        "timestamp": "2026-11-03T21:55:52.664731",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Pratt parsing is a black box",
-        "url": "https://vinipsmaker.github.io/blog/article/pratt-parsing-is-a-black-box/",
-        "timestamp": "2026-11-03T21:55:52.664784",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Curiosity Traps",
-        "url": "https://www.autodidacts.io/curiosity-traps/",
-        "timestamp": "2026-11-03T21:55:52.664885",
-        "source": "Hacker News"
-    },
-    {
-        "title": "USDB: Scaling Storage for Next-Generation Recommender Systems at ByteDance",
-        "url": "https://arxiv.org/abs/2611.02618",
-        "timestamp": "2026-11-03T21:55:52.664964",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The AI Boom May Be Sowing Seeds of Another Financial Crisis",
-        "url": "https://www.bloomberg.com/opinion/articles/2026-11-03/ai-investment-boom-demands-stronger-financial-oversight",
-        "timestamp": "2026-11-03T21:55:52.664990",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Gitbook Breached",
-        "url": "https://news.ycombinator.com/item?id=50354336",
-        "timestamp": "2026-11-03T21:55:52.665018",
-        "source": "Hacker News"
-    },
-    {
-        "title": "How I use AI (Oct 2026)",
-        "url": "https://ben.stolovitz.com/posts/how-use-ai-oct-2026/",
-        "timestamp": "2026-11-03T21:55:52.665045",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Queen of the Bagel Business",
-        "url": "https://thehustle.co/originals/the-unlikely-queen-of-the-bagel-business",
-        "timestamp": "2026-11-03T21:55:52.665072",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Flarum 2.0 is released. Go upgrade your forum",
-        "url": "https://discuss.flarum.org/d/40026-flarum-20-is-released-go-upgrade-your-forum",
-        "timestamp": "2026-11-03T21:55:52.881814",
-        "source": "Hacker News"
-    },
-    {
-        "title": "High-Speed Decision Pipelines: Jev and Prefill-Only Inference from Scratch",
-        "url": "https://www.freecodecamp.org/news/high-speed-decision-pipelines-jev-and-prefill-only-inference-from-scratch/",
-        "timestamp": "2026-11-03T21:55:52.881858",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Anthropic's annualized revenue run rate peaked back in July 2026",
-        "url": "https://twitter.com/FinanceLancelot/status/2109024272572182722",
-        "timestamp": "2026-11-03T21:55:52.881902",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Google reCAPTCHA on archive.is asking to scan a QR with a mobile device",
-        "url": "https://news.ycombinator.com/item?id=50358743",
-        "timestamp": "2026-11-03T21:55:52.881932",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Technological Threat (1988) [video]",
-        "url": "https://www.youtube.com/watch?v=t-IbidkpD74",
-        "timestamp": "2026-11-03T21:55:52.881960",
-        "source": "Hacker News"
-    },
-    {
-        "title": "iPhone 18 rumors suggest a bigger battery, higher price next year",
-        "url": "https://www.theverge.com/tech/1025748/apple-iphone-18-rumors-price-hike-battery",
-        "timestamp": "2026-11-03T21:55:52.881987",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The Internals of PostgreSQL",
-        "url": "https://www.interdb.jp/pg/index.html",
-        "timestamp": "2026-11-03T21:55:52.882023",
-        "source": "Hacker News"
-    },
-    {
-        "title": "More daily API calls than Google searches, now applied to LLM inference",
-        "url": "https://inference.alchemy.com",
-        "timestamp": "2026-11-03T21:55:52.882050",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Lotse: AI Coding Agent – iOS",
-        "url": "https://apps.apple.com/us/app/lotse-ai-coding-agent/id6760467136",
-        "timestamp": "2026-11-03T21:55:52.882076",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Zod: TypeScript-first schema validation with static type inference",
-        "url": "https://zod.dev/",
-        "timestamp": "2026-11-03T21:55:52.882105",
-        "source": "Hacker News"
-    },
-    {
-        "title": "TanStack Query: The server-state standard for modern front end apps",
-        "url": "https://tanstack.com/query/latest",
-        "timestamp": "2026-11-03T21:55:52.882131",
-        "source": "Hacker News"
-    },
-    {
-        "title": "TanStack: Headless, type-safe, composable tools for building modern web apps",
-        "url": "https://tanstack.com/",
-        "timestamp": "2026-11-03T21:55:52.882158",
-        "source": "Hacker News"
-    },
-    {
         "title": "Can Julia Land on the Moon?",
         "url": "https://arxiv.org/abs/2609.03843",
         "timestamp": "2026-11-03T21:55:52.882185",
@@ -29998,5 +29638,365 @@
         "url": "https://www.producthunt.com/products/aide-4",
         "timestamp": "2026-11-23T23:56:31-08:00",
         "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+        "url": "https://arxiv.org/abs/2611.27425",
+        "timestamp": "2026-11-29T18:54:37.621449",
+        "source": "Hacker News"
+    },
+    {
+        "title": "If you want failover to work well, use it often",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "timestamp": "2026-11-29T18:54:37.621482",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Microplastics in Household Dust",
+        "url": "https://idw-online.de/en/news881452",
+        "timestamp": "2026-11-29T18:54:37.621501",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Nearly 2B credentials exposed in a publicly accessible database",
+        "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+        "timestamp": "2026-11-29T18:54:37.621519",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "timestamp": "2026-11-29T18:54:37.621535",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+        "url": "https://bbenchoff.com/pages/Salesforce.html",
+        "timestamp": "2026-11-29T18:54:37.621552",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Borland's DOS compilers, rebuilt from their own binaries",
+        "url": "https://github.com/abedegno/borland-reborn",
+        "timestamp": "2026-11-29T18:54:37.621567",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+        "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+        "timestamp": "2026-11-29T18:54:37.621582",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Your family should have a shared two-factor authentication code",
+        "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+        "timestamp": "2026-11-29T18:54:37.621612",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Math Behind Counter-Strike Surfing",
+        "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+        "timestamp": "2026-11-29T18:54:37.621642",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A portable SCTP userland stack",
+        "url": "https://github.com/sctplab/usrsctp",
+        "timestamp": "2026-11-29T18:54:37.621657",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Building an Unpopular World",
+        "url": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
+        "timestamp": "2026-11-29T18:54:37.621672",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Study explains why radiation-triggered failures occur in electronics",
+        "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+        "timestamp": "2026-11-29T18:54:37.621686",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Marmot, an Alternative Go Compiler",
+        "url": "https://marmot.gaurav.zip/",
+        "timestamp": "2026-11-29T18:54:37.621729",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Disk Utility needs loving care and attention",
+        "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+        "timestamp": "2026-11-29T18:54:37.621758",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Spectral imaging through time – Elad Orbach",
+        "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+        "timestamp": "2026-11-29T18:54:37.621787",
+        "source": "Hacker News"
+    },
+    {
+        "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+        "url": "https://danilafe.com/blog/verifiable_language/",
+        "timestamp": "2026-11-29T18:54:37.621801",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I Like Working on Hard Problems",
+        "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
+        "timestamp": "2026-11-29T18:54:37.621829",
+        "source": "Hacker News"
+    },
+    {
+        "title": "An open-source version of z-biotics",
+        "url": "https://www.oliviali.me/freebiotics",
+        "timestamp": "2026-11-29T18:54:37.621858",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Perplexity and Cloudflare decision models carry China bias",
+        "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+        "timestamp": "2026-11-29T18:54:37.621900",
+        "source": "Hacker News"
+    },
+    {
+        "title": "What Did(n't) I Learn? (1999)",
+        "url": "http://www.daninjapan.com/learn/index.html",
+        "timestamp": "2026-11-29T18:54:37.862514",
+        "source": "Hacker News"
+    },
+    {
+        "title": "1bit astrologist paints your sky",
+        "url": "https://1bit.bookstore.ninja",
+        "timestamp": "2026-11-29T18:54:37.862541",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Vercel applies for .vercel TLD in ICANN 2026 – the namespace for AI slop begins",
+        "url": "https://ntlddata.com/applications/applicant/vercel-inc",
+        "timestamp": "2026-11-29T18:54:37.862559",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show Hacker News: Loare, distill your intellect",
+        "url": "https://loare.app/",
+        "timestamp": "2026-11-29T18:54:37.862578",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Grief of a Craftsman",
+        "url": "https://suzyahyah.github.io/work%20experiences/2026/06/11/Grief-of-craftsman.html",
+        "timestamp": "2026-11-29T18:54:37.862593",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Ghoti, a small coordination service for distributed systems",
+        "url": "https://ghoti.miocevic.com/",
+        "timestamp": "2026-11-29T18:54:37.862608",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: I Built My Own Website Builder",
+        "url": "https://www.web8.io",
+        "timestamp": "2026-11-29T18:54:37.862623",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: ChessTopia – Polytopia-like strategy, chess puzzles conquer the map",
+        "url": "https://lusob.github.io/chesstopia/",
+        "timestamp": "2026-11-29T18:54:37.862637",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Scientists print human liver tissue in breakthrough that could save lives",
+        "url": "https://www.techspot.com/news/111044-scientists-print-human-liver-tissue-breakthrough-could-save.html",
+        "timestamp": "2026-11-29T18:54:37.862652",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Bitemporal CVE Receipts, Vex/KEV CI Gate, and MCP Server",
+        "url": "https://vciy.com/scoreboard",
+        "timestamp": "2026-11-29T18:54:37.862666",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Native Windows Dynamic Island, AppBar Taskbar, and Android Phone Deck in C#",
+        "url": "https://github.com/JustNightt/OpenPixel",
+        "timestamp": "2026-11-29T18:54:37.862681",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A curated selection of Arc-inspired browsers",
+        "url": "https://arclikes.com",
+        "timestamp": "2026-11-29T18:54:37.862695",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Flat fee inference limited by speed, not tokens",
+        "url": "https://wideband.dev/app?promo=HACKERNEWS",
+        "timestamp": "2026-11-29T18:54:37.862711",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Why I can't sell you a €1 email inbox",
+        "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+        "timestamp": "2026-11-29T18:54:37.862725",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Essential Ingredients in a Block Party Revolution (2017)",
+        "url": "https://plazaperspective.com/block-party-revolution/",
+        "timestamp": "2026-11-29T18:54:37.862741",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Lilotab – a tab finder and switcher for Chrome",
+        "url": "https://chromewebstore.google.com/detail/lilotab/jhdobndbhplpfcaaebplenpkdakdcamb",
+        "timestamp": "2026-11-29T18:54:37.862755",
+        "source": "Hacker News"
+    },
+    {
+        "title": "ELucid8 – A Practicall Dialect of Lucid",
+        "url": "https://billwadge.com/2026/11/29/introducing-elucid8-a-practical-dialect-of-lucid/",
+        "timestamp": "2026-11-29T18:54:37.862769",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+        "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+        "timestamp": "2026-11-29T18:54:37.862783",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: What's Worth Your Click?",
+        "url": "https://news.ycombinator.com/item?id=50690621",
+        "timestamp": "2026-11-29T18:54:37.862799",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm",
+        "url": "https://github.com/bochum-crypto/subexponential-ecdl/tree/main",
+        "timestamp": "2026-11-29T18:54:37.862814",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Friday – an open-source alternative to Devin that runs on your laptop",
+        "url": "https://github.com/splashxmoon/friday-code",
+        "timestamp": "2026-11-29T18:54:37.862829",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Advertisement urging end of US Military aid to Israel dropped by NBC",
+        "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports",
+        "timestamp": "2026-11-29T18:54:37.862844",
+        "source": "Hacker News"
+    },
+    {
+        "title": "After=network.target is a shutdown directive",
+        "url": "https://savyasacheejha.com/posts/after-network-target/",
+        "timestamp": "2026-11-29T18:54:37.862858",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: AAMT v0.7 – Local WebGPU LLM and Diffusion CLI/SDK for Node.js",
+        "url": "https://www.npmjs.com/package/@asamanthinks/aamt",
+        "timestamp": "2026-11-29T18:54:37.862873",
+        "source": "Hacker News"
+    },
+    {
+        "title": "XBOW vs. Zkao?",
+        "url": "https://news.ycombinator.com/item?id=50690571",
+        "timestamp": "2026-11-29T18:54:37.862887",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How Effective Are Cold Reads for Agentic Review?",
+        "url": "https://jonathannen.com/cold-cases/",
+        "timestamp": "2026-11-29T18:54:37.862903",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Building an ancient city builder game",
+        "url": "https://tiberava.online/",
+        "timestamp": "2026-11-29T18:54:37.862917",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Brandeburg Concertos",
+        "url": "https://en.wikipedia.org/wiki/Brandenburg_Concertos",
+        "timestamp": "2026-11-29T18:54:37.862932",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Farflung Geography Game – Play the Daily Map Quiz",
+        "url": "https://farflung.game/",
+        "timestamp": "2026-11-29T18:54:37.862946",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Tokyo residents take governments to court as digitalization concerns mount",
+        "url": "https://www.japantimes.co.jp/news/2026/11/29/japan/crime-legal/tokyo-app-digital-divide/",
+        "timestamp": "2026-11-29T18:54:37.862963",
+        "source": "Hacker News"
+    },
+    {
+        "title": "🍲 Welcome to the OSS Potluck Party! 🎉",
+        "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
+        "timestamp": "2026-11-29T13:42:07Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
+        "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857",
+        "timestamp": "2026-11-27T16:31:24Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "ContentIn for Agents",
+        "url": "https://www.producthunt.com/products/contentin",
+        "timestamp": "2026-11-14T02:37:22-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "AdsGroom",
+        "url": "https://www.producthunt.com/products/adsgroom",
+        "timestamp": "2026-11-18T06:11:54-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Trump-backed crypto token takes another dive",
+        "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+        "timestamp": "Sun, 29 Nov 2026 18:38:49 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+        "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+        "timestamp": "Sun, 29 Nov 2026 18:00:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+        "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+        "timestamp": "Sun, 29 Nov 2026 17:35:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+        "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+        "timestamp": "Sun, 29 Nov 2026 17:06:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "timestamp": "Sun, 29 Nov 2026 15:36:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "The best gadgets to gift the readers in your life this holiday season",
+        "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+        "timestamp": "Sun, 29 Nov 2026 15:04:15 +0000",
+        "source": "TechCrunch"
     }
 ]
