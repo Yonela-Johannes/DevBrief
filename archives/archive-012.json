@@ -21088,5 +21088,341 @@
         "url": "https://news.ycombinator.com/item?id=50473863",
         "timestamp": "2026-11-12T20:49:18.394716",
         "source": "Hacker News"
+    },
+    {
+        "title": "Mural V2 – open-source low cost wall plotter [video]",
+        "url": "https://www.youtube.com/watch?v=Hjp9P1Shx5E",
+        "timestamp": "2026-11-12T20:49:18.394749",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Claude Meetings",
+        "url": "https://claude.com/resources/articles/claude-meetings",
+        "timestamp": "2026-11-12T20:49:18.394781",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Werner Jacobi",
+        "url": "https://en.wikipedia.org/wiki/Werner_Jacobi",
+        "timestamp": "2026-11-12T20:49:18.394812",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: What % of HN is now AI-generated?",
+        "url": "https://news.ycombinator.com/item?id=50473788",
+        "timestamp": "2026-11-12T20:49:18.394849",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Mercedes-Benz halts German investments as plant closures loom",
+        "url": "https://www.reuters.com/world/mercedes-benz-halts-german-investments-plant-closures-loom-2026-11-12/",
+        "timestamp": "2026-11-12T20:49:18.394884",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Agentic Commits",
+        "url": "https://github.com/grushetsky/agentic-commits",
+        "timestamp": "2026-11-12T20:49:18.394917",
+        "source": "Hacker News"
+    },
+    {
+        "title": "SpaceX and Tesla Talks on Record Merger Are Said to Progress",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-12/spacex-and-tesla-talks-on-record-merger-are-said-to-progress",
+        "timestamp": "2026-11-12T20:49:18.394948",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Looking for people who want test my OS",
+        "url": "https://github.com/exagonx/EX_OS",
+        "timestamp": "2026-11-12T20:49:18.394978",
+        "source": "Hacker News"
+    },
+    {
+        "title": "SpriteCast – 8-direction game sprites from one image, guided by 3D",
+        "url": "https://github.com/Sunghwan0112/spritecast",
+        "timestamp": "2026-11-12T20:49:18.395009",
+        "source": "Hacker News"
+    },
+    {
+        "title": "College student develops Lego-like, 3D-printed moon bricks",
+        "url": "https://www.popsci.com/science/3d-printed-lunar-lego-bricks/",
+        "timestamp": "2026-11-12T20:49:18.395040",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Socratui – A Socratic Tutor for the Terminal",
+        "url": "https://github.com/nodo-labs-uk/socratui",
+        "timestamp": "2026-11-12T20:49:18.395072",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Keenable 1.0: Search at the Speed of AI",
+        "url": "https://keenable.ai/blog/keenable-1.0",
+        "timestamp": "2026-11-12T20:49:18.395104",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Conference I Killed When It Sold Out",
+        "url": "https://www.andyallan.com/p/the-conference-i-killed-when-it-sold",
+        "timestamp": "2026-11-12T20:49:18.395135",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Microsoft Status: \"We are re-routing the protocols\"",
+        "url": "https://admin.cloud.microsoft/?#/servicehealth/:/alerts/MO1550821",
+        "timestamp": "2026-11-12T20:49:18.395166",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How to Do Linux Kernel Development",
+        "url": "https://www.kernel.org/doc/html/v4.16/process/howto.html",
+        "timestamp": "2026-11-12T20:49:18.395197",
+        "source": "Hacker News"
+    },
+    {
+        "title": "ChurnLeak – Find failed payments and expiring cards in Stripe",
+        "url": "https://churnleak.com",
+        "timestamp": "2026-11-12T20:49:18.395246",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Latticework",
+        "url": "https://latticework-x.com/",
+        "timestamp": "2026-11-12T20:49:18.395281",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Terminal-Bench 4.1",
+        "url": "https://www.tbench.ai/news/terminal-bench-4-1",
+        "timestamp": "2026-11-12T20:49:18.395314",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Long Live Rails",
+        "url": "https://dev.to/ben/long-live-rails-3p21",
+        "timestamp": "2026-11-12T15:30:50Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Can you merge at agent speed?",
+        "url": "https://blog.mlh.com/can-you-merge-at-agent-speed-4m67",
+        "timestamp": "2026-11-12T17:40:59Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "A 10 years old developer who has become a DEV.to Trusted Member! 😱",
+        "url": "https://dev.to/necoz/a-10-years-old-developer-who-has-become-a-devto-trusted-member-49c8",
+        "timestamp": "2026-11-12T11:18:53Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "AI Code Is Unmaintainable? So Is Ours.",
+        "url": "https://dev.to/dannwaneri/ai-code-is-unmaintainable-so-is-ours-3mek",
+        "timestamp": "2026-11-11T15:59:00Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Skysoon",
+        "url": "https://www.producthunt.com/products/skysoon",
+        "timestamp": "2026-11-11T12:59:20-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Yogurt",
+        "url": "https://www.producthunt.com/products/yogurt",
+        "timestamp": "2026-11-10T13:16:55-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Adobe AI Assistant",
+        "url": "https://www.producthunt.com/products/adobe-ai-assistant",
+        "timestamp": "2026-11-10T10:55:39-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Jensen Huang was having a third affair, Reuters reports",
+        "url": "https://techcrunch.com/2026/11/12/jensen-huang-was-having-a-third-affair-reuters-reports/",
+        "timestamp": "Thu, 12 Nov 2026 20:26:47 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Google’s latest Search upgrade promises better answers to your most complicated questions",
+        "url": "https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/",
+        "timestamp": "Thu, 12 Nov 2026 19:27:45 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
+        "url": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
+        "timestamp": "Thu, 12 Nov 2026 19:11:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Microsoft’s Outlook email hit by new outage",
+        "url": "https://techcrunch.com/2026/11/12/microsofts-outlook-email-hit-by-new-outage/",
+        "timestamp": "Thu, 12 Nov 2026 19:03:39 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Jensen Huang’s exit puts Nvidia’s support for open source in question",
+        "url": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
+        "timestamp": "Thu, 12 Nov 2026 18:39:23 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
+        "url": "https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/",
+        "timestamp": "Thu, 12 Nov 2026 17:36:40 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
+        "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
+        "timestamp": "Thu, 12 Nov 2026 17:17:58 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "SoftBank’s billion-dollar loss may have put a cap on AI’s natural gas ambitions",
+        "url": "https://techcrunch.com/2026/11/12/softbanks-billion-dollar-loss-may-have-put-a-cap-on-ais-natural-gas-ambitions/",
+        "timestamp": "Thu, 12 Nov 2026 17:00:52 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Phota Labs uses AI to turn everyday photos into professional-looking shots",
+        "url": "https://techcrunch.com/2026/11/12/phota-labs-uses-ai-to-turn-everyday-photos-into-professional-looking-shots/",
+        "timestamp": "Thu, 12 Nov 2026 17:00:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Jensen Huang agrees to testify before Congress",
+        "url": "https://techcrunch.com/2026/11/12/jensen-huang-agrees-to-testify-before-congress/",
+        "timestamp": "Thu, 12 Nov 2026 16:36:37 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Five ways Jensen Huang’s ouster from Nvidia could damage the AI industry",
+        "url": "https://techcrunch.com/2026/11/12/five-ways-jensen-huangs-ouster-from-nvidia-could-damage-the-ai-industry/",
+        "timestamp": "Thu, 12 Nov 2026 16:32:33 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Trump floats Apple chairman Tim Cook as Jensen Huang’s successor",
+        "url": "https://techcrunch.com/2026/11/12/trump-floats-apple-chairman-tim-cook-as-jensen-huangs-successor/",
+        "timestamp": "Thu, 12 Nov 2026 16:12:44 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Whoop just launched a social network",
+        "url": "https://techcrunch.com/2026/11/12/whoop-just-launched-a-social-network/",
+        "timestamp": "Thu, 12 Nov 2026 16:00:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Jensen Huang is out at Nvidia — who is Colette Kress, his interim replacement?",
+        "url": "https://techcrunch.com/2026/11/12/jensen-huang-is-out-at-nvidia-who-is-colette-kress-his-interim-replacement/",
+        "timestamp": "Thu, 12 Nov 2026 15:37:29 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Norwest pushes deeper into AI with new $4B fund",
+        "url": "https://techcrunch.com/2026/11/12/norwest-pushes-deeper-into-ai-with-new-4b-fund/",
+        "timestamp": "Thu, 12 Nov 2026 15:18:14 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Beyond 12 Columns: Designing Layouts With Personality",
+        "url": "https://css-tricks.com/beyond-12-columns/",
+        "timestamp": "Thu, 12 Nov 2026 16:06:55 +0000",
+        "source": "CSS-Tricks"
+    },
+    {
+        "title": "Foundation Models framework",
+        "url": "https://developer.apple.com/foundation-models-framework/",
+        "timestamp": "2026-11-13T01:34:21.235974",
+        "source": "Hacker News"
+    },
+    {
+        "title": "AI is turning Apple's app review process into a nightmare for synth developers",
+        "url": "https://synthanatomy.com/2026/11/ai-is-turning-apples-app-review-process-into-a-nightmare-for-developers.html",
+        "timestamp": "2026-11-13T01:34:21.235991",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Service degradation on Microsoft 365",
+        "url": "https://status.cloud.microsoft/",
+        "timestamp": "2026-11-13T01:34:21.236008",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
+        "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
+        "timestamp": "2026-11-13T01:34:21.236024",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Before Pixels: Speed-Minder",
+        "url": "https://unsung.aresluna.org/before-pixels-speed-minder/",
+        "timestamp": "2026-11-13T01:34:21.236187",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
+        "url": "https://unemploymentlabs.com/checkpoint-forensics",
+        "timestamp": "2026-11-13T01:34:21.236253",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Safety in Algae Home Experiments",
+        "url": "https://chillphysicsenjoyer.substack.com/p/algae-safety-in-home-experiments",
+        "timestamp": "2026-11-13T01:34:21.236311",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Distributed Ray Tracer",
+        "url": "https://ray.hatchet.run",
+        "timestamp": "2026-11-13T01:34:21.236379",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Fortune Telling and Speculative Design",
+        "url": "https://maggieappleton.com/fortune-telling",
+        "timestamp": "2026-11-13T01:34:21.236415",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Chicago schools to Google – we'd rather lose Search than be forced to accept AI",
+        "url": "https://www.techspot.com/news/114532-chicago-schools-tell-google-they-can-live-without.html",
+        "timestamp": "2026-11-13T01:34:21.236431",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Pure-stdlib Python script verifying 3D space and time from 2x2 Pauli algebra",
+        "url": "https://zenodo.org/records/23903397",
+        "timestamp": "2026-11-13T01:34:21.477782",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Google Antigravity Swarm (/Swarm)",
+        "url": "https://antigravity.google/docs/swarm/",
+        "timestamp": "2026-11-13T01:34:21.477813",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Xeno-Interpretability: Investigating the Alien Minds of LLMs",
+        "url": "https://arxiv.org/abs/2609.20408",
+        "timestamp": "2026-11-13T01:34:21.477833",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: A shared live Etch A Sketch – one continuous line, or draw via API",
+        "url": "https://graciegould.com/etch-a-sketch-live",
+        "timestamp": "2026-11-13T01:34:21.477852",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Neal Agarwal (neal.fun) Wants to Make You Less Productive",
+        "url": "https://www.youtube.com/watch?v=2Qvx6jpQLME",
+        "timestamp": "2026-11-13T01:34:21.477869",
+        "source": "Hacker News"
     }
 ]
