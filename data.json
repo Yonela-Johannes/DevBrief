@@ -1,521 +1,5 @@
 [
     {
-        "title": "Bad Apple but it's a Quantum Particle [video]",
-        "url": "https://www.youtube.com/watch?v=NZAXPC2mLAc",
-        "timestamp": "2026-11-13T01:34:21.477886",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Claude designed FPGA scaler board for 6th-gen consoles",
-        "url": "https://github.com/bryfur/tang-av-scaler",
-        "timestamp": "2026-11-13T01:34:21.477904",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Autoresearch, but for Weight Space Programming",
-        "url": "https://huggingface.co/spaces/chrisvoncsefalvay/vespasian",
-        "timestamp": "2026-11-13T01:34:21.477921",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Mockingboard Revisited – 1983 Apple II Dual AY-3-8910 Chiptune Synth",
-        "url": "https://mockingboard.revisitedlabs.com/",
-        "timestamp": "2026-11-13T01:34:21.477939",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Quick Break Games – swipe up to play 460 free browser games",
-        "url": "https://quickbreakgames.com/",
-        "timestamp": "2026-11-13T01:34:21.477959",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Yang–Mills Made Visible",
-        "url": "https://alexisdpc.github.io/yang-mills/",
-        "timestamp": "2026-11-13T01:34:21.477977",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Apple employee charged with murder following fatal accident near Apple Park",
-        "url": "https://appleinsider.com/articles/26/11/11/apple-employee-charged-with-murder-following-fatal-accident-near-apple-park",
-        "timestamp": "2026-11-13T01:34:21.477995",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The Zohar 'A form of divine Solomonoff induction '",
-        "url": "https://willdepue.net/writings/the-zohar/",
-        "timestamp": "2026-11-13T01:34:21.478012",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Gel: Supercharges Postgres with a modern data model, graph queries and Auth",
-        "url": "https://github.com/geldata/gel",
-        "timestamp": "2026-11-13T01:34:21.478028",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Don't Go Monolithic; the Agent Stack Is Stratifying",
-        "url": "https://philippdubach.com/posts/dont-go-monolithic-the-agent-stack-is-stratifying/",
-        "timestamp": "2026-11-13T01:34:21.478045",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Fable 5.2 just revealed how shady Anthropic is [video]",
-        "url": "https://www.youtube.com/watch?v=4BnLL7tUGmI",
-        "timestamp": "2026-11-13T01:34:21.478061",
-        "source": "Hacker News"
-    },
-    {
-        "title": "CyberGate – vLLM plugin to unlock cybersecurity without weight edits",
-        "url": "https://github.com/kncshw/cybergate",
-        "timestamp": "2026-11-13T01:34:21.478078",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: AI Math Kit – Open Problems. Explore Honestly",
-        "url": "https://chromewebstore.google.com/detail/ai-math-kit/acdddhokifmffbmnelpfcnhbpdedadkj",
-        "timestamp": "2026-11-13T01:34:21.478095",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Animal Maze Game – Swipe for Treats",
-        "url": "https://play.google.com/store/apps/details?id=com.oneusop.animalmaze&hl=en_US",
-        "timestamp": "2026-11-13T01:34:21.478111",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Least used relational operator: division",
-        "url": "https://www.sciencedirect.com/topics/computer-science/relational-division",
-        "timestamp": "2026-11-13T01:34:21.478128",
-        "source": "Hacker News"
-    },
-    {
-        "title": "A new neural network input module improves humanoid locomotion",
-        "url": "https://news.engin.umich.edu/2026/11/prism-a-neural-network-component-for-better-robotic-motor-control/",
-        "timestamp": "2026-11-13T01:34:21.478145",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Life Cipher Challenge",
-        "url": "https://github.com/t3spe/life-cipher/tree/main/challenge",
-        "timestamp": "2026-11-13T01:34:21.478162",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The Market Price of Managerial Indiscretions (2019)",
-        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jacf.12319",
-        "timestamp": "2026-11-13T01:34:21.478178",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Efforts to protect Chile's Cochamó Valley from developers and overtourism",
-        "url": "https://www.patagonia.com/stories/sports/climbing/cochamo-por-siempre/story-159358.html",
-        "timestamp": "2026-11-13T01:34:21.478196",
-        "source": "Hacker News"
-    },
-    {
-        "title": "I asked Claude Fable 5.2 to turn my site into a 90s Silicon Graphics workstation",
-        "url": "https://gregorywieber.com/indy/",
-        "timestamp": "2026-11-13T01:34:21.478212",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Data Science Weekly – Issue 677",
-        "url": "https://datascienceweekly.substack.com/p/data-science-weekly-issue-677",
-        "timestamp": "2026-11-13T01:34:21.478229",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Daybranch – A visual workspace for organizing AI-assisted work",
-        "url": "https://www.daybranch.com/",
-        "timestamp": "2026-11-13T01:34:21.478245",
-        "source": "Hacker News"
-    },
-    {
-        "title": "ABI Explorer: clang in your browser",
-        "url": "https://abiexplorer.org/",
-        "timestamp": "2026-11-13T01:34:21.478278",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Datacentres are deeply unpopular. Has Sweden made one we can all love?",
-        "url": "https://www.theguardian.com/environment/2026/nov/12/datacentres-unpopular-sweden-ecodatacenter-falun",
-        "timestamp": "2026-11-13T01:34:21.478295",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Your Agent Needs a Schema, Not a Better Prompt",
-        "url": "https://dev.to/dailycontext/your-agent-needs-a-schema-not-a-better-prompt-53bm",
-        "timestamp": "2026-11-11T20:51:14Z",
-        "source": "Dev.to"
-    },
-    {
-        "title": "Ultimate AI Roast! 😂😹",
-        "url": "https://dev.to/annavi11arrea1/ultimate-ai-roast-168b",
-        "timestamp": "2026-11-12T04:55:27Z",
-        "source": "Dev.to"
-    },
-    {
-        "title": "8 a.m. Thoughts: Word Press, Security, and Legacy 💭🤔",
-        "url": "https://dev.to/annavi11arrea1/8-am-thoughts-word-press-security-and-legacy-mn5",
-        "timestamp": "2026-11-11T15:47:53Z",
-        "source": "Dev.to"
-    },
-    {
-        "title": "Crossfade",
-        "url": "https://www.producthunt.com/products/crossfade",
-        "timestamp": "2026-11-11T18:56:39-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Klang",
-        "url": "https://www.producthunt.com/products/klang",
-        "timestamp": "2026-11-10T04:36:08-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Sluice",
-        "url": "https://www.producthunt.com/products/sluice-2",
-        "timestamp": "2026-11-11T09:23:51-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Neura HQ",
-        "url": "https://www.producthunt.com/products/neura-4",
-        "timestamp": "2026-11-04T03:07:16-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Democrats launch Nvidia investigation, write scathing letter on Huang’s ‘scheme’ with Trump",
-        "url": "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/",
-        "timestamp": "Thu, 12 Nov 2026 22:42:51 +0000",
-        "source": "TechCrunch"
-    },
-    {
-        "title": "Muse can now place calls to US businesses — if you pay",
-        "url": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
-        "timestamp": "Thu, 12 Nov 2026 22:22:28 +0000",
-        "source": "TechCrunch"
-    },
-    {
-        "title": "The unfolding Jensen Huang scandal: a timeline",
-        "url": "https://techcrunch.com/2026/11/12/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-        "timestamp": "Thu, 12 Nov 2026 21:35:00 +0000",
-        "source": "TechCrunch"
-    },
-    {
-        "title": "Nebius tests the neocloud playbook with $40 billion in planned spending",
-        "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/",
-        "timestamp": "Thu, 12 Nov 2026 21:27:10 +0000",
-        "source": "TechCrunch"
-    },
-    {
-        "title": "IceWM",
-        "url": "https://ice-wm.org/",
-        "timestamp": "2026-11-13T08:44:53.404938",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Brave Search API now accepts agentic payments via the x402 protocol",
-        "url": "https://brave.com/blog/search-api-agentic-payments/",
-        "timestamp": "2026-11-13T08:44:53.405011",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Switcher (2004)",
-        "url": "https://folklore.org/Switcher.html",
-        "timestamp": "2026-11-13T08:44:53.405176",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Former Nvidia CEO Huang had a relationship with a second employee, sources say",
-        "url": "https://www.reuters.com/technology/former-nvidia-ceo-huang-had-relationship-with-second-employee-sources-say-2026-11-12/",
-        "timestamp": "2026-11-13T08:44:53.405209",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Microsoft Outlook/365 still down after 12 hours",
-        "url": "https://twitter.com/MSFT365Status/status/2121079061774491735",
-        "timestamp": "2026-11-13T08:44:53.405273",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Nvidia employees petition to bring back Jensen Huang",
-        "url": "https://www.wired.com/story/nvidia-employees-petition-for-jensen-huangs-return/",
-        "timestamp": "2026-11-13T08:44:53.405472",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Global Microsoft Outage",
-        "url": "https://www.cnn.com/2026/11/12/business/live-news/microsoft-global-outage-intl-hnk",
-        "timestamp": "2026-11-13T08:44:53.405535",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: RealtimeVAD – trading false positives for 110ms earlier end-of-speech",
-        "url": "https://github.com/KoljaB/RealtimeVAD",
-        "timestamp": "2026-11-13T08:44:53.405658",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Scientists claim the universe is twice as old as believed",
-        "url": "https://geekspin.co/scientists-claim-the-universe-is-twice-as-old-as-believed/",
-        "timestamp": "2026-11-13T08:44:53.405891",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Before His Ouster, Jensen Huang Belittled the Executive Replacing Him",
-        "url": "https://www.wsj.com/tech/jensen-huang-colette-kress-nvidia-ceo-eb289097",
-        "timestamp": "2026-11-13T08:44:53.646863",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Local Control for the Logitech Harmony Hub and Its Remotes, Home Assistant",
-        "url": "https://old.reddit.com/r/logitechharmony/comments/1xrh9ed/melodious_20_remote_pairing_android_tv_control/",
-        "timestamp": "2026-11-13T08:44:53.646908",
-        "source": "Hacker News"
-    },
-    {
-        "title": "People Vote for Anti-Immigration Parties Because They Don't Like Immigration",
-        "url": "https://www.popularbydesign.org/p/people-vote-for-anti-immigration",
-        "timestamp": "2026-11-13T08:44:53.646942",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Could China's battery-swapping e-trucks be the answer to EV range anxiety?",
-        "url": "https://www.theguardian.com/environment/2026/nov/12/china-battery-swapping-e-trucks-catl-ev-range-anxiety",
-        "timestamp": "2026-11-13T08:44:53.646975",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Where Are the \"Killer Apps\" of AI?",
-        "url": "https://www.oreilly.com/radar/where-are-the-killer-apps-of-ai/",
-        "timestamp": "2026-11-13T08:44:53.647014",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Avatar/pet plugin changes attire based on topic Codex/Claude/DSH",
-        "url": "https://github.com/hci-yeo/AdaptiveAgentAvatar",
-        "timestamp": "2026-11-13T08:44:53.647047",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Your Coucou, a daily check-in app for people living or traveling alone",
-        "url": "https://www.yourcoucou.com/",
-        "timestamp": "2026-11-13T08:44:53.647078",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Voyager 1 will reach one light-day on Wed Nov 18 2026 at 10:16:07 UTC",
-        "url": "https://science.nasa.gov/mission/voyager/voyager-1/shine-bright-for-voyagers-light-day/",
-        "timestamp": "2026-11-13T08:44:53.647109",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Hopfield and Bam – Neural Networks You Can Train and Use on Pen and Paper",
-        "url": "https://blog.demofox.org/2026/11/12/hopfield-bam-neural-networks-you-can-train-and-use-on-pen-and-paper-with-integers/",
-        "timestamp": "2026-11-13T08:44:53.647140",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Receipts – fact check a post, article or screenshot right in your feed",
-        "url": "https://apps.apple.com/us/app/receipts-fact-check/id6794138947",
-        "timestamp": "2026-11-13T08:44:53.647174",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Vibeberry.io – Font Generator, Symbols, Emoji, Lenny Faces Collection",
-        "url": "https://vibeberry.io",
-        "timestamp": "2026-11-13T08:44:53.647204",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Ultra-Low Latency C++23 HFT Engine and Lock-Free Ring Buffers",
-        "url": "https://github.com/grfdsasdvef/awesome-hft-cpp23-internals",
-        "timestamp": "2026-11-13T08:44:53.647234",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Fossil versions: a fingerprint of AI-written code in 250k NPM packages",
-        "url": "https://github.com/kobima6813/fossil-versions",
-        "timestamp": "2026-11-13T08:44:53.647264",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Leidenfrost Effect",
-        "url": "https://en.wikipedia.org/wiki/Leidenfrost_effect",
-        "timestamp": "2026-11-13T08:44:53.647293",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Give your agent its own temp mail service",
-        "url": "https://github.com/shbernal/buzon",
-        "timestamp": "2026-11-13T08:44:53.647340",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Coalition of Concerned AI Staff",
-        "url": "https://concernedaistaff.org/",
-        "timestamp": "2026-11-13T08:44:53.647377",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Semver Trick",
-        "url": "https://github.com/dtolnay/semver-trick",
-        "timestamp": "2026-11-13T08:44:53.647444",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Microsoft Outage",
-        "url": "https://www.theguardian.com/technology/live/2026/nov/13/microsoft-outage-down-today-live-update-outlook-teams-365-when-fixed-latest-status-cause-news",
-        "timestamp": "2026-11-13T08:44:53.647476",
-        "source": "Hacker News"
-    },
-    {
-        "title": "A radio-wave trick from the 80s could keep fusion reactors running continuously",
-        "url": "https://www.techspot.com/news/114518-radio-wave-trick-1980s-could-key-keeping-fusion.html",
-        "timestamp": "2026-11-13T08:44:53.647507",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: AI-drop project – drop traffic fast from misbehaving crawlers (AGPL)",
-        "url": "https://rocketgit.com/user/catalinux/ai-drop",
-        "timestamp": "2026-11-13T08:44:53.647538",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Jensen Huang's abrupt exit stuns Nvidia's China staff, clouding the outlook",
-        "url": "https://2tinteractive.com/watch/episodes/5707/",
-        "timestamp": "2026-11-13T08:44:53.647568",
-        "source": "Hacker News"
-    },
-    {
-        "title": "IMDb automatically creates an account based on your signed in Amazon.com account",
-        "url": "https://www.reddit.com/r/enshittification/comments/1ulwg36/",
-        "timestamp": "2026-11-13T08:44:53.647598",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Eleven: a Rust/EGUI Implementation of WinAMP/XMMS",
-        "url": "https://github.com/justinrmiller/eleven",
-        "timestamp": "2026-11-13T08:44:53.647628",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The Netherlands Is Dismantling the International Criminal Court",
-        "url": "https://rightsforum.org/en/diplomatic-sources-the-netherlands-is-negotiating-the-dismantling-of-the-international-criminal-court/",
-        "timestamp": "2026-11-13T08:44:53.647661",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Gram 3.5.0 Released",
-        "url": "https://gram-editor.com/posts/release-3.5.0/",
-        "timestamp": "2026-11-13T08:44:53.647691",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Stanford CS 329Z: Engineering AI Agents",
-        "url": "https://cs329z.stanford.edu/",
-        "timestamp": "2026-11-13T08:44:53.647721",
-        "source": "Hacker News"
-    },
-    {
-        "title": "mautrix/gmessages: A Matrix-Google Messages puppeting bridge",
-        "url": "https://github.com/mautrix/gmessages",
-        "timestamp": "2026-11-13T08:44:53.647753",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Businessman Introduced Jensen Huang to His Paramour. It Was Her Husband",
-        "url": "https://www.wsj.com/tech/ai/a-mystery-businessman-introduced-jensen-huang-to-his-paramourher-husband-1ec3b581",
-        "timestamp": "2026-11-13T08:44:53.647784",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Ask HN: Is there hope against slop?",
-        "url": "https://news.ycombinator.com/item?id=50479788",
-        "timestamp": "2026-11-13T08:44:53.647816",
-        "source": "Hacker News"
-    },
-    {
-        "title": "AI is getting better. Here is my plan to stay ahead.",
-        "url": "https://dev.to/javz/ai-is-getting-better-here-is-my-plan-to-stay-ahead-2822",
-        "timestamp": "2026-11-12T15:35:00Z",
-        "source": "Dev.to"
-    },
-    {
-        "title": "WHOOP Humans",
-        "url": "https://www.producthunt.com/products/whoop",
-        "timestamp": "2026-11-12T17:35:46-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Aven App Agent",
-        "url": "https://www.producthunt.com/products/aven-app-agent",
-        "timestamp": "2026-11-11T14:12:11-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Willo",
-        "url": "https://www.producthunt.com/products/willo-2",
-        "timestamp": "2026-11-09T23:13:47-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Trainn MCP",
-        "url": "https://www.producthunt.com/products/trainn",
-        "timestamp": "2026-11-11T21:01:59-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "GAtrends",
-        "url": "https://www.producthunt.com/products/gatrends",
-        "timestamp": "2026-11-12T10:54:12-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Filament by Galaxy",
-        "url": "https://www.producthunt.com/products/galaxy",
-        "timestamp": "2026-10-16T07:05:37-07:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "qorqbot",
-        "url": "https://www.producthunt.com/products/qorqbot",
-        "timestamp": "2026-10-18T13:15:41-07:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Templify AI",
-        "url": "https://www.producthunt.com/products/templify",
-        "timestamp": "2026-10-26T04:56:03-07:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Kairos",
-        "url": "https://www.producthunt.com/products/kairos-18",
-        "timestamp": "2026-11-07T08:38:24-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Burnstate",
-        "url": "https://www.producthunt.com/products/burnstate",
-        "timestamp": "2026-11-10T01:15:58-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Pocket Studio for Supabase",
-        "url": "https://www.producthunt.com/products/pocket-studio-for-supabase",
-        "timestamp": "2026-11-12T17:38:33-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
-        "title": "Replicate",
-        "url": "https://www.producthunt.com/products/replicate-10",
-        "timestamp": "2026-11-12T18:06:54-08:00",
-        "source": "Product Hunt — The best new products, every day"
-    },
-    {
         "title": "Brazil's Caixa insurer breach exposes names and tax IDs of all 7.6M customers",
         "url": "https://filemanager-cdn.mziq.com/published/3972906b-e50b-4f74-ab74-4d0d32125d11/9567a559-d20a-486e-a7ae-5c6bbc030c5e",
         "timestamp": "2026-11-13T16:48:23.191247",
@@ -29998,5 +29482,521 @@
         "url": "https://www.producthunt.com/products/instinct-3",
         "timestamp": "2026-12-11T05:47:06-08:00",
         "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "timestamp": "2026-12-15T07:33:01.940039",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Skydive",
+        "url": "https://openai.com/index/meet-skydive/",
+        "timestamp": "2026-12-15T07:33:01.940078",
+        "source": "Hacker News"
+    },
+    {
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "timestamp": "2026-12-15T07:33:01.940099",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+        "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+        "timestamp": "2026-12-15T07:33:01.940119",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How to get P-384 certificates from Let's Encrypt",
+        "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+        "timestamp": "2026-12-15T07:33:01.940137",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Technical Review at Oxide",
+        "url": "https://rfd.shared.oxide.computer/rfd/0801",
+        "timestamp": "2026-12-15T07:33:01.940155",
+        "source": "Hacker News"
+    },
+    {
+        "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+        "url": "https://github.com/ds-kimi/keytremor",
+        "timestamp": "2026-12-15T07:33:01.940172",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Unauthorized access to the information system of France's Ministry of Finance",
+        "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+        "timestamp": "2026-12-15T07:33:01.940188",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+        "url": "https://taggart-tech.com/edge/",
+        "timestamp": "2026-12-15T07:33:01.940205",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Gemini Agent",
+        "url": "https://gemini.google/overview/agent/",
+        "timestamp": "2026-12-15T07:33:01.940221",
+        "source": "Hacker News"
+    },
+    {
+        "title": "No home",
+        "url": "https://ethanmarcotte.com/wrote/no-home/",
+        "timestamp": "2026-12-15T07:33:01.940239",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I got hacked and now treat local security with more care",
+        "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+        "timestamp": "2026-12-15T07:33:01.940255",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Haiku Activity and Contract Report, November 2026",
+        "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+        "timestamp": "2026-12-15T07:33:01.940272",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+        "timestamp": "2026-12-15T07:33:01.940289",
+        "source": "Hacker News"
+    },
+    {
+        "title": "HashiCorp HCP Terraform is still down after the weekend",
+        "url": "https://status.hashicorp.com",
+        "timestamp": "2026-12-15T07:33:01.940305",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Go talks catalog: Explore Go conference talks",
+        "url": "https://talks.antonz.org/",
+        "timestamp": "2026-12-15T07:33:01.940321",
+        "source": "Hacker News"
+    },
+    {
+        "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+        "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+        "timestamp": "2026-12-15T07:33:01.940352",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Higher-order truths about chmess (2006)",
+        "url": "https://www.researchgate.net/publication/225950069_Higher-Order_Truths_About_Chmess",
+        "timestamp": "2026-12-15T07:33:01.940368",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+        "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+        "timestamp": "2026-12-15T07:33:01.940384",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+        "url": "https://twitter.com/paulg/status/2132515722815316160",
+        "timestamp": "2026-12-15T07:33:01.940400",
+        "source": "Hacker News"
+    },
+    {
+        "title": "LLM Memory Calculator",
+        "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+        "timestamp": "2026-12-15T07:33:01.940416",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Service Degradation on Microsoft 365",
+        "url": "https://status.cloud.microsoft/#2026-12-14",
+        "timestamp": "2026-12-15T07:33:01.940432",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Permission received from Arm to keep running this site",
+        "url": "https://arm.jonpalmisc.com/?date=20261214",
+        "timestamp": "2026-12-15T07:33:01.940448",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Brazil's Nubank will provide an MCP server for AI agents",
+        "url": "https://nu-mcp.nubank.com.br/?lang=en",
+        "timestamp": "2026-12-15T07:33:01.940464",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Simulating iOS and Android",
+        "url": "https://peachsim.com/why",
+        "timestamp": "2026-12-15T07:33:01.940480",
+        "source": "Hacker News"
+    },
+    {
+        "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+        "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+        "timestamp": "2026-12-15T07:33:01.940496",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+        "url": "https://news.ycombinator.com/item?id=50891739",
+        "timestamp": "2026-12-15T07:33:01.940513",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Grad – open-source post-training stack for developers",
+        "url": "https://github.com/gradiated/grad",
+        "timestamp": "2026-12-15T07:33:01.940529",
+        "source": "Hacker News"
+    },
+    {
+        "title": "GPUI Kit 1.0",
+        "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+        "timestamp": "2026-12-15T07:33:01.940546",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+        "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
+        "timestamp": "2026-12-15T07:33:02.130991",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Exopack – Make Claude Code Match the Figma Design",
+        "url": "https://exopack.dev",
+        "timestamp": "2026-12-15T07:33:02.131019",
+        "source": "Hacker News"
+    },
+    {
+        "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+        "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
+        "timestamp": "2026-12-15T07:33:02.131038",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Downfall of Atari (and Its Buried Video Games)",
+        "url": "https://www.youtube.com/watch?v=AfQ6HPiP-bY",
+        "timestamp": "2026-12-15T07:33:02.131058",
+        "source": "Hacker News"
+    },
+    {
+        "title": "OnlySpans: The advanced C# I used to make TinyFFR fast",
+        "url": "https://benbowen.blog/post/advanced-csharp-used-to-make-tinyffr",
+        "timestamp": "2026-12-15T07:33:02.131075",
+        "source": "Hacker News"
+    },
+    {
+        "title": "BYD's 5-minute EV chargers are coming to the UK",
+        "url": "https://electrek.co/2026/12/14/byd-5-minute-ev-chargers-are-coming-to-the-uk/",
+        "timestamp": "2026-12-15T07:33:02.131092",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Open 486",
+        "url": "https://open486.com/",
+        "timestamp": "2026-12-15T07:33:02.131109",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Regulation – Nigeria Opens Virtual Asset Office to Coordinate Crypto Regulation",
+        "url": "https://bitcoinke.io/2026/12/nigeria-inaugurates-virtual-asset-office/",
+        "timestamp": "2026-12-15T07:33:02.131126",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Bach and the Musical Möbius Strip",
+        "url": "https://plus.maths.org/topology-music-m-bius-strip",
+        "timestamp": "2026-12-15T07:33:02.131143",
+        "source": "Hacker News"
+    },
+    {
+        "title": "What Will Become of Writing?",
+        "url": "https://kangminsuk.com/what-will-become-of-writing/",
+        "timestamp": "2026-12-15T07:33:02.131162",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Why Your Plasma Table Jerks on Smooth Curves(Area-Optimal Tessellation Fixes It)",
+        "url": "https://rotarycam.app/blog/from-path-subdivision-to-area-optimal-tessellation/",
+        "timestamp": "2026-12-15T07:33:02.131178",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
+        "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+        "timestamp": "2026-12-15T07:33:02.131195",
+        "source": "Hacker News"
+    },
+    {
+        "title": "ByteDance, Alibaba, Tencent place $35B worth of Nvidia chip orders [Oct 2026]",
+        "url": "https://www.reuters.com/business/retail-consumer/bytedance-alibaba-tencent-place-over-35-billion-worth-nvidia-chip-orders-2026-10-20/",
+        "timestamp": "2026-12-15T07:33:02.131223",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: BackTape – a language whose compiled programs turn back to source",
+        "url": "https://github.com/BackTape-Language/backtape",
+        "timestamp": "2026-12-15T07:33:02.131244",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Freefall – Open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "timestamp": "2026-12-15T07:33:02.131261",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Canvas: A New Foundation for Graphics in Emacs",
+        "url": "https://emacsconf.org/2026/talks/canvas/",
+        "timestamp": "2026-12-15T07:33:02.131279",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Parallel – run many Claude Code agents side by side, each in its own worktree",
+        "url": "https://github.com/tjag01/parallel",
+        "timestamp": "2026-12-15T07:33:02.131295",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Echoes of long-gone terminal bugs",
+        "url": "https://history.scottyterm.com/notes/terminal-bugs/",
+        "timestamp": "2026-12-15T07:33:02.131312",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Completing My Tenure as (Now Former) Director of NSA",
+        "url": "https://ezmon-e.com/a/@robertviragh/s/completing-my-tenure-as-director-of-nsa-a434ed72",
+        "timestamp": "2026-12-15T07:33:02.131328",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Minutes Transcript: Anthropic CEO Dario Amodei on the Promises and Perils of AI",
+        "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+        "timestamp": "2026-12-15T07:33:02.131344",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
+        "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+        "timestamp": "2026-12-15T07:33:02.131360",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Leo Tolstoy's Family Recipe for Mac and Cheese (2025)",
+        "url": "https://www.openculture.com/2025/05/leo-tolstoys-family-recipe-for-mac-and-cheese.html",
+        "timestamp": "2026-12-15T07:33:02.131377",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Global illumination demo in the browser. Built with GPT-6.3 Astra",
+        "url": "https://twitter.com/Dimillian/status/2131676819099361417",
+        "timestamp": "2026-12-15T07:33:02.131395",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Zero-allocation,C99 lossless compression codec for typed sensor telemetry",
+        "url": "https://github.com/asthanarht/telepack-c99/",
+        "timestamp": "2026-12-15T07:33:02.131413",
+        "source": "Hacker News"
+    },
+    {
+        "title": "What I learned from auditing 360 GitHub repositories for code quality",
+        "url": "https://blog.assad.fr/en/post/automated-code-quality-audit-360-github-repositories/",
+        "timestamp": "2026-12-15T07:33:02.131429",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Do Food Lovers Still Need MFK Fisher?",
+        "url": "https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html",
+        "timestamp": "2026-12-15T07:33:02.131446",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+        "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+        "timestamp": "2026-12-15T07:33:02.131464",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Go Contributions in the LLM Era",
+        "url": "https://go.dev/blog/llm-era",
+        "timestamp": "2026-12-15T07:33:02.131488",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Src layout vs. flat layout – Python Packaging User Guide",
+        "url": "https://packaging.python.org/en/latest/discussions/src-layout-vs-flat-layout/",
+        "timestamp": "2026-12-15T07:33:02.131504",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How difficult is it to make AI video gen more realistic for frontier models?",
+        "url": "https://news.ycombinator.com/item?id=50901528",
+        "timestamp": "2026-12-15T07:33:02.131522",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+        "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+        "timestamp": "2026-12-14T11:19:51Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "The DEV Gift Exchange",
+        "url": "https://dev.to/javz/the-dev-gift-exchange-2ob8",
+        "timestamp": "2026-12-14T12:51:47Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "music monday",
+        "url": "https://dev.to/necoz/music-monday-3ifp",
+        "timestamp": "2026-12-14T14:06:30Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "The ADK Hello World on Gemma 4, From a 4 GB Laptop GPU",
+        "url": "https://dev.to/gde/the-adk-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-5a4o",
+        "timestamp": "2026-12-12T22:46:12Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Workspace MCP at General Availability: Deploying and Configuring It With Claude Code",
+        "url": "https://dev.to/gde/workspace-mcp-at-general-availability-deploying-and-configuring-it-with-claude-code-12cl",
+        "timestamp": "2026-12-11T23:39:39Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "SocialInbox",
+        "url": "https://www.producthunt.com/products/socialinbox",
+        "timestamp": "2026-12-12T10:08:33-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Sunzu",
+        "url": "https://www.producthunt.com/products/sunzu",
+        "timestamp": "2026-12-01T15:56:17-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Workout Notes: Gym Tracker Log",
+        "url": "https://www.producthunt.com/products/workout-notes-gym-tracker-log",
+        "timestamp": "2026-12-13T15:34:53-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Ralio",
+        "url": "https://www.producthunt.com/products/ralio",
+        "timestamp": "2026-12-11T09:21:57-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Yeponit",
+        "url": "https://www.producthunt.com/products/yeponit",
+        "timestamp": "2026-12-11T20:05:42-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Oey! by VoiceTaking",
+        "url": "https://www.producthunt.com/products/voicetaking",
+        "timestamp": "2026-12-12T19:45:22-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+        "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+        "timestamp": "Tue, 15 Dec 2026 01:06:42 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+        "timestamp": "Tue, 15 Dec 2026 00:46:47 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+        "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+        "timestamp": "Mon, 14 Dec 2026 23:13:28 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "timestamp": "Mon, 14 Dec 2026 20:41:52 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "timestamp": "Mon, 14 Dec 2026 19:38:11 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+        "timestamp": "Mon, 14 Dec 2026 19:32:28 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+        "timestamp": "Mon, 14 Dec 2026 19:20:57 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+        "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+        "timestamp": "Mon, 14 Dec 2026 19:13:47 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Disney+ will soon include TikTok videos from fans and creators",
+        "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+        "timestamp": "Mon, 14 Dec 2026 18:17:53 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+        "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+        "timestamp": "Mon, 14 Dec 2026 17:49:03 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+        "timestamp": "Mon, 14 Dec 2026 17:00:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Google’s new Gemini agent takes on Muse and Instinct",
+        "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "timestamp": "Mon, 14 Dec 2026 17:00:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Vay is bringing its remotely driven cars to robotaxi country",
+        "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+        "timestamp": "Mon, 14 Dec 2026 16:42:43 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+        "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+        "timestamp": "Mon, 14 Dec 2026 16:38:52 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+        "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+        "timestamp": "Mon, 14 Dec 2026 16:21:38 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Clarifying random() Cache",
+        "url": "https://css-tricks.com/css-random-cache/",
+        "timestamp": "Mon, 14 Dec 2026 14:48:55 +0000",
+        "source": "CSS-Tricks"
     }
 ]
