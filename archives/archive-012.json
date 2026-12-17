@@ -23614,5 +23614,275 @@
         "url": "https://teslameter.teramips.com/v/demo-model-3",
         "timestamp": "2026-11-14T20:37:42.585474",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: RedHands – MCP for multi-stage offensive security tools",
+        "url": "https://github.com/yasindce1998/redhands",
+        "timestamp": "2026-11-14T20:37:42.585508",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Beating the Frontier on NetHack",
+        "url": "https://antithesis.com/blog/2026/nethack/",
+        "timestamp": "2026-11-14T20:37:42.585540",
+        "source": "Hacker News"
+    },
+    {
+        "title": "RISC-V assembly course – ASM Editor",
+        "url": "https://asm-editor.specy.app/learn/courses/risc-v",
+        "timestamp": "2026-11-14T20:37:42.585572",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Building an Agentic Loop in Temporal",
+        "url": "https://cadenya.com/handwritten/agentic-loop-in-temporal",
+        "timestamp": "2026-11-14T20:37:42.585605",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Blindsight",
+        "url": "https://en.wikipedia.org/wiki/Blindsight",
+        "timestamp": "2026-11-14T20:37:42.585637",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I built an arcade plugin within ChatGPT",
+        "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae4d461a6d081919bef5e8d8c6516ff",
+        "timestamp": "2026-11-14T20:37:42.585673",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Herdr for iPhone, iPad and Android",
+        "url": "https://herdr.dev/mobile/",
+        "timestamp": "2026-11-14T20:37:42.585705",
+        "source": "Hacker News"
+    },
+    {
+        "title": "We tested eight new decision models. None got more right than the one we use",
+        "url": "https://plainlamp.com/blog/new-decision-models",
+        "timestamp": "2026-11-14T20:37:42.585738",
+        "source": "Hacker News"
+    },
+    {
+        "title": "df-script – 43kB zero-dependency DataFrame engine for TypeScript and JavaScript",
+        "url": "https://df-script.js.org/",
+        "timestamp": "2026-11-14T20:37:42.585770",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Tensor Seeks Layout: Formalizing Layout Selection for ML Compilers",
+        "url": "https://arxiv.org/abs/2608.21555",
+        "timestamp": "2026-11-14T20:37:42.585802",
+        "source": "Hacker News"
+    },
+    {
+        "title": "AI Company Employees Should Unionize",
+        "url": "https://www.astralcodexten.com/p/ai-company-employees-should-unionize",
+        "timestamp": "2026-11-14T20:37:42.585834",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Building a Ethernet Switch ASIC chip",
+        "url": "https://essenceia.github.io/projects/expresso/",
+        "timestamp": "2026-11-14T20:37:42.585866",
+        "source": "Hacker News"
+    },
+    {
+        "title": "San Francisco weighs limits on self-checkout stations",
+        "url": "https://abc7news.com/post/san-francisco-weighs-limits-checkout-stations/19990668/",
+        "timestamp": "2026-11-14T20:37:42.585897",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Loft – offline Q&A over your local files, with citations (llama.cpp)",
+        "url": "https://github.com/nwaoga/loft",
+        "timestamp": "2026-11-14T20:37:42.585929",
+        "source": "Hacker News"
+    },
+    {
+        "title": "WhatWeRun, a database of real production AI agent stacks",
+        "url": "https://whatwerun.dev",
+        "timestamp": "2026-11-14T20:37:42.585961",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Can't Beat Free: Gemma 4 31B on AMD Token Lab, with a Local Chat Page and an ADK Agent",
+        "url": "https://dev.to/gde/cant-beat-free-gemma-4-31b-on-amd-token-lab-with-a-local-chat-page-and-an-adk-agent-c5b",
+        "timestamp": "2026-11-13T16:49:06Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Antelog",
+        "url": "https://www.producthunt.com/products/antelog",
+        "timestamp": "2026-11-09T21:38:22-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Aboard Sign",
+        "url": "https://www.producthunt.com/products/aboard-sign",
+        "timestamp": "2026-11-05T14:21:53-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "CodeMesh",
+        "url": "https://www.producthunt.com/products/codemesh-2",
+        "timestamp": "2026-11-13T01:07:28-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Tesla opens Cybercab pre-orders ‘for personal use,’ with geo restrictions and a $299 monthly fee",
+        "url": "https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/",
+        "timestamp": "Sat, 14 Nov 2026 20:04:44 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Got an iPhone Duo? These 9 settings make it easier to use",
+        "url": "https://techcrunch.com/2026/11/14/got-an-iphone-duo-these-9-settings-make-it-easier-to-use/",
+        "timestamp": "Sat, 14 Nov 2026 18:00:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Transportation secretary blames ‘routine’ equipment upgrade for grounding flights nationwide",
+        "url": "https://techcrunch.com/2026/11/14/transportation-secretary-blames-routine-equipment-upgrade-for-grounding-flights-nationwide/",
+        "timestamp": "Sat, 14 Nov 2026 17:45:04 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "url": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "timestamp": "Sat, 14 Nov 2026 17:30:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Asian governments react to Nvidia CEO Jensen Huang’s exit",
+        "url": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
+        "timestamp": "Sat, 14 Nov 2026 16:34:15 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "How did Woz write the Apple 1 BASIC before building the computer?",
+        "url": "https://retrocomputing.stackexchange.com/questions/17957",
+        "timestamp": "2026-11-15T00:19:23.578215",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
+        "url": "https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html",
+        "timestamp": "2026-11-15T00:19:23.578382",
+        "source": "Hacker News"
+    },
+    {
+        "title": "L3Harris statement on the Nov. 13 ground stop",
+        "url": "https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-statement-nov-13-ground-stop",
+        "timestamp": "2026-11-15T00:19:23.578681",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Write your own kernel optimiser",
+        "url": "https://blog.csongor.co.uk/cachet-grids-and-tiles/",
+        "timestamp": "2026-11-15T00:19:23.578743",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Possible Futures",
+        "url": "https://borretti.me/article/possible-futures",
+        "timestamp": "2026-11-15T00:19:23.578931",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Dartmouth (Guarini) will not admit math PhD cohort this year",
+        "url": "https://www.thedartmouth.com/article/2026/11/gandhi-fagell-guarini-will-not-admit-math-ph-d-cohort-this-year",
+        "timestamp": "2026-11-15T00:19:23.579097",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Trolls Among Us I",
+        "url": "https://www.nytimes.com/2008/08/03/magazine/03trolls-t.html",
+        "timestamp": "2026-11-15T00:19:23.654197",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The AI revolution is leaving younger tech workers behind",
+        "url": "https://twitter.com/KobeissiLetter/status/2121689817301819425",
+        "timestamp": "2026-11-15T00:19:23.654241",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Thunder/Lighting Distance Game",
+        "url": "https://five-mississippi.com/",
+        "timestamp": "2026-11-15T00:19:23.654278",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Lazarus: Backdooring LLMs by editing ten neurons",
+        "url": "https://twitter.com/DimitrisPapail/status/2120245027804705121",
+        "timestamp": "2026-11-15T00:19:23.654312",
+        "source": "Hacker News"
+    },
+    {
+        "title": "DeepSeek's New LLM Engine Just Made GPUs 3x More Valuable [video]",
+        "url": "https://www.youtube.com/watch?v=2K_Rm8cho1I",
+        "timestamp": "2026-11-15T00:19:23.654370",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How can I simplify using a helper class to pass multiple parameters to co_await?",
+        "url": "https://devblogs.microsoft.com/oldnewthing/20261113-00/?p=112856/",
+        "timestamp": "2026-11-15T00:19:23.654422",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: I made a tiny HN-style forum for small communities",
+        "url": "https://github.com/skorokithakis/soliloquy",
+        "timestamp": "2026-11-15T00:19:23.654459",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Single instruction, multiple threads (SIMT)",
+        "url": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_threads",
+        "timestamp": "2026-11-15T00:19:23.654491",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Pi-Cam-IR-A",
+        "url": "https://studiowetware.com/pi-cam-ir-a/",
+        "timestamp": "2026-11-15T00:19:23.654527",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Let Me Let You Own Your Data",
+        "url": "https://www.willett.io/posts/data/",
+        "timestamp": "2026-11-15T00:19:23.654561",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A petition to reinstate Jensen Huang as Nvidia CEO has over 100k signatures",
+        "url": "https://www.businessinsider.com/petition-reinstate-jensen-huang-nvidia-elon-musk-2026-11",
+        "timestamp": "2026-11-15T00:19:23.654593",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Can you install two hot-patches if Windows Update checks for existing patches?",
+        "url": "https://devblogs.microsoft.com/oldnewthing/20261109-00/?p=112841/",
+        "timestamp": "2026-11-15T00:19:23.654627",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Flipping Toshiba 110CT Satellites (2023)",
+        "url": "https://dankpads.com/uncategorized/flipping-toshiba-110ct-satellites/",
+        "timestamp": "2026-11-15T00:19:23.654659",
+        "source": "Hacker News"
+    },
+    {
+        "title": "DeepSeek releases API for its apps along with open source front end",
+        "url": "https://twitter.com/deepseek_ai/status/2121247896918253875",
+        "timestamp": "2026-11-15T00:19:23.654696",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: Is post-training make AI models dumber?",
+        "url": "https://news.ycombinator.com/item?id=50502344",
+        "timestamp": "2026-11-15T00:19:23.654729",
+        "source": "Hacker News"
     }
 ]
