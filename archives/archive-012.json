@@ -24622,5 +24622,287 @@
         "url": "https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html",
         "timestamp": "2026-11-15T19:57:34.690801",
         "source": "Hacker News"
+    },
+    {
+        "title": "Eclipse Mosquitto – An open source MQTT broker",
+        "url": "https://github.com/eclipse-mosquitto/mosquitto",
+        "timestamp": "2026-11-15T19:57:34.690818",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Notes on Mathematics for Engineers (1959) [pdf]",
+        "url": "https://websites.umich.edu/~ners311/CourseLibrary/MathNotes.pdf",
+        "timestamp": "2026-11-15T19:57:34.690851",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Eval Awareness vs. Eval Paranoia",
+        "url": "https://www.lesswrong.com/posts/mepsi7JNKYejq9wry/eval-awareness-vs-eval-paranoia",
+        "timestamp": "2026-11-15T19:57:34.690868",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Clice v1.0 Released: Welcome to Modern C++",
+        "url": "https://ykiko.me/en/articles/2105384023094834022/",
+        "timestamp": "2026-11-15T19:57:34.690901",
+        "source": "Hacker News"
+    },
+    {
+        "title": "20 Years of Pyrolog",
+        "url": "https://pypy.org/posts/2026/11/20-years-of-pyrolog.html",
+        "timestamp": "2026-11-15T19:57:34.690949",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Bullet Dodged",
+        "url": "https://idiotking.org/archives/2026/10/bullet-dodged-3/",
+        "timestamp": "2026-11-15T19:57:34.690965",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How to read codes from (many) IR remote controls with as little code as possible",
+        "url": "https://bitbanksoftware.blogspot.com/2026/11/how-to-read-codes-from-many-ir-remote.html",
+        "timestamp": "2026-11-15T19:57:34.691061",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Does until it doesn't and doesn't until it does",
+        "url": "https://rodneybrooks.com/does-until-it-doesnt-and-doesnt-until-it-does/",
+        "timestamp": "2026-11-15T19:57:34.798788",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A History of Telephone Speaking Clocks",
+        "url": "https://www.youtube.com/watch?v=A6SK0xeZztM",
+        "timestamp": "2026-11-15T19:57:34.798817",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Perfectclone – Yoink the source code of any website, not an AI clone",
+        "url": "https://github.com/eshaangulati123/perfectclone",
+        "timestamp": "2026-11-15T19:57:34.798836",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The End of the Hard-Coded GUI",
+        "url": "https://deadneurons.substack.com/p/the-end-of-the-hard-coded-gui",
+        "timestamp": "2026-11-15T19:57:34.798854",
+        "source": "Hacker News"
+    },
+    {
+        "title": "F/OSS Comics #15: BSD Unix, Part 5 – Bringing TCP/IP to BSD",
+        "url": "https://fosscomics.com/posts/15.%20BSD%20Unix%20Part%205%20-%20The%20Development%20of%20TCP-IP/",
+        "timestamp": "2026-11-15T19:57:34.798871",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Paradigm Puzzles",
+        "url": "https://www.paradigm.xyz/puzzles",
+        "timestamp": "2026-11-15T19:57:34.798888",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Static recompiler that runs Windows x64 on Apple Silicon",
+        "url": "https://github.com/Sahilg93/arm64-recompiler",
+        "timestamp": "2026-11-15T19:57:34.798904",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Lunar Module – a beginner Python editor",
+        "url": "https://lunar-module.pages.dev",
+        "timestamp": "2026-11-15T19:57:34.798921",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Squeezing Java's MemorySegment",
+        "url": "https://hannomalie.github.io/posts/squeezing-java-memorysegment.html",
+        "timestamp": "2026-11-15T19:57:34.798941",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Do House members' stock trades beat the market? A test of 8,900 trades",
+        "url": "https://arkanumdata.com/research/house-trades",
+        "timestamp": "2026-11-15T19:57:34.798961",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: ChatGPT broken, is it just me?",
+        "url": "https://news.ycombinator.com/item?id=50509997",
+        "timestamp": "2026-11-15T19:57:34.798978",
+        "source": "Hacker News"
+    },
+    {
+        "title": "No Free Lunch, No Free Rollback: Where Agents Need Engineers",
+        "url": "https://dorcohen.dev/posts/no-free-lunch-no-free-rollback/",
+        "timestamp": "2026-11-15T19:57:34.798995",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A live service duress prototype",
+        "url": "https://github.com/Ymsniper/vault-share",
+        "timestamp": "2026-11-15T19:57:34.799011",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Handwriting, as a Font",
+        "url": "https://ductus.sorenblank.com",
+        "timestamp": "2026-11-15T19:57:34.799038",
+        "source": "Hacker News"
+    },
+    {
+        "title": "ULA suffers first total mission failure with loss of Vulcan rocket carrying 40 A",
+        "url": "https://spaceflightnow.com/2026/11/15/ula-suffers-first-total-mission-failure-with-loss-of-vulcan-rocket-carrying-40-amazon-leo-satellites/",
+        "timestamp": "2026-11-15T19:57:34.799059",
+        "source": "Hacker News"
+    },
+    {
+        "title": "DeepSeek Chat Demo: A static chat app powered by the DeepSeek API",
+        "url": "https://github.com/deepseek-ai/chat-demo",
+        "timestamp": "2026-11-15T19:57:34.799077",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Gami.Fied – Open-source, self-hosted gamification engine (AGPL-3.0)",
+        "url": "https://gami.fied.cc/",
+        "timestamp": "2026-11-15T19:57:34.799094",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Parents pay $75k for Alpha's AI school. Half of its students missed math target",
+        "url": "https://fortune.com/2026/11/14/alpha-school-ai-students-tuition-learning-goals/",
+        "timestamp": "2026-11-15T19:57:34.799112",
+        "source": "Hacker News"
+    },
+    {
+        "title": "ULA Vulcan suffers anomaly after return-to-flight launch from Cape Canaveral",
+        "url": "https://www.floridatoday.com/story/tech/science/space/2026/11/15/ula-vulcan-rocket-suffers-anomaly-after-return-to-flight-launch-from-cape-canaveral-florida/92797037007/",
+        "timestamp": "2026-11-15T19:57:34.799129",
+        "source": "Hacker News"
+    },
+    {
+        "title": "First pre-2020 long-form writing detected as 100% AI by Pangram",
+        "url": "https://twitter.com/max_spero_/status/2122032840204226687",
+        "timestamp": "2026-11-15T19:57:34.799146",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: NotificationNanny",
+        "url": "https://github.com/chessper53/NotificationNanny",
+        "timestamp": "2026-11-15T19:57:34.799164",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Go and Dart Break into Tiobe Index Top",
+        "url": "https://www.i-programmer.info/news/98-languages/19274-go-and-dart-break-into-tiobe-index.html",
+        "timestamp": "2026-11-15T19:57:34.799181",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: DeclineKit – Open-source failed payment recovery for Stripe",
+        "url": "https://github.com/jmcbca04/declinekit",
+        "timestamp": "2026-11-15T19:57:34.799198",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Driving a Tesla Model 3 with a Nintendo Switch 2",
+        "url": "https://cancommander.com/switch-2-tesla/",
+        "timestamp": "2026-11-15T19:57:34.799216",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Jensen Huang discusses comeback as Nvidia CEO with allies",
+        "url": "https://www.ft.com/content/45383d86-33c4-4d99-86e5-5e058d3567c1",
+        "timestamp": "2026-11-15T19:57:34.799232",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Lightweight Apple Glasses rumored for WWDC 2027",
+        "url": "https://appleinsider.com/articles/26/11/15/lightweight-apple-glasses-rumored-for-wwdc-2027-reveal",
+        "timestamp": "2026-11-15T19:57:34.799249",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ten years, thousands of staff, and a billion dollars: inside Grand Theft Auto VI",
+        "url": "https://www.theguardian.com/games/ng-interactive/2026/nov/15/grand-theft-auto-vi-inside-rockstar-games",
+        "timestamp": "2026-11-15T19:57:34.799265",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Optimizing On-Device Inference for Apple Silicon",
+        "url": "https://www.perplexity.ai/hub/blog/optimizing-on-device-inference-for-apple-silicon",
+        "timestamp": "2026-11-15T19:57:34.799282",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Protomaps: Self-hosting map tiles has gotten cheap and easy",
+        "url": "https://bruceroettgers.eu/blog/protomaps/",
+        "timestamp": "2026-11-15T19:57:34.799317",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ghost Rovers: I Called 12 Machines NASA Left Behind. One Picked Up.",
+        "url": "https://dev.to/earlgreyhot1701d/ghost-rovers-i-called-12-machines-nasa-left-behind-one-picked-up-2575",
+        "timestamp": "2026-11-15T04:00:28Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Cat Mutilation Successful!! 🛸 Welcome New Members!! 🐈🎉",
+        "url": "https://dev.to/necoz/cat-mutilation-successful-welcome-new-members-4bj4",
+        "timestamp": "2026-11-15T10:01:42Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "🐱 The Great Cat Party on necoz Planet! 🚀Python variable",
+        "url": "https://dev.to/necoz/the-great-cat-party-on-necoz-planet-python-variable-1cgf",
+        "timestamp": "2026-11-15T14:49:57Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "When to Skip Your Gem Cooldown",
+        "url": "https://dev.to/cseeman/when-to-skip-your-gem-cooldown-49ph",
+        "timestamp": "2026-11-09T21:29:51Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Perit Marketplace",
+        "url": "https://www.producthunt.com/products/perit-marketplace",
+        "timestamp": "2026-11-14T21:04:05-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Flaming Hydra’s new Kickstarter campaign rethinks e-book ownership and digital lending",
+        "url": "https://techcrunch.com/2026/11/15/flaming-hydras-new-kickstarter-campaign-rethinks-e-book-ownership-and-digital-lending/",
+        "timestamp": "Sun, 15 Nov 2026 18:29:14 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "TechCrunch Mobility: The Nvidia backup plan for China’s self-driving industry",
+        "url": "https://techcrunch.com/2026/11/15/techcrunch-mobility-the-nvidia-backup-plan-for-chinas-self-driving-industry/",
+        "timestamp": "Sun, 15 Nov 2026 17:05:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "The tech products we enthusiastically recommend this holiday season",
+        "url": "https://techcrunch.com/2026/11/15/the-tech-products-we-enthusiastically-recommend-this-holiday-season/",
+        "timestamp": "Sun, 15 Nov 2026 16:00:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Old Bitly Links Are Being Hijacked",
+        "url": "https://ransomnews.com/burger-king-tweet-bitly-link-hijack-2026/",
+        "timestamp": "2026-11-15T23:55:39.413022",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Preserving 30 Years of Salon Journalism",
+        "url": "https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/",
+        "timestamp": "2026-11-15T23:55:39.413067",
+        "source": "Hacker News"
+    },
+    {
+        "title": "WebGL Flight Simulator with seed generated terrain",
+        "url": "https://baron.by.dai.studio/",
+        "timestamp": "2026-11-15T23:55:39.413140",
+        "source": "Hacker News"
     }
 ]
