@@ -1,209 +1,5 @@
 [
     {
-        "title": "Chemical spills into drainage ditch at SpaceXAI in Southaven",
-        "url": "https://wreg.com/news/chemical-spills-into-drainage-ditch-at-spacexai-in-southaven/",
-        "timestamp": "2026-11-15T23:55:39.413163",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: The Last Complication, a Zachtronics-style watchmaking puzzle game",
-        "url": "https://lastcomplication.com/",
-        "timestamp": "2026-11-15T23:55:39.413253",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Your Agent Will Pick the Hackable One",
-        "url": "https://geoffstearns.com/blog/your-agent-will-pick-the-hackable-one/",
-        "timestamp": "2026-11-15T23:55:39.413296",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Jensen Huang might return to Nvidia as CEO",
-        "url": "https://www.reuters.com/world/china/jensen-huang-discusses-comeback-nvidia-ceo-with-allies-ft-reports-2026-11-15/",
-        "timestamp": "2026-11-15T23:55:39.413381",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The Hofmann Wobble: Wikipedia and the problem of historical memory",
-        "url": "https://harpers.org/archive/2023/12/the-hofmann-wobble-wikipedia-and-the-problem-of-historical-memory/",
-        "timestamp": "2026-11-15T23:55:39.413402",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Aspidistra: A British wartime radio transmitter used for MitM attacks",
-        "url": "https://en.wikipedia.org/wiki/Aspidistra_(transmitter)",
-        "timestamp": "2026-11-15T23:55:39.413443",
-        "source": "Hacker News"
-    },
-    {
-        "title": "A DrRacket style editor for Clojure with some Lisp Machine inspired features",
-        "url": "https://jonquil.b12n.app/",
-        "timestamp": "2026-11-15T23:55:39.413463",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Keylogger Detection and Containment [pdf]",
-        "url": "https://www.cs.vu.nl/~ast/Theses/ortolani-thesis.pdf",
-        "timestamp": "2026-11-15T23:55:39.413484",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Vulcan rocket fails during return-to-flight launch, 40 Amazon satellites lost",
-        "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-vulcan-centaur-return-to-flight-amazon-leo-internet-satellite-launch",
-        "timestamp": "2026-11-15T23:55:39.413525",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Ask HN: Stripe closed us after one $1,500 invoice and never asked for evidence",
-        "url": "https://news.ycombinator.com/item?id=50510042",
-        "timestamp": "2026-11-15T23:55:39.413566",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Boeing-Lockheed rocket fails mid-flight, destroys payload of Amazon satellites",
-        "url": "https://www.reuters.com/business/aerospace-defense/us-rocket-fails-after-launch-payload-amazon-internet-satellites-destroyed-2026-11-15/",
-        "timestamp": "2026-11-15T23:55:39.413608",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The Lancet Commission on 21st century global threats to health",
-        "url": "https://www.thelancet.com/commissions-do/global-threats-to-health",
-        "timestamp": "2026-11-15T23:55:39.549237",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Parcel: A desktop mail client for Linux, built with Zig",
-        "url": "https://tangled.org/rockorager.dev/parcel",
-        "timestamp": "2026-11-15T23:55:39.549273",
-        "source": "Hacker News"
-    },
-    {
-        "title": "How do groups work on Linux? (2017)",
-        "url": "https://jvns.ca/blog/2017/11/20/groups/",
-        "timestamp": "2026-11-15T23:55:39.549298",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The single router in southern Arkansas that ground air travel to a halt",
-        "url": "https://www.msn.com/en-us/news/other/the-single-router-in-southern-arkansas-that-ground-air-travel-to-a-halt/ar-AA2hs7wV",
-        "timestamp": "2026-11-15T23:55:39.549320",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Estonia to close all border crossings with Russia after attack on drone maker",
-        "url": "https://www.theguardian.com/world/2026/nov/15/estonia-to-close-all-border-crossings-with-russia-after-attack-on-drone-maker",
-        "timestamp": "2026-11-15T23:55:39.549341",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Wipeout-style mini racer written in C++ compiled to WASM for browser",
-        "url": "https://gamedevpl.github.io/silnik3d-od-zera/demko/",
-        "timestamp": "2026-11-15T23:55:39.549364",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Why your Wi-Fi slows down when more devices connect",
-        "url": "https://www.engadget.com/2313934/wifi-slows-down-when-devices-connect/",
-        "timestamp": "2026-11-15T23:55:39.549385",
-        "source": "Hacker News"
-    },
-    {
-        "title": "How to Get Mentorship",
-        "url": "https://mirawelner.com/posts/cube.html",
-        "timestamp": "2026-11-15T23:55:39.549408",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Reddit's traffic is down 13%, partly thanks to AI Overviews",
-        "url": "https://www.businessinsider.com/reddit-traffic-down-13-percent-similarweb-google-ai-overviews-2026-11",
-        "timestamp": "2026-11-15T23:55:39.549428",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Rebuild it from the picture Dynamic Programming",
-        "url": "https://nokku.payanai.com/interview-prep/dsa/dynamic-programming",
-        "timestamp": "2026-11-15T23:55:39.549449",
-        "source": "Hacker News"
-    },
-    {
-        "title": "A step toward defining the Standard Model on a lattice",
-        "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-        "timestamp": "2026-11-15T23:55:39.549471",
-        "source": "Hacker News"
-    },
-    {
-        "title": "GLM Models Cut AI Coding Costs 90% for 2k Engineers",
-        "url": "https://finance.biggo.com/news/71888475bad974d6",
-        "timestamp": "2026-11-15T23:55:39.549494",
-        "source": "Hacker News"
-    },
-    {
-        "title": "When Failure Becomes Expensive: How Systems Reorder What Is Worth Protecting",
-        "url": "https://notesonordering.substack.com/",
-        "timestamp": "2026-11-15T23:55:39.549536",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Extinct 'vampire camel' once stalked North American plains – Science – AAAS",
-        "url": "https://www.science.org/content/article/extinct-vampire-camel-once-stalked-north-american-plains?referrer=https%3A%2F%2Fmastodon.social%2F",
-        "timestamp": "2026-11-15T23:55:39.549556",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Building a Company Without Losing Your Marriage",
-        "url": "https://founderreports.com/interview/what-a-startup-does-to-a-founders-marriage/",
-        "timestamp": "2026-11-15T23:55:39.549577",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The Joy of Fuck-You Money (2018)",
-        "url": "https://thedeepdish.org/fuck-you-money/",
-        "timestamp": "2026-11-15T23:55:39.549597",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The Lyttle Lytton Contest 2026 winners",
-        "url": "https://adamcadre.ac/lyttle/2026.html",
-        "timestamp": "2026-11-15T23:55:39.549617",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Shen-rust, A port of the Shen programming language to Rust",
-        "url": "https://github.com/pyrex41/shen-rust",
-        "timestamp": "2026-11-15T23:55:39.549660",
-        "source": "Hacker News"
-    },
-    {
-        "title": "VisualBasic.World: A gallery of Planet Source Code programs from 1997 to 2012",
-        "url": "https://visualbasic.world/",
-        "timestamp": "2026-11-15T23:55:39.549681",
-        "source": "Hacker News"
-    },
-    {
-        "title": "How I Remember the Byrds",
-        "url": "https://auxiliarymemory.com/2026/11/15/how-i-remember-the-byrds/",
-        "timestamp": "2026-11-15T23:55:39.549701",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-        "timestamp": "2026-11-15T23:55:39.549766",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Huang Discusses Comeback as Nvidia Chief with Allies, FT Says",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-15/huang-discusses-comeback-as-nvidia-chief-with-allies-ft-says",
-        "timestamp": "2026-11-15T23:55:39.549787",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Skillset: Easily curate and install agent skills collection",
-        "url": "https://github.com/itsmeyaw/skillset",
-        "timestamp": "2026-11-15T23:55:39.549807",
-        "source": "Hacker News"
-    },
-    {
         "title": "RouterOS – Wayback Machine",
         "url": "https://web.archive.org/web/20240913021822/http://192.168.1.1/",
         "timestamp": "2026-11-15T23:55:39.549829",
@@ -29997,6 +29793,210 @@
         "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
         "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
         "timestamp": "Thu, 17 Dec 2026 20:52:29 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Mathocalypse Tracker",
+        "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+        "timestamp": "2026-12-18T02:44:14.029959",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
+        "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
+        "timestamp": "2026-12-18T02:44:14.030737",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I ran out of money, spent savings on a prostitute, and became a commie",
+        "url": "https://docs.google.com/document/d/1Am8bYA1aoXuSGFg7w7NjlHXFZiSAEt_oAVITPYdNRGo/edit?tab=t.0",
+        "timestamp": "2026-12-18T02:44:14.105072",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The path to an AI-native SDLC: where and how to start",
+        "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+        "timestamp": "2026-12-18T02:44:14.105118",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+        "url": "https://hemanth1999k.github.io/ai-code-review/",
+        "timestamp": "2026-12-18T02:44:14.105154",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Making a Tiny FPGA and MCU SoM",
+        "url": "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html",
+        "timestamp": "2026-12-18T02:44:14.105188",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The AI Native Dictionary for 2027",
+        "url": "https://keithbrown.com/ai-native-dictionary-2027",
+        "timestamp": "2026-12-18T02:44:14.105223",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Can I play Fortnite on Linux?",
+        "url": "https://www.epicgames.com/help/fortnite-battle-royale-c-34254770/technical-support-c-38015632/can-i-play-fortnite-on-linux-a22610900",
+        "timestamp": "2026-12-18T02:44:14.105260",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Booking.com warns of third-party breach exposing IDs",
+        "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+        "timestamp": "2026-12-18T02:44:14.105293",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Approaching 30",
+        "url": "https://guzey.com/approaching-30/",
+        "timestamp": "2026-12-18T02:44:14.105326",
+        "source": "Hacker News"
+    },
+    {
+        "title": "\"s&box\" game engine is now free",
+        "url": "https://store.steampowered.com/news/app/590830/view/699909759597283363",
+        "timestamp": "2026-12-18T02:44:14.105359",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Is Climate Change Accelerating?",
+        "url": "https://www.nationalgeographic.com/environment/article/is-climate-change-accelerating",
+        "timestamp": "2026-12-18T02:44:14.105392",
+        "source": "Hacker News"
+    },
+    {
+        "title": "US officials found forever chemicals from sewage sludge in milk and beef",
+        "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+        "timestamp": "2026-12-18T02:44:14.105424",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Collaboration Beats Routing",
+        "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
+        "timestamp": "2026-12-18T02:44:14.105488",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Domains You Won't Hate",
+        "url": "https://domaame.com/",
+        "timestamp": "2026-12-18T02:44:14.105519",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Engineering for Autonomous Shipping",
+        "url": "https://www.coderabbit.ai/blog/engineering-for-autonomous-shipping",
+        "timestamp": "2026-12-18T02:44:14.105551",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Founder's Series Methanol",
+        "url": "https://shop.terraformindustries.com/",
+        "timestamp": "2026-12-18T02:44:14.105588",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Cateno – A minimal chain-reaction puzzle inspired by 2048 and Threes",
+        "url": "https://playcateno.com/",
+        "timestamp": "2026-12-18T02:44:14.105620",
+        "source": "Hacker News"
+    },
+    {
+        "title": "GCC, Clang and Rust string sorting is quadratically slow",
+        "url": "https://github.com/tczajka/slow-sort",
+        "timestamp": "2026-12-18T02:44:14.105651",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Perplexity for Engineering",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+        "timestamp": "2026-12-18T02:44:14.105704",
+        "source": "Hacker News"
+    },
+    {
+        "title": "We audited 30 major websites for /llms.txt, robots.txt, and AI bot WAF blocks",
+        "url": "https://geoseotest.com/en/guides/ai-crawler-llms-txt-benchmark-2026",
+        "timestamp": "2026-12-18T02:44:14.105740",
+        "source": "Hacker News"
+    },
+    {
+        "title": "China Logs 12-Hour Days While Germany Fights to Keep Its 35-Hour Week",
+        "url": "https://www.wsj.com/business/autos/china-logs-12-hour-days-while-germany-fights-to-keep-its-35-hour-week-413647f1",
+        "timestamp": "2026-12-18T02:44:14.105772",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I Did Advent of Code in Racket, a Language with 66 Kinds of for Loop",
+        "url": "https://blog.tymscar.com/posts/racketaoc2026/",
+        "timestamp": "2026-12-18T02:44:14.105805",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Was It Picasso's Work? Is It Yours?",
+        "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+        "timestamp": "2026-12-18T02:44:14.105837",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The peace of sports is continually wrecked by watching it",
+        "url": "https://nypost.com/2026/12/17/sports/the-peace-of-sports-is-continually-wrecked-by-watching-it/",
+        "timestamp": "2026-12-18T02:44:14.105869",
+        "source": "Hacker News"
+    },
+    {
+        "title": "\"A calculator app? Anyone could make that\" (2025)",
+        "url": "https://chadnauseam.com/coding/random/calculator-app",
+        "timestamp": "2026-12-18T02:44:14.105900",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ten Predictions for 2027",
+        "url": "https://tjoresearchnotes.wordpress.com/2026/12/14/ten-predictions-for-2027/",
+        "timestamp": "2026-12-18T02:44:14.105932",
+        "source": "Hacker News"
+    },
+    {
+        "title": "OpenAI claims proof of Beal's conjecture, a $1M math prize",
+        "url": "https://f.aa.com.tr/en/science-technology/openai-says-ai-model-has-proved-decades-old-math-conjecture-carrying-1-million-prize/4162607",
+        "timestamp": "2026-12-18T02:44:14.105963",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Xkcd's \"Internet Friends\" animated short film",
+        "url": "https://twitter.com/tareqistyping/status/2133606500279132460",
+        "timestamp": "2026-12-18T02:44:14.105995",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A model router for Claude Enterprise",
+        "url": "https://claude.com/resources/articles/auto-model-router",
+        "timestamp": "2026-12-18T02:44:14.106027",
+        "source": "Hacker News"
+    },
+    {
+        "title": "FlashFix: Hot-swapping a standby node instead of restarting the training job",
+        "url": "https://arxiv.org/abs/2612.24905",
+        "timestamp": "2026-12-18T02:44:14.106060",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Madiroom Studio",
+        "url": "https://www.producthunt.com/products/madiroom-studio",
+        "timestamp": "2026-12-10T19:48:42-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "timestamp": "Fri, 18 Dec 2026 01:32:25 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+        "timestamp": "Fri, 18 Dec 2026 01:02:00 +0000",
         "source": "TechCrunch"
     }
 ]
