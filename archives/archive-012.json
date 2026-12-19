@@ -27058,5 +27058,293 @@
         "url": "https://news.ycombinator.com/item?id=50534429",
         "timestamp": "2026-11-17T23:50:37.426818",
         "source": "Hacker News"
+    },
+    {
+        "title": "Not Everything Needs an LLM",
+        "url": "https://newsletter.posthog.com/p/decision-models",
+        "timestamp": "2026-11-17T23:50:37.426844",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Tencent Hy4 Flash",
+        "url": "https://hy.tencent.ai/research/hy4-flash",
+        "timestamp": "2026-11-17T23:50:37.426870",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Latent Lattice Language Models",
+        "url": "https://shivamduggal4.github.io/latent-lattice-language-models/",
+        "timestamp": "2026-11-17T23:50:37.426896",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos",
+        "url": "https://starsling.dev",
+        "timestamp": "2026-11-17T23:50:37.426922",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Zoltraak and the Dynamics of Military Innovation",
+        "url": "https://jgeekstudies.org/2026/11/15/zoltraak-military-innovation-in-frieren/",
+        "timestamp": "2026-11-17T23:50:37.426947",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: TrnRT – An open-source LLM inference engine for AWS Trainium",
+        "url": "https://github.com/RunanywhereAI/trnrt",
+        "timestamp": "2026-11-17T23:50:37.427051",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Advancing computer-use agents for healthcare teams",
+        "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
+        "timestamp": "2026-11-17T23:50:37.427077",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Large, Empty Deflate Streams",
+        "url": "https://yossarian.net/til/post/large-empty-deflate-streams/",
+        "timestamp": "2026-11-17T23:50:37.635279",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Hutter Prize",
+        "url": "https://en.wikipedia.org/wiki/Hutter_Prize",
+        "timestamp": "2026-11-17T23:50:37.635328",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Free Agent Ready Godot Templates on Itch.io",
+        "url": "https://codeplate.itch.io",
+        "timestamp": "2026-11-17T23:50:37.635358",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Shimizu Mega-City Pyramid",
+        "url": "https://malevuz.com/shimizu-mega-city-pyramid/",
+        "timestamp": "2026-11-17T23:50:37.635387",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Investors Cut Tech Exposure by Most Since 2006, BofA Survey Shows",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-17/bofa-survey-shows-investors-cut-tech-exposure-by-most-since-2006",
+        "timestamp": "2026-11-17T23:50:37.635415",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Distribution Box Wiring [video]",
+        "url": "https://www.youtube.com/shorts/Tj38z9bdqU0",
+        "timestamp": "2026-11-17T23:50:37.635442",
+        "source": "Hacker News"
+    },
+    {
+        "title": "External Sandboxes for Coding Agents",
+        "url": "https://blog.primeradiant.com/external-sandboxes-for-coding-agents/",
+        "timestamp": "2026-11-17T23:50:37.635468",
+        "source": "Hacker News"
+    },
+    {
+        "title": "2013 WD EX2, a 512 MB ARM Server on Linux 6.12 with AdGuard and Tailscale",
+        "url": "https://github.com/imathanasia/wd-ex2-gen1-nas-os",
+        "timestamp": "2026-11-17T23:50:37.635495",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Anthropic paid two Trump-connected firms $1.63M to lobby administration",
+        "url": "https://cryptobriefing.com/anthropic-lobbying-firm-linked-to-rubio/",
+        "timestamp": "2026-11-17T23:50:37.635521",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Printer Tracking Dots",
+        "url": "https://en.wikipedia.org/wiki/Printer_tracking_dots",
+        "timestamp": "2026-11-17T23:50:37.635548",
+        "source": "Hacker News"
+    },
+    {
+        "title": "OpenAI launches GPT-6.2 Astra and Sol to negative reception from AI power users",
+        "url": "https://2tinteractive.com/watch/episodes/5726/",
+        "timestamp": "2026-11-17T23:50:37.635574",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: KIZZ – A Build tool that tracks dependencies so you dont have to",
+        "url": "https://github.com/Sakura-Industries-LLC/kizz",
+        "timestamp": "2026-11-17T23:50:37.635600",
+        "source": "Hacker News"
+    },
+    {
+        "title": "System 1 Agents – a method for local, reliable and fast agentic AI",
+        "url": "https://github.com/eltzanis/SystemOneAgents",
+        "timestamp": "2026-11-17T23:50:37.635631",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Caning of Michael Fay",
+        "url": "https://en.wikipedia.org/wiki/Caning_of_Michael_Fay",
+        "timestamp": "2026-11-17T23:50:37.635686",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: MacAudio-Best volume mixer on Mac?",
+        "url": "https://macaudio.app/",
+        "timestamp": "2026-11-17T23:50:37.635713",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Challenging Consensus, Scientist Says Photos Show Epstein Was Killed",
+        "url": "https://www.nytimes.com/2026/11/16/us/jeffrey-epstein-autopsy-michael-freeman.html",
+        "timestamp": "2026-11-17T23:50:37.635750",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Building a Global Anycast DNS Cluster for $10 per Month",
+        "url": "https://varunpriolkar.com/2026/11/building-a-global-anycast-dns-cluster-with-powerdns/",
+        "timestamp": "2026-11-17T23:50:37.635777",
+        "source": "Hacker News"
+    },
+    {
+        "title": "We Will Fix Climate Change (2022) [video]",
+        "url": "https://www.youtube.com/watch?v=LxgMdjyw8uw",
+        "timestamp": "2026-11-17T23:50:37.635803",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Amazon's $17B Ohio AI data centre bet threatened by voter backlash",
+        "url": "https://www.ft.com/content/e95adad4-b428-477d-9716-92172bbd199f",
+        "timestamp": "2026-11-17T23:50:37.635828",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Reaktiv Workbook – Python notebooks that stay in sync",
+        "url": "https://workbook.bui.app/",
+        "timestamp": "2026-11-17T23:50:37.635855",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Sinaps Studio: A multi-agent physics research lab using GPT-6.2",
+        "url": "https://studio.sinapsdata.com.br/?view=create-agents",
+        "timestamp": "2026-11-17T23:50:37.635882",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Cybersecurity Survival Notes – Open-Source Project",
+        "url": "https://github.com/Radz-04/Cybersecurity-survival-notes",
+        "timestamp": "2026-11-17T23:50:37.635909",
+        "source": "Hacker News"
+    },
+    {
+        "title": "What makes a dog or cat live longer?",
+        "url": "https://fluffmobile.com/research/what-makes-pets-live-longer/",
+        "timestamp": "2026-11-17T23:50:37.635935",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Nvidia closes lower ahead of earnings as company reels from Huang resignation",
+        "url": "https://www.cnbc.com/2026/11/17/nvidia-stock-earnings-jensen-huang-resignation.html",
+        "timestamp": "2026-11-17T23:50:37.635988",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Fucked Company",
+        "url": "https://en.wikipedia.org/wiki/Fucked_Company",
+        "timestamp": "2026-11-17T23:50:37.636014",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Netmap caching: keeping Tailscale up on iffy connections",
+        "url": "https://tailscale.com/blog/netmap-caching",
+        "timestamp": "2026-11-17T23:50:37.636045",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Everything we got before Grand Theft Auto 6",
+        "url": "https://www.polygon.com/what-we-got-before-grand-theft-auto-6/",
+        "timestamp": "2026-11-17T23:50:37.636071",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Validation Gap",
+        "url": "https://cwodtke.com/the-validation-gap/",
+        "timestamp": "2026-11-17T23:50:37.636100",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Could I Still Do This From Scratch?",
+        "url": "https://dev.to/dannwaneri/could-i-still-do-this-from-scratch-427h",
+        "timestamp": "2026-11-17T11:26:15Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Four Applications and One Ask. Guess Which One Scared Me.",
+        "url": "https://dev.to/earlgreyhot1701d/four-applications-and-one-ask-guess-which-one-scared-me-2ia3",
+        "timestamp": "2026-11-12T23:13:28Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Lampa Camera",
+        "url": "https://www.producthunt.com/products/lampa-camera",
+        "timestamp": "2026-11-16T10:33:44-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "ROOTKey Platform",
+        "url": "https://www.producthunt.com/products/rootkey-platform",
+        "timestamp": "2026-11-04T07:10:13-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Retriever",
+        "url": "https://www.producthunt.com/products/retriever-4",
+        "timestamp": "2026-11-16T21:04:07-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Pinecall",
+        "url": "https://www.producthunt.com/products/pinecall",
+        "timestamp": "2026-11-16T02:54:15-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Hako",
+        "url": "https://www.producthunt.com/products/hako",
+        "timestamp": "2026-11-04T17:01:17-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Nvidia is abandoning China after Jensen Huang’s ouster",
+        "url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/",
+        "timestamp": "Tue, 17 Nov 2026 23:37:48 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit",
+        "url": "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/",
+        "timestamp": "Tue, 17 Nov 2026 23:04:35 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Nvidia says it doesn’t plan to reappoint Jensen Huang as CEO",
+        "url": "https://techcrunch.com/2026/11/17/nvidia-says-it-doesnt-plan-to-reappoint-jensen-huang-as-ceo/",
+        "timestamp": "Tue, 17 Nov 2026 22:42:27 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
+        "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
+        "timestamp": "Tue, 17 Nov 2026 22:29:05 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "SEC reportedly investigating Nvidia amid Huang exit",
+        "url": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/",
+        "timestamp": "Tue, 17 Nov 2026 21:48:07 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Google joins the tech outage trend by announcing it’s not having one",
+        "url": "https://techcrunch.com/2026/11/17/google-joins-the-tech-outage-trend-by-announcing-its-not-having-one/",
+        "timestamp": "Tue, 17 Nov 2026 21:34:50 +0000",
+        "source": "TechCrunch"
     }
 ]
