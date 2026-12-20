@@ -27628,5 +27628,233 @@
         "url": "https://mymodernmet.com/francesco-queirolo-the-release-from-deception/",
         "timestamp": "2026-11-18T06:50:40.164011",
         "source": "Hacker News"
+    },
+    {
+        "title": "Italian Sculptor Created a Marble Masterpiece(2019)",
+        "url": "https://2.boredpanda.com/marble-sculpture-net-francesco-queirolo-release-from-deception/",
+        "timestamp": "2026-11-18T06:50:40.164044",
+        "source": "Hacker News"
+    },
+    {
+        "title": "High-Speed Signaling Drill-Down (2020)",
+        "url": "https://semiengineering.com/high-speed-signaling-drill-down/",
+        "timestamp": "2026-11-18T06:50:40.164077",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Microsoft expands direct competition with OpenAI and Anthropic",
+        "url": "https://www.reuters.com/legal/litigation/microsoft-unveils-ai-models-coding-cybersecurity-it-takes-anthropic-openai-2026-11-17",
+        "timestamp": "2026-11-18T06:50:40.164113",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Why They Are Marrying Younger (1955)",
+        "url": "https://www.nytimes.com/1955/01/30/archives/why-they-are-marrying-younger-uncertainties-about-the-future-might.html",
+        "timestamp": "2026-11-18T06:50:40.164147",
+        "source": "Hacker News"
+    },
+    {
+        "title": "AI agents open 17 million pull requests a month. I built a gate that rejects the ones that lie.",
+        "url": "https://dev.to/aws-builders/ai-agents-open-17-million-pull-requests-a-month-i-built-a-gate-that-rejects-the-ones-that-lie-46n7",
+        "timestamp": "2026-11-17T15:45:44Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Killed by Acronyms",
+        "url": "https://dev.to/felixcoutinho/killed-by-acronyms-33a1",
+        "timestamp": "2026-11-16T16:55:21Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "WispOS",
+        "url": "https://www.producthunt.com/products/wispos",
+        "timestamp": "2026-11-16T08:56:27-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Glass Page",
+        "url": "https://www.producthunt.com/products/glass-page",
+        "timestamp": "2026-11-10T08:01:46-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "AWS Emulator",
+        "url": "https://www.producthunt.com/products/aws",
+        "timestamp": "2026-11-16T11:56:50-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Clamor",
+        "url": "https://www.producthunt.com/products/clamor-2",
+        "timestamp": "2026-11-16T11:37:32-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Nvidia’s startup stakes ballooned to $65B, but Huang’s exit puts future  deals in doubt",
+        "url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
+        "timestamp": "Wed, 18 Nov 2026 01:44:21 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Nvidia promises that revenue will keep soaring — for now",
+        "url": "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/",
+        "timestamp": "Wed, 18 Nov 2026 00:16:50 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Stripe backer Atomico calls for Europe to own its success stories",
+        "url": "https://techcrunch.com/2026/11/17/stripe-backer-atomico-calls-for-europe-to-own-its-success-stories/",
+        "timestamp": "Wed, 18 Nov 2026 00:01:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Pre-auth RCE in Nginx HTTP/2 handling",
+        "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
+        "timestamp": "2026-11-18T16:19:09.205865",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Quad9 Is Leaving France: Why DNS Resolvers Are the Wrong Place to Fight Piracy",
+        "url": "https://techstackups.com/articles/quad9-leaves-france-dns-blocking/",
+        "timestamp": "2026-11-18T16:19:09.205927",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Deutsche Bank",
+        "url": "https://www.inside-db.com/",
+        "timestamp": "2026-11-18T16:19:09.205965",
+        "source": "Hacker News"
+    },
+    {
+        "title": "'Human' Is Cambridge Dictionary's Word of the Year 2026",
+        "url": "https://www.cam.ac.uk/news/cambridge-dictionary-reveals-word-of-the-year-2026",
+        "timestamp": "2026-11-18T16:19:09.206002",
+        "source": "Hacker News"
+    },
+    {
+        "title": "U.S. AirForce is looking for old storage Media (CF or PC cards)",
+        "url": "https://sam.gov/workspace/contract/opp/8948e8601e964c6aba9c801eee16b1be/view",
+        "timestamp": "2026-11-18T16:19:09.206146",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Energy-Based Reasoners: 385x more efficient inference",
+        "url": "https://energy-based-reasoners.github.io/",
+        "timestamp": "2026-11-18T16:19:09.206190",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The x86 CPU: From 4004 to 486",
+        "url": "https://pikuma.com/blog/history-of-x86-4004-to-486",
+        "timestamp": "2026-11-18T16:19:09.206226",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A Primer on Fourier Series",
+        "url": "https://arxiv.org/abs/2510.18203",
+        "timestamp": "2026-11-18T16:19:09.206261",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Type Fighter 2",
+        "url": "https://typefighter2.com/",
+        "timestamp": "2026-11-18T16:19:09.206361",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Energy drinks linked to 11 times more reports of cardiac arrest",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261110042543.htm",
+        "timestamp": "2026-11-18T16:19:09.206395",
+        "source": "Hacker News"
+    },
+    {
+        "title": "When AI Knows More Than It Can Offer",
+        "url": "https://medium.com/@smoking2man/when-ai-knows-more-than-it-can-offer-how-training-turns-an-intelligent-assistant-into-a-generator-7e700f05163e",
+        "timestamp": "2026-11-18T16:19:09.206462",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Evidence (YC S21) Is Hiring",
+        "url": "https://www.ycombinator.com/companies/evidence/jobs/1xb9PpP-founding-gtm-lead",
+        "timestamp": "2026-11-18T16:19:09.206493",
+        "source": "Hacker News"
+    },
+    {
+        "title": "IPv6 delegation, an unusually subtle failure mode",
+        "url": "https://savyasacheejha.com/posts/why-odhcpd/",
+        "timestamp": "2026-11-18T16:19:09.206587",
+        "source": "Hacker News"
+    },
+    {
+        "title": "My Emacs 31 contributions",
+        "url": "https://xenodium.com/my-emacs-31-contributions",
+        "timestamp": "2026-11-18T16:19:09.206650",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Poland says it thwarted false flag operation near border with Kaliningrad",
+        "url": "https://www.yahoo.com/news/world/articles/russia-reportedly-planned-mass-casualty-090500574.html",
+        "timestamp": "2026-11-18T16:19:09.206871",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Project Gryffindor: Meta's plan to get more school kids using Instagram",
+        "url": "https://www.npr.org/2026/11/18/nx-s1-6037808/meta-instagram-schools-teens-safety",
+        "timestamp": "2026-11-18T16:19:09.282136",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Kamal vs. Dokku vs. CapRover: picking a free way to deploy to your own server",
+        "url": "https://railyard.run/blog/kamal-vs-dokku-vs-caprover/",
+        "timestamp": "2026-11-18T16:19:09.282183",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Exploring over 700 custom Call of Duty 2 maps in 3D",
+        "url": "https://sniklaus.com/codmaps",
+        "timestamp": "2026-11-18T16:19:09.282224",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Dissecting the GPU Load/Store Unit and Exposing Its Security Risks",
+        "url": "https://arxiv.org/abs/2611.23022",
+        "timestamp": "2026-11-18T16:19:09.282258",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Stacy Keach, Actor Who Embodied Hamlet and Mike Hammer, Dies at 85",
+        "url": "https://www.nytimes.com/2026/11/10/arts/stacy-keach-dead.html",
+        "timestamp": "2026-11-18T16:19:09.282291",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Steckfeld: The fictional world behind a modular synth app",
+        "url": "https://steckfeld.app/lore",
+        "timestamp": "2026-11-18T16:19:09.282324",
+        "source": "Hacker News"
+    },
+    {
+        "title": "After calling the last round a cash grab, easyDNS applies for 3 new TLDs",
+        "url": "https://easydns.com/blog/2026/11/18/why-easydns-has-applied-for-three-new-icann-tlds-after-calling-the-last-round-a-cash-grab/",
+        "timestamp": "2026-11-18T16:19:09.282356",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Polypane browser now has an Automation MCP",
+        "url": "https://polypane.app/automation/",
+        "timestamp": "2026-11-18T16:19:09.282389",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Co-Designing Sparse Attention for Efficient Long-Context Inference",
+        "url": "https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference/",
+        "timestamp": "2026-11-18T16:19:09.282426",
+        "source": "Hacker News"
+    },
+    {
+        "title": "All civilizational wealth comes from invention",
+        "url": "https://www.youtube.com/watch?v=KrVH-MKJviI",
+        "timestamp": "2026-11-18T16:19:09.282459",
+        "source": "Hacker News"
     }
 ]
