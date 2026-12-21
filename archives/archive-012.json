@@ -29122,5 +29122,245 @@
         "url": "https://www.producthunt.com/products/stripo-email",
         "timestamp": "2026-11-11T00:31:59-08:00",
         "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Rezora IO",
+        "url": "https://www.producthunt.com/products/rezora-io-ai-calling-assistant",
+        "timestamp": "2026-11-18T15:23:32-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Room AI",
+        "url": "https://www.producthunt.com/products/room-ai-2",
+        "timestamp": "2026-11-18T07:37:31-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Every Signal",
+        "url": "https://www.producthunt.com/products/every-signal",
+        "timestamp": "2026-11-14T09:43:52-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Manufact",
+        "url": "https://www.producthunt.com/products/manufact",
+        "timestamp": "2026-11-09T17:42:17-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Play That Back",
+        "url": "https://www.producthunt.com/products/play-that-back",
+        "timestamp": "2026-11-18T15:42:14-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Adside",
+        "url": "https://www.producthunt.com/products/adside",
+        "timestamp": "2026-11-18T16:52:42-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Verse Engine by Ctruh",
+        "url": "https://www.producthunt.com/products/verse-engine-by-ctruh",
+        "timestamp": "2026-11-17T06:44:33-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Meilisearch Searchandising",
+        "url": "https://www.producthunt.com/products/meilisearch-cloud",
+        "timestamp": "2026-11-05T05:25:09-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Teaflask",
+        "url": "https://www.producthunt.com/products/teaflask",
+        "timestamp": "2026-11-09T08:27:48-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Anthropic hits $2T in Nasdaq debut",
+        "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
+        "timestamp": "2026-11-19T21:24:01.507745",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Pancreatic cancer halted by virus injection in three patients",
+        "url": "https://www.newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients/",
+        "timestamp": "2026-11-19T21:24:01.507797",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Claude solves two open problems in the physics of black holes",
+        "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+        "timestamp": "2026-11-19T21:24:01.507835",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The 98% Slot Machine: How Paid Advertising Became an Extraction Tax",
+        "url": "https://globalcommercegraph.com/writing/the-ninety-eight-percent-slot-machine",
+        "timestamp": "2026-11-19T21:24:01.507905",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Cornhole News – A Hacker News inspired site for news across the Midwest",
+        "url": "https://cornholenews.news",
+        "timestamp": "2026-11-19T21:24:01.507940",
+        "source": "Hacker News"
+    },
+    {
+        "title": "UK government forced to admit it issued Apple a secret encryption order",
+        "url": "https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/",
+        "timestamp": "2026-11-19T21:24:01.507975",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Someone reported java4shell bug in September 2026",
+        "url": "https://github.com/openjdk/jdk/pull/32781",
+        "timestamp": "2026-11-19T21:24:01.508009",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]",
+        "url": "https://www.youtube.com/watch?v=lwfewYL7X0o",
+        "timestamp": "2026-11-19T21:24:01.508042",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
+        "url": "https://github.com/onlook-dev/onlook/",
+        "timestamp": "2026-11-19T21:24:01.508075",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Reverse-Engineering Kevin J. Lang's Lost OCaml Code in Apache DataSketches",
+        "url": "https://www.tisonkun.io/posts/ai-repair-program/",
+        "timestamp": "2026-11-19T21:24:01.508108",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Making 8-page foldable zines from a single A4 sheet in the browser",
+        "url": "https://krthr.co/paper-folds-and-whats-new-in-fanzines-app/",
+        "timestamp": "2026-11-19T21:24:01.508140",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Pete warden on local AI, open models, voice interfaces, the future of hardware",
+        "url": "https://thedataexchange.media/pete-warden-moonshine/",
+        "timestamp": "2026-11-19T21:24:01.508173",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: 1.499x speedup and 28.5% dynamic energy drop on A40 via BF16 tiling",
+        "url": "https://cwtractors.com",
+        "timestamp": "2026-11-19T21:24:01.508375",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Do not buy RAM, compress",
+        "url": "https://curiousbits.nl/blog/do-not-buy-ram-compress/",
+        "timestamp": "2026-11-19T21:24:01.508408",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How to Make the Ink Used to Write Hamlet and the Declaration of Independence",
+        "url": "https://lithub.com/how-to-make-the-ink-used-to-write-hamlet-the-declaration-of-independence-and-beethovens-fifth/",
+        "timestamp": "2026-11-19T21:24:01.508440",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Adding Fortran Support to LLDB (GSoC 2026)",
+        "url": "https://blog.llvm.org/posts/2026-09-07-gsoc-add-fortran-support-to-lldb/",
+        "timestamp": "2026-11-19T21:24:01.508583",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Cooling buildings is overtaking heating them as an energy need, IEA says",
+        "url": "https://maccus.fr/en/cooling-overtaking-heating/",
+        "timestamp": "2026-11-19T21:24:01.508646",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Fuck Your AI Safeguards",
+        "url": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
+        "timestamp": "2026-11-19T21:24:01.508679",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Chrome AI features wasting much bandwidth",
+        "url": "https://perishablepress.com/chrome-ai-wasting-much-bandwidth/",
+        "timestamp": "2026-11-19T21:24:01.508774",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Billet – 6MB (Agentic) Task Management System",
+        "url": "https://mktwsk.xyz/billet/",
+        "timestamp": "2026-11-19T21:24:01.587136",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Haudenosaunee Thanksgiving Address: Greetings to the Natural World [pdf]",
+        "url": "https://americanindian.si.edu/environment/pdf/01_02_Thanksgiving_Address.pdf",
+        "timestamp": "2026-11-19T21:24:01.587180",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: A SEO Tool to get found by Google and get cited by AI",
+        "url": "https://mozolite.com",
+        "timestamp": "2026-11-19T21:24:01.587217",
+        "source": "Hacker News"
+    },
+    {
+        "title": "1 in 5 Salaried Workers Reportedly Calling Out as 'Grand Theft Auto VI' Launches",
+        "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/11/18/gta-flu-hits-offices-thursday-heres-how-many-workers-will-call-out/",
+        "timestamp": "2026-11-19T21:24:01.587251",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Self-hosted library branch over public web OPDS",
+        "url": "https://joinmayberry.com/",
+        "timestamp": "2026-11-19T21:24:01.587285",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Anthropic should give stock to Stack Overflow (and OpenAI too)",
+        "url": "https://news.ycombinator.com/item?id=50566487",
+        "timestamp": "2026-11-19T21:24:01.587319",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Concerns Grow over Aging Hoarder Sister",
+        "url": "https://www.uexpress.com/life/dearabby/2026/11/19",
+        "timestamp": "2026-11-19T21:24:01.587372",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Copilot is \"the new OS for work,\" and now Office runs inside of it",
+        "url": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/",
+        "timestamp": "2026-11-19T21:24:01.587408",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Deploy-rs in 2026: reviving our Nix deployment tool",
+        "url": "https://serokell.io/blog/deploy-rs-nix",
+        "timestamp": "2026-11-19T21:24:01.587441",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Did Databricks kill or buyout HighTouch?",
+        "url": "https://www.databricks.com/blog/customerlake-conversions",
+        "timestamp": "2026-11-19T21:24:01.587474",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Escape defaultthink: oblique ideas for your AI agent",
+        "url": "https://fizzler.ai/",
+        "timestamp": "2026-11-19T21:24:01.587507",
+        "source": "Hacker News"
+    },
+    {
+        "title": "CURBy CU Randomness Beacon",
+        "url": "https://random.colorado.edu/",
+        "timestamp": "2026-11-19T21:24:01.587545",
+        "source": "Hacker News"
     }
 ]
