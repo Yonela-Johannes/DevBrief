@@ -30070,5 +30070,317 @@
         "url": "https://arstechnica.com/gadgets/2026/11/windows-server-2028-public-preview-bets-on-a-security-first-approach/",
         "timestamp": "2026-11-20T10:29:02.353230",
         "source": "Hacker News"
+    },
+    {
+        "title": "Made Doculigent – a loom and otter alternative",
+        "url": "https://news.ycombinator.com/item?id=50572494",
+        "timestamp": "2026-11-20T10:29:02.353264",
+        "source": "Hacker News"
+    },
+    {
+        "title": "RollerCoasterTycoonBench: Can Decision Models Manage a Theme Park?",
+        "url": "https://www.vals.ai/blogs/building-rctbench",
+        "timestamp": "2026-11-20T10:29:02.353296",
+        "source": "Hacker News"
+    },
+    {
+        "title": "China blocks SoftBank's $5.4B takeover of ABB's robotics division",
+        "url": "https://www.reuters.com/business/media-telecom/china-blocks-softbanks-54-billion-takeover-abbs-robotics-division-ft-reports-2026-11-05/",
+        "timestamp": "2026-11-20T10:29:02.353328",
+        "source": "Hacker News"
+    },
+    {
+        "title": "What people are building, discovered through new domains",
+        "url": "https://startups.novumsignals.com/",
+        "timestamp": "2026-11-20T10:29:02.353365",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Persistent Incrementality in Rust",
+        "url": "https://rust-glancer.github.io/blog/persistent-incrementality-in-rust/",
+        "timestamp": "2026-11-20T10:29:02.353429",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Anatomy of an AI-driven attack: What ARTEX looks like in action",
+        "url": "https://bitrise.io/artex-incident-report",
+        "timestamp": "2026-11-20T10:29:02.353461",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I Stopped Using Conversation History as My Agents' State",
+        "url": "https://medium.com/@ulrich.tan/building-stateful-investigations-with-stateless-ai-agents-2fc9bab3d455",
+        "timestamp": "2026-11-20T10:29:02.353494",
+        "source": "Hacker News"
+    },
+    {
+        "title": "What team-wide AI adoption actually takes",
+        "url": "https://dev.to/peter/what-team-wide-ai-adoption-actually-takes-1gbh",
+        "timestamp": "2026-11-20T00:36:25Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Why Your AI Agent Keeps Forgetting (and Getting Slower): 4 Memory Options and 3 Context Fixes",
+        "url": "https://dev.to/googleai/why-your-ai-agent-keeps-forgetting-and-getting-slower-4-memory-options-and-3-context-fixes-2e02",
+        "timestamp": "2026-11-17T23:18:41Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Volcano",
+        "url": "https://www.producthunt.com/products/volcano-3",
+        "timestamp": "2026-11-18T22:11:24-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Kuc-kuc",
+        "url": "https://www.producthunt.com/products/kuc-kuc",
+        "timestamp": "2026-11-13T12:20:29-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "LOMI",
+        "url": "https://www.producthunt.com/products/lomi-local-model-intelligence",
+        "timestamp": "2026-11-09T10:54:56-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Badya",
+        "url": "https://www.producthunt.com/products/badya-ai-language-immersion",
+        "timestamp": "2026-11-12T00:29:05-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Samiksa",
+        "url": "https://www.producthunt.com/products/samiksa",
+        "timestamp": "2026-11-19T20:22:09-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "ThreadLore",
+        "url": "https://www.producthunt.com/products/threadlore",
+        "timestamp": "2026-11-19T18:03:00-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "HelpCard",
+        "url": "https://www.producthunt.com/products/helpcard",
+        "timestamp": "2026-11-19T09:26:05-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Mailpipe",
+        "url": "https://www.producthunt.com/products/mailpipe-2",
+        "timestamp": "2026-11-19T20:13:55-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "tensorViz",
+        "url": "https://www.producthunt.com/products/tensorviz",
+        "timestamp": "2026-11-12T13:35:14-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Same Moon",
+        "url": "https://www.producthunt.com/products/same-moon",
+        "timestamp": "2026-11-16T03:04:38-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "UndoGuard",
+        "url": "https://www.producthunt.com/products/undoguard",
+        "timestamp": "2026-11-19T11:15:42-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Nova by Vybe",
+        "url": "https://www.producthunt.com/products/vybe-4",
+        "timestamp": "2026-11-19T11:54:06-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Scam Link Check",
+        "url": "https://www.producthunt.com/products/scam-link-check",
+        "timestamp": "2026-11-13T05:32:14-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Dozy",
+        "url": "https://www.producthunt.com/products/dozy",
+        "timestamp": "2026-11-19T13:18:14-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "FFMPA Kids News",
+        "url": "https://www.producthunt.com/products/ffmpa-kids-news",
+        "timestamp": "2026-11-12T21:03:20-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "The U.S. national cyber director is stepping down",
+        "url": "https://techcrunch.com/2026/11/20/the-u-s-national-cyber-director-is-stepping-down/",
+        "timestamp": "Fri, 20 Nov 2026 09:14:19 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
+        "url": "https://alpo.ge/remark.pdf",
+        "timestamp": "2026-11-20T18:47:09.657220",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Language Models Can Rewrite Their Own Weights",
+        "url": "https://arxiv.org/abs/2611.21885",
+        "timestamp": "2026-11-20T18:47:09.657262",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I'll never buy Framework hardware again",
+        "url": "https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/",
+        "timestamp": "2026-11-20T18:47:09.657283",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Finite-time blow-up for the Navier–Stokes equations",
+        "url": "https://github.com/tristanbuckmaster/navier-stokes/",
+        "timestamp": "2026-11-20T18:47:09.657303",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis",
+        "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+        "timestamp": "2026-11-20T18:47:09.657322",
+        "source": "Hacker News"
+    },
+    {
+        "title": "If you can't explain something in simple terms, you don't understand it (2017)",
+        "url": "https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it",
+        "timestamp": "2026-11-20T18:47:09.657341",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I'm Peter Roberts, immigration attorney who does work for YC and startups. AMA",
+        "url": "https://news.ycombinator.com/item?id=50577613",
+        "timestamp": "2026-11-20T18:47:09.657375",
+        "source": "Hacker News"
+    },
+    {
+        "title": "We promoted developers into architects without informing them",
+        "url": "https://manidoraisamy.com/developer-to-architect.html",
+        "timestamp": "2026-11-20T18:47:09.657392",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Signal Is Serious About Protecting Your Privacy",
+        "url": "https://signal.org/blog/protecting-your-privacy/",
+        "timestamp": "2026-11-20T18:47:09.657409",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Running two PSP emulators on one Switch 2 and sharing one via GameShare",
+        "url": "https://github.com/XITRIX/ppsspp-nx2/blob/master/SWITCH2-GAMESHARE.md",
+        "timestamp": "2026-11-20T18:47:09.657425",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
+        "url": "https://kobi.music/research/dettato",
+        "timestamp": "2026-11-20T18:47:09.657443",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Why YC Series A rounds fell off a cliff",
+        "url": "https://jaredheyman.medium.com/on-why-yc-series-a-rounds-fell-off-a-cliff-ab523211a2f2",
+        "timestamp": "2026-11-20T18:47:09.657460",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Google Workers Tell Their Employer Not to Punish Schools That Don't Want AI",
+        "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
+        "timestamp": "2026-11-20T18:47:09.657477",
+        "source": "Hacker News"
+    },
+    {
+        "title": "PostgreSQL 19: A hands-on tour with runnable browser examples",
+        "url": "https://certuvia.com/blog/postgres-19",
+        "timestamp": "2026-11-20T18:47:09.657493",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Vibecoding an Inference Chip",
+        "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
+        "timestamp": "2026-11-20T18:47:09.657510",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Why there are still no non-WebKit browsers on iOS",
+        "url": "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/",
+        "timestamp": "2026-11-20T18:47:09.657526",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The G1 Garbage Collector",
+        "url": "https://dev.java/learn/jvm/tool/garbage-collection/g1gc-overview/",
+        "timestamp": "2026-11-20T18:47:09.657543",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Floppy3.5: A portable 3.5-inch floppy WiFi NAS",
+        "url": "https://github.com/bigcrimping/floppy3.5",
+        "timestamp": "2026-11-20T18:47:09.657560",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Hurried Announcement: Alessandro Masullo GRH",
+        "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
+        "timestamp": "2026-11-20T18:47:09.657577",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Making of Oxygene",
+        "url": "https://jeanmicheljarre.com/aaa/the-making-of-oxygene",
+        "timestamp": "2026-11-20T18:47:09.657593",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Anthropic shares tank after IPO as the Nasdaq erases 2026 gains",
+        "url": "https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
+        "timestamp": "2026-11-20T18:47:09.657609",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Lovable: Now you can explore any idea in parallel without touching what's live",
+        "url": "https://lovable.dev/blog/introducing-drafts",
+        "timestamp": "2026-11-20T18:47:09.657645",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Fast deterministic natural language search for OpenStreetMap data",
+        "url": "https://hippomaps.ch/?q=cafes+by+the+Limmat+100+m+from+the+lake+in+zurich#map=15.02/47.36708/8.54935",
+        "timestamp": "2026-11-20T18:47:09.657667",
+        "source": "Hacker News"
+    },
+    {
+        "title": "If you stop writing code, you also get worse at reviewing it",
+        "url": "https://cekrem.github.io/posts/if-you-stop-writing-code-you-also-get-worse-at-reviewing-it/",
+        "timestamp": "2026-11-20T18:47:09.657719",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Carnival Cruises emits ten times more sulphur oxide than all of Europe's cars (2019)",
+        "url": "https://ecohustler.com/article/one-corporation-to-pollute-them-all/",
+        "timestamp": "2026-11-20T18:47:09.657739",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Anthropic stock dives over 12% after rip-roaring IPO",
+        "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-dives-after-rip-roaring-ipo-095411951.html",
+        "timestamp": "2026-11-20T18:47:09.768971",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Under Beijing's drone ban, only vetted groups with guarded storerooms qualify",
+        "url": "https://heavytechasia.com/beijing-drone-ban-exempts-only-vetted-orgs-with-guarded-storerooms/",
+        "timestamp": "2026-11-20T18:47:09.769004",
+        "source": "Hacker News"
     }
 ]
