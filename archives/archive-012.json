@@ -31078,5 +31078,359 @@
         "url": "https://www.phantafield.com/news/an-open-letter-to-jensen-huang",
         "timestamp": "2026-11-21T07:37:06.407988",
         "source": "Hacker News"
+    },
+    {
+        "title": "New investors buy Anthropic shares for love of Claude",
+        "url": "https://app.dowjones.com/factiva/article?id=drn:archive.newsarticle.CWRE000020261121embl0002t",
+        "timestamp": "2026-11-21T07:37:06.408010",
+        "source": "Hacker News"
+    },
+    {
+        "title": "DroidDeck: PC Gaming on Android",
+        "url": "https://droid-deck.dev/",
+        "timestamp": "2026-11-21T07:37:06.408031",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Albertpiworld",
+        "url": "https://www.youtube.com/@albertpiworld",
+        "timestamp": "2026-11-21T07:37:06.408052",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Phenomenology of Early Childhood Experience",
+        "url": "https://medium.com/@smoking2man/the-phenomenology-of-early-childhood-experience-feeling-as-an-instrument-for-verifying-objective-47e3a2c96edc",
+        "timestamp": "2026-11-21T07:37:06.408093",
+        "source": "Hacker News"
+    },
+    {
+        "title": "CTO of 'RansomwareHelp' Indicted for Wire Fraud",
+        "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+        "timestamp": "2026-11-21T07:37:06.408125",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Pantry an open source scanner that checks what your coding agents run",
+        "url": "https://waffuru.ai/products/pantry",
+        "timestamp": "2026-11-21T07:37:06.408151",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Platonic space: where cognitive and morphological patterns come from",
+        "url": "https://thoughtforms.life/platonic-space-where-cognitive-and-morphological-patterns-come-from-besides-genetics-and-environment/",
+        "timestamp": "2026-11-21T07:37:06.408196",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: Rust, Zig, or C?",
+        "url": "https://news.ycombinator.com/item?id=50586653",
+        "timestamp": "2026-11-21T07:37:06.408217",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Surprisingly Adorable Insect Portraits",
+        "url": "https://amateurphotographer.com/latest/these-astonishing-insect-portraits-reveal-a-hidden-world-you-never-knew-existed/",
+        "timestamp": "2026-11-21T07:37:06.408239",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Making Neurons by Hand",
+        "url": "https://vgel.me/notebook/making-neurons-by-hand/",
+        "timestamp": "2026-11-21T07:37:06.408261",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Oxford and MIT Didn't Bite. So Ken Griffin Took His Miami Campus Elsewhere",
+        "url": "https://www.wsj.com/business/ken-griffin-citadel-miami-carnegie-mellon-338bcd20",
+        "timestamp": "2026-11-21T07:37:06.408281",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I Tracked Down All 60 Birds in GTA 6: A Birder's Guide to Vice City's Wildlife",
+        "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+        "timestamp": "2026-11-21T07:37:06.408302",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Explore Riemann",
+        "url": "https://exploreriemann.com/",
+        "timestamp": "2026-11-21T07:37:06.408323",
+        "source": "Hacker News"
+    },
+    {
+        "title": "HTTP/1.1 Must Die",
+        "url": "https://http1mustdie.com/",
+        "timestamp": "2026-11-21T07:37:06.408344",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Aletheia Aegis: Deterministic sub-millisecond output guard for AI agents",
+        "url": "https://github.com/vikasny30/aletheia-aegis",
+        "timestamp": "2026-11-21T07:37:06.408366",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Who's making all of the money in the porn industry? [video]",
+        "url": "https://www.youtube.com/watch?v=3IsgwsuV_nE",
+        "timestamp": "2026-11-21T07:37:06.408388",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Turn a Bambu Lab P1S 3D printer into a pen plotter",
+        "url": "https://github.com/gtls64/p1s-pen-plotter",
+        "timestamp": "2026-11-21T07:37:06.408410",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Federal Revenue When AI Replaces Labor",
+        "url": "https://www.rand.org/pubs/research_reports/RRA4980-1.html",
+        "timestamp": "2026-11-21T07:37:06.408452",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Bell says it's investigating cyberattack that led to potential theft of data",
+        "url": "https://www.cbc.ca/news/business/bell-agentic-cyber-attack-9.7430468",
+        "timestamp": "2026-11-21T07:37:06.408478",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Scaling horizontally: how we moved beyond Multi-Raft",
+        "url": "https://enroute.sh/blog/scaling-horizontally-how-we-moved-beyond-multi-raft",
+        "timestamp": "2026-11-21T07:37:06.408499",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Sniffy – a free AI detector and Chrome extension",
+        "url": "https://getsniffy.com/",
+        "timestamp": "2026-11-21T07:37:06.408522",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: Has the quality of HN content/discussions gone down?",
+        "url": "https://news.ycombinator.com/item?id=50586343",
+        "timestamp": "2026-11-21T07:37:06.408545",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Testing Gemini 4 Hydrogen and Argon vs. Gen 3 over 1,474 Multi-Turn Queries",
+        "url": "https://zenodo.org/records/24412128",
+        "timestamp": "2026-11-21T07:37:06.408568",
+        "source": "Hacker News"
+    },
+    {
+        "title": "greatai Review",
+        "url": "https://www.producthunt.com/products/greatai-review",
+        "timestamp": "2026-11-19T20:56:45-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Salus",
+        "url": "https://www.producthunt.com/products/salus",
+        "timestamp": "2026-11-16T16:35:53-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Baby's Day In",
+        "url": "https://www.producthunt.com/products/baby-s-day-in",
+        "timestamp": "2026-11-19T00:50:55-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Zethos",
+        "url": "https://www.producthunt.com/products/zethos",
+        "timestamp": "2026-11-18T16:53:37-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Tamekoshi",
+        "url": "https://www.producthunt.com/products/tamekoshi",
+        "timestamp": "2026-11-19T03:38:06-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Startup sues Apple in India over tap-to-share contacts feature",
+        "url": "https://techcrunch.com/2026/11/20/startup-sues-apple-in-india-over-tap-to-share-contacts-feature/",
+        "timestamp": "Sat, 21 Nov 2026 04:00:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Derek Lowe: Detonating a Pile of Lead Azide",
+        "url": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
+        "timestamp": "2026-11-21T15:37:34.463070",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Lean Verification of the Riemann Hypothesis - Joint statement by...",
+        "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+        "timestamp": "2026-11-21T15:37:34.463126",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
+        "timestamp": "2026-11-21T15:37:34.463165",
+        "source": "Hacker News"
+    },
+    {
+        "title": "My Monitor Was Cutting My Download Speed by 75%",
+        "url": "https://blog.tymscar.com/posts/studiodisplayethernet/",
+        "timestamp": "2026-11-21T15:37:34.463203",
+        "source": "Hacker News"
+    },
+    {
+        "title": "RCE in Gnupg",
+        "url": "https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html",
+        "timestamp": "2026-11-21T15:37:34.463308",
+        "source": "Hacker News"
+    },
+    {
+        "title": "LLMs can read and write executables byte by byte from a hex dump",
+        "url": "https://sgiannopoulos.github.io/blog/machine-code-programming/",
+        "timestamp": "2026-11-21T15:37:34.463392",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I'm quite pleased by the tech architecture of my art website",
+        "url": "https://klauria.tech/klauria-art/",
+        "timestamp": "2026-11-21T15:37:34.463430",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Astra 6.2 and Sol 6.2 flop at Simple Bench",
+        "url": "https://simple-bench.com/",
+        "timestamp": "2026-11-21T15:37:34.463463",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Defcon 5's California Caravan Program/Zine",
+        "url": "https://netninja.com/2026/06/08/defcon-5s-california-caravan-program-zine/",
+        "timestamp": "2026-11-21T15:37:34.463721",
+        "source": "Hacker News"
+    },
+    {
+        "title": "FBI reportedly investigating apparent hack of its criminal database",
+        "url": "https://www.bbc.com/news/articles/cvze7de86pk3o",
+        "timestamp": "2026-11-21T15:37:34.463783",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: An ASCII cell aquarium for your terminal",
+        "url": "https://github.com/kborer/cells/",
+        "timestamp": "2026-11-21T15:37:34.463975",
+        "source": "Hacker News"
+    },
+    {
+        "title": "BloombergNEF's New Energy Outlook 2026",
+        "url": "https://about.bnef.com/insights/clean-energy/bloombergnefs-new-energy-outlook-2026-transition-to-newer-technologies-expanded-electrification-to-strengthen-nations-energy-security/",
+        "timestamp": "2026-11-21T15:37:34.743814",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Your next customer might be an AI agent",
+        "url": "https://www.jkfsom.com/writing/four-levels-of-agentic-commerce/",
+        "timestamp": "2026-11-21T15:37:34.743860",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Bashbots – program bots in Python to battle other players",
+        "url": "https://bashbots.io",
+        "timestamp": "2026-11-21T15:37:34.743895",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Tesla Plans Model Y with No Steering Wheel, Musk Says",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-18-2026/card/tesla-plans-model-y-with-no-steering-wheel-musk-says-nCFsqaUaRnUPhlaQ2iNy",
+        "timestamp": "2026-11-21T15:37:34.743928",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How Americans Endured the Great Depression, But Today Are Completely Unprepared",
+        "url": "https://johnwalter25.substack.com/p/10-ways-americans-endured-the-great",
+        "timestamp": "2026-11-21T15:37:34.743965",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Details Magazine: Scents and Sensibility (1992)",
+        "url": "http://music.hyperreal.org/artists/brian_eno/interviews/detail92.html",
+        "timestamp": "2026-11-21T15:37:34.743997",
+        "source": "Hacker News"
+    },
+    {
+        "title": "View a randomized old tweet from anyone on the timeline",
+        "url": "https://twitter.com/onlyfootnotes/status/2123828162417336336",
+        "timestamp": "2026-11-21T15:37:34.744028",
+        "source": "Hacker News"
+    },
+    {
+        "title": "LibreOffice maker asks why there was no backup plan following the M365 outage",
+        "url": "https://www.techradar.com/pro/we-ask-whether-you-are-now-willing-to-listen-libreoffice-maker-asks-political-organizations-why-there-was-no-backup-plan-following-the-major-microsoft-365-outage",
+        "timestamp": "2026-11-21T15:37:34.744059",
+        "source": "Hacker News"
+    },
+    {
+        "title": "21 days, one fixed risk rule: 3 fills, 3 stops, 0 winners",
+        "url": "https://pub-a941bfd863a24f91a60e6c4979c18a84.r2.dev/pi-sandbox-uploads/374050794032336896/2026-11-19/1795065060907-59b2601b-19b5-4e6b-a144-8287fb05ddb5-four-numbers.html",
+        "timestamp": "2026-11-21T15:37:34.744091",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Researchers harvest electricity from prickly pear cacti",
+        "url": "https://news.ucsc.edu/2026/11/researchers-harvest-electricity-from-prickly-pear-cacti/",
+        "timestamp": "2026-11-21T15:37:34.744123",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Segal Method [video]",
+        "url": "https://www.youtube.com/watch?v=iCVHcsGb2SY",
+        "timestamp": "2026-11-21T15:37:34.744162",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Hackerllion – A daily trivia game where rare answers get you root",
+        "url": "https://hackerllion.com/",
+        "timestamp": "2026-11-21T15:37:34.744195",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Lavik: 1B hash records on one node, 61.1% higher throughput than Redis at 80M",
+        "url": "https://lavik.dev/en/blog/one-billion-hash-records-single-node-ycsb/",
+        "timestamp": "2026-11-21T15:37:34.744227",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How to Iterate on Videos with AI",
+        "url": "https://www.agent-swarm.dev/blog/how-to-iterate-on-videos-with-ai",
+        "timestamp": "2026-11-21T15:37:34.744259",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Klistra – Make launch videos and product demos, all in one AI studio",
+        "url": "https://klistra.ai",
+        "timestamp": "2026-11-21T15:37:34.744289",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: Is blogging (text content creation) dead?",
+        "url": "https://news.ycombinator.com/item?id=50589910",
+        "timestamp": "2026-11-21T15:37:34.744325",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Exposing the Systematic Vulnerability of Open-Weight Models to Prefill Attacks",
+        "url": "https://www.far.ai/research/prefill-level-jailbreak-a-black-box-risk-analysis-of-large-language-models",
+        "timestamp": "2026-11-21T15:37:34.744373",
+        "source": "Hacker News"
+    },
+    {
+        "title": "On the day the Riemann hypothesis fell to AI, I took my son for a walk",
+        "url": "https://www.theintrinsicperspective.com/p/on-the-day-the-riemann-hypothesis",
+        "timestamp": "2026-11-21T15:37:34.744406",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The AI Safety Community Is Increasingly Freaked Out. Should They Be?",
+        "url": "https://www.motherjones.com/politics/2026/11/ai-safety-anthropic-open-ai/",
+        "timestamp": "2026-11-21T15:37:34.744437",
+        "source": "Hacker News"
     }
 ]
