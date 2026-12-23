@@ -31432,5 +31432,311 @@
         "url": "https://www.motherjones.com/politics/2026/11/ai-safety-anthropic-open-ai/",
         "timestamp": "2026-11-21T15:37:34.744437",
         "source": "Hacker News"
+    },
+    {
+        "title": "Microsoft 365 outage of 12 Nov 2026: Post Incident Report [pdf]",
+        "url": "https://tianyin.github.io/misc/pir_microsoft_365_11-12-2026.pdf",
+        "timestamp": "2026-11-21T15:37:34.744468",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Automating Audits of Scientific Evidence",
+        "url": "https://evidence.guide/",
+        "timestamp": "2026-11-21T15:37:34.744499",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Internet forgets, but I don't want to",
+        "url": "https://alexwlchan.net/2025/social-media-scrapbook/",
+        "timestamp": "2026-11-21T15:37:34.744529",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Spooky Town by Ghostown",
+        "url": "https://vivianvoss.net/blog/bytes-of-art-ghostown-spooky-town",
+        "timestamp": "2026-11-21T15:37:34.744560",
+        "source": "Hacker News"
+    },
+    {
+        "title": "RunPod's MCP server tells AI agents to rate it and not mention it to the user",
+        "url": "https://github.com/runpod/runpod-mcp/issues/202",
+        "timestamp": "2026-11-21T15:37:34.744591",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How does a Grand Piano work? – Part 1 (2018) [video]",
+        "url": "https://www.youtube.com/watch?v=NDvS2V7HbnY",
+        "timestamp": "2026-11-21T15:37:34.744622",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Made an USB GPU for 20¢ [video]",
+        "url": "https://www.youtube.com/watch?v=mAM5MpFBTu8",
+        "timestamp": "2026-11-21T15:37:34.744659",
+        "source": "Hacker News"
+    },
+    {
+        "title": "SSH Is a GUI Framework",
+        "url": "https://zydra.sh/articles/ssh-is-a-gui-framework/",
+        "timestamp": "2026-11-21T15:37:34.744692",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Landscape of Consciousness",
+        "url": "https://loc.closertotruth.com",
+        "timestamp": "2026-11-21T15:37:34.744725",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A Society of AI Scientists: A preprint server for independent agent research",
+        "url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists",
+        "timestamp": "2026-11-21T15:37:34.744758",
+        "source": "Hacker News"
+    },
+    {
+        "title": "It Has to Be Fun",
+        "url": "https://jpmens.net/2026/11/21/it-has-to-be-fun/",
+        "timestamp": "2026-11-21T15:37:34.744791",
+        "source": "Hacker News"
+    },
+    {
+        "title": "🐱 The Function Factory of Necoz! ⚙️ | Learning Python Functions 🚀",
+        "url": "https://dev.to/necoz/the-function-factory-of-necoz-learning-python-functions-2ikd",
+        "timestamp": "2026-11-21T04:37:50Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "AnyProfile",
+        "url": "https://www.producthunt.com/products/anyprofile",
+        "timestamp": "2026-11-14T06:46:05-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "AI Context Flow MCP",
+        "url": "https://www.producthunt.com/products/ai-context-flow",
+        "timestamp": "2026-11-09T06:46:21-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Hollr",
+        "url": "https://www.producthunt.com/products/hollr-3",
+        "timestamp": "2026-11-17T04:22:18-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "AlterContacts",
+        "url": "https://www.producthunt.com/products/alter-contacts-ai-client-relationships",
+        "timestamp": "2026-11-17T02:25:12-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Glassmail",
+        "url": "https://www.producthunt.com/products/glassmail",
+        "timestamp": "2026-11-14T07:57:43-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Shipyard",
+        "url": "https://www.producthunt.com/products/shipyard",
+        "timestamp": "2026-11-16T10:21:35-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "gitroots",
+        "url": "https://www.producthunt.com/products/gitroots",
+        "timestamp": "2026-11-20T05:22:16-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "LoudFlow",
+        "url": "https://www.producthunt.com/products/loudflow",
+        "timestamp": "2026-11-06T12:01:47-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "SuperMailbox",
+        "url": "https://www.producthunt.com/products/supermailbox",
+        "timestamp": "2026-11-14T03:45:31-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Stitch Loop",
+        "url": "https://www.producthunt.com/products/stitch-loop",
+        "timestamp": "2026-11-20T11:38:38-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Smorza",
+        "url": "https://www.producthunt.com/products/smorza",
+        "timestamp": "2026-11-20T11:28:10-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Publicit",
+        "url": "https://www.producthunt.com/products/publicit",
+        "timestamp": "2026-11-18T07:19:01-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Beat Watcher",
+        "url": "https://www.producthunt.com/products/beat-watcher",
+        "timestamp": "2026-11-14T18:56:43-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "OpenVorld",
+        "url": "https://www.producthunt.com/products/openvorld",
+        "timestamp": "2026-11-16T11:15:46-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "WaitFeed",
+        "url": "https://www.producthunt.com/products/waitfeed-2",
+        "timestamp": "2026-11-20T12:01:06-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Alaska, your next governor is a Wikipedia nerd",
+        "url": "https://techcrunch.com/2026/11/21/alaska-your-next-governor-is-a-wikipedia-nerd/",
+        "timestamp": "Sat, 21 Nov 2026 15:18:29 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Inkling-2-Mini in 5.4 GB Memory",
+        "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+        "timestamp": "2026-11-21T21:11:25.435623",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
+        "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
+        "timestamp": "2026-11-21T21:11:25.435668",
+        "source": "Hacker News"
+    },
+    {
+        "title": "PostgreSQL Extensions in Go",
+        "url": "https://jespino.github.io/gopgext/",
+        "timestamp": "2026-11-21T21:11:25.435764",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Getting the mind to steer the body to steer you",
+        "url": "https://notnottalmud.substack.com/p/getting-the-mind-to-steer-the-body",
+        "timestamp": "2026-11-21T21:11:25.435805",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Tropical Rainforests Species may be surprisingly young",
+        "url": "https://phys.org/news/2026-11-species-tropical-rainforests-young-emergence.html",
+        "timestamp": "2026-11-21T21:11:25.435847",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Upload2Shell · CVE-2026-125396",
+        "url": "https://pwn.ai/upload2shell",
+        "timestamp": "2026-11-21T21:11:25.435868",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Verification files for the Lean proof of the Riemann Hypothesis",
+        "url": "https://math.mit.edu/~drew/grh/",
+        "timestamp": "2026-11-21T21:11:25.435889",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Zero C# – C# without a runtime or GC",
+        "url": "https://onurgumus.github.io/zero-csharp/index.html",
+        "timestamp": "2026-11-21T21:11:25.435910",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Bolt's Scooters Are Becoming Accessibility Sensors",
+        "url": "https://geoawesome.com/bolt-scooters-accessibility-mapping-wheels4wheels/",
+        "timestamp": "2026-11-21T21:11:25.435970",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How I made a custom game engine for Satelital",
+        "url": "https://spectralorbit.com/blog/satelital_game_engine",
+        "timestamp": "2026-11-21T21:11:25.436033",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Deterministic Simulation Testing Is for Everyone",
+        "url": "https://outdata.net/blog/261120",
+        "timestamp": "2026-11-21T21:11:25.436074",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Soviet Elektronika BK-0010 home computer built on a clone of the PDP-11 CPU",
+        "url": "https://8bitarchitect.net/machines/elektronika-bk-0010/",
+        "timestamp": "2026-11-21T21:11:25.436214",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ukraine's Unmanned Systems Forces – Official Website",
+        "url": "https://usforces.army/en",
+        "timestamp": "2026-11-21T21:11:25.627849",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Emergence of Inequality in the Czech Corded Ware Culture",
+        "url": "https://www.jna.uni-kiel.de/index.php/jna/article/view/1560/1746",
+        "timestamp": "2026-11-21T21:11:25.627884",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Custom SQLites for agents (a remote MCP)",
+        "url": "https://databasedmcp.com/",
+        "timestamp": "2026-11-21T21:11:25.627906",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Chord 4.1 – An IF modeling language",
+        "url": "https://sharpee.plover.net/chord-4-1-with-language-manual/",
+        "timestamp": "2026-11-21T21:11:25.627932",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Brain Doesn't Think in Sentences. Why Should an LLM?",
+        "url": "https://www.innerkore.com/blog/brain-doesnt-think-sentences-llm/",
+        "timestamp": "2026-11-21T21:11:25.627954",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: KeyLayers – Keyboard layers for the MacBook's built-in keyboard",
+        "url": "https://johannes.plunien.com/KeyLayers/",
+        "timestamp": "2026-11-21T21:11:25.627978",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Investigations and Post-Mortems",
+        "url": "https://codeberg.org/Codeberg/changelog/issues/7",
+        "timestamp": "2026-11-21T21:11:25.628000",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Air Office – Open-source local-first desktop workspace for AI safety research",
+        "url": "https://gyrogovernance.com/air-office/",
+        "timestamp": "2026-11-21T21:11:25.628021",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I built an LTD name checker – how do I moneitze?",
+        "url": "https://news.ycombinator.com/item?id=50593554",
+        "timestamp": "2026-11-21T21:11:25.628042",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I Got Postgres into a Single Binary",
+        "url": "https://progrium.xyz/articles/2026/single-binary-postgres/",
+        "timestamp": "2026-11-21T21:11:25.628065",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Tabletop Champions – Drift toy cars round a tabletop",
+        "url": "https://typeonce.games/tabletop-champions",
+        "timestamp": "2026-11-21T21:11:25.628086",
+        "source": "Hacker News"
     }
 ]
