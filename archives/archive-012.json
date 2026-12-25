@@ -33856,5 +33856,239 @@
         "url": "https://github.com/kunko-ai-labs/judge-audit",
         "timestamp": "2026-11-23T22:52:59.480957",
         "source": "Hacker News"
+    },
+    {
+        "title": "The Economy Is a Hostage Situation",
+        "url": "https://www.theatlantic.com/technology/2026/11/ai-hostage-economy-nvidia-huang/689552/",
+        "timestamp": "2026-11-23T22:52:59.480992",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Claude solves arithmetic analogue to P vs. NP [pdf]",
+        "url": "https://github.com/anthropics/formal-math/blob/vp-vnp/vp-vnp/paper.pdf",
+        "timestamp": "2026-11-23T22:52:59.481027",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: Is there a way to get a human at OpenAI support?",
+        "url": "https://news.ycombinator.com/item?id=50620290",
+        "timestamp": "2026-11-23T22:52:59.481062",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: Can I map all the arguments in a topic to \"approach the truth\"?",
+        "url": "https://news.ycombinator.com/item?id=50620275",
+        "timestamp": "2026-11-23T22:52:59.481102",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Understanding Colour: From Three Numbers to a Whole Theme",
+        "url": "https://dennisforbes.ca/blog/2026/11/understanding_colour/",
+        "timestamp": "2026-11-23T22:52:59.481136",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Technofeudalist Nightmare of K-12 Curricula",
+        "url": "https://www.newyorker.com/culture/progress-report/the-technofeudalist-nightmare-of-k-12-curricula",
+        "timestamp": "2026-11-23T22:52:59.481169",
+        "source": "Hacker News"
+    },
+    {
+        "title": "VP != VNP over Every Field [pdf]",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/paper.pdf",
+        "timestamp": "2026-11-23T22:52:59.481204",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Lynx: Write proofs about Erlang/Elixir programs using Lean",
+        "url": "https://github.com/josevalim/lynx",
+        "timestamp": "2026-11-23T22:52:59.481271",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Capita shares plunge 70% as boss quits after civil service pensions failure",
+        "url": "https://www.bbc.com/news/articles/c65y1qqw3kjxo",
+        "timestamp": "2026-11-23T22:52:59.481304",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: Is a college degree still necessary for a programmer?",
+        "url": "https://news.ycombinator.com/item?id=50620169",
+        "timestamp": "2026-11-23T22:52:59.481339",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Many Etsy Sellers Close Up Shop over Site's New A.I. Policy",
+        "url": "https://www.nytimes.com/2026/11/20/arts/etsy-ai-policy.html",
+        "timestamp": "2026-11-23T22:52:59.481372",
+        "source": "Hacker News"
+    },
+    {
+        "title": "News site where AI picks, writes, and publishes every story",
+        "url": "https://aitoday.it/",
+        "timestamp": "2026-11-23T22:52:59.481407",
+        "source": "Hacker News"
+    },
+    {
+        "title": "MCP Gateway: How Snap Checks Both the Person and the Agent",
+        "url": "https://eng.snap.com/mcp-gateway",
+        "timestamp": "2026-11-23T22:52:59.481442",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Game UI Database 2.0",
+        "url": "https://www.gameuidatabase.com",
+        "timestamp": "2026-11-23T22:52:59.481475",
+        "source": "Hacker News"
+    },
+    {
+        "title": "What are you Grateful for this Thanksgiving?",
+        "url": "https://dev.to/francistrdev/what-are-you-grateful-for-this-thanksgiving-4570",
+        "timestamp": "2026-11-23T14:42:00Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "The Third Cup: Change Never Sleeps",
+        "url": "https://dev.to/thethirdcup/the-third-cup-change-never-sleeps-2ldf",
+        "timestamp": "2026-11-23T07:09:21Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Can a plain table hijack an AI agent?",
+        "url": "https://dev.to/edbrdi/can-a-plain-table-hijack-an-ai-agent-2pde",
+        "timestamp": "2026-11-19T09:20:49Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Dog Translator SuperTranslator",
+        "url": "https://www.producthunt.com/products/dog-translator-supertranslator",
+        "timestamp": "2026-11-05T06:56:09-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Kopyo",
+        "url": "https://www.producthunt.com/products/kopyo",
+        "timestamp": "2026-11-22T07:35:04-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Open Source Solana Wallet",
+        "url": "https://www.producthunt.com/products/open-source-solana-wallet",
+        "timestamp": "2026-11-22T14:44:38-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "LeanTake",
+        "url": "https://www.producthunt.com/products/leantake",
+        "timestamp": "2026-11-22T04:14:55-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+        "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+        "timestamp": "Mon, 23 Nov 2026 22:05:50 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+        "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+        "timestamp": "Mon, 23 Nov 2026 22:02:05 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
+        "url": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
+        "timestamp": "Mon, 23 Nov 2026 21:47:41 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
+        "url": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
+        "timestamp": "Mon, 23 Nov 2026 21:25:42 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ",
+        "url": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
+        "timestamp": "Mon, 23 Nov 2026 20:38:53 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "‘Outrageous,’ ‘reckless,’ ‘wow’: Here’s what politicians are saying about Jensen Huang’s return to Nvidia",
+        "url": "https://techcrunch.com/2026/11/23/outrageous-reckless-wow-heres-what-politicians-are-saying-about-jensen-huangs-return-to-nvidia/",
+        "timestamp": "Mon, 23 Nov 2026 19:31:41 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
+        "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
+        "timestamp": "Mon, 23 Nov 2026 19:14:46 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
+        "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
+        "timestamp": "Mon, 23 Nov 2026 18:12:22 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
+        "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+        "timestamp": "Mon, 23 Nov 2026 17:14:23 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Meta throws out its net-zero goal — its competitors should be furious",
+        "url": "https://techcrunch.com/2026/11/23/meta-throws-out-its-net-zero-goal-its-competitors-should-be-furious/",
+        "timestamp": "Mon, 23 Nov 2026 17:13:45 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Jensen Huang isn’t out of the woods yet",
+        "url": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
+        "timestamp": "Mon, 23 Nov 2026 16:57:40 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Trump reportedly called into Nvidia board meeting to advocate for Huang’s return",
+        "url": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
+        "timestamp": "Mon, 23 Nov 2026 16:39:10 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "CrowdStrike to acquire Zscaler for $44 billion",
+        "url": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/",
+        "timestamp": "Mon, 23 Nov 2026 16:20:11 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Dutch privacy authority urges consumers not to buy ‘pervert glasses’",
+        "url": "https://techcrunch.com/2026/11/23/dutch-privacy-authority-urges-consumers-not-to-buy-pervert-glasses/",
+        "timestamp": "Mon, 23 Nov 2026 15:29:49 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Trump endorses Jensen Huang’s return to Nvidia, says US has no evidence of wrongdoing",
+        "url": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/",
+        "timestamp": "Mon, 23 Nov 2026 15:04:01 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Using Fallbacks for a Robust Front-End",
+        "url": "https://css-tricks.com/using-frontend-fallbacks/",
+        "timestamp": "Mon, 23 Nov 2026 14:21:44 +0000",
+        "source": "CSS-Tricks"
+    },
+    {
+        "title": "Dev Material Archive",
+        "url": "https://css-tricks.com/dev-material-archive/",
+        "timestamp": "Mon, 23 Nov 2026 14:18:50 +0000",
+        "source": "CSS-Tricks"
+    },
+    {
+        "title": "India's opposition storms Meta's offices to get its Instagram accounts back",
+        "url": "https://korben.info/en/india-opposition-storms-meta-offices-instagram-accounts.html",
+        "timestamp": "2026-11-24T06:52:23.397710",
+        "source": "Hacker News"
     }
 ]
