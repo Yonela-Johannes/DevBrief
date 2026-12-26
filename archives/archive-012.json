@@ -35176,5 +35176,215 @@
         "url": "https://www.producthunt.com/products/tendor",
         "timestamp": "2026-11-19T23:02:20-08:00",
         "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Finseo",
+        "url": "https://www.producthunt.com/products/finseo-ai",
+        "timestamp": "2026-11-23T08:47:25-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Juncts",
+        "url": "https://www.producthunt.com/products/juncts",
+        "timestamp": "2026-11-23T19:08:21-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to U.S. industrial might — not a champion",
+        "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
+        "timestamp": "Wed, 25 Nov 2026 00:12:02 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Trump reportedly says pardoning Jensen Huang is ‘an option’",
+        "url": "https://techcrunch.com/2026/11/24/trump-reportedly-says-pardoning-jensen-huang-is-an-option-but-that-he-doesnt-think-it-will-be-necessary/",
+        "timestamp": "Wed, 25 Nov 2026 00:10:27 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
+        "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
+        "timestamp": "Tue, 24 Nov 2026 22:27:52 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
+        "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
+        "timestamp": "Tue, 24 Nov 2026 21:48:27 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Even the best AI agents struggle with everyday life",
+        "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+        "timestamp": "Tue, 24 Nov 2026 21:33:29 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
+        "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+        "timestamp": "Tue, 24 Nov 2026 21:32:38 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
+        "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+        "timestamp": "Tue, 24 Nov 2026 21:19:52 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Dozens of oil and shipping tankers hacked in recent weeks, per report",
+        "url": "https://techcrunch.com/2026/11/24/dozens-of-oil-and-shipping-tankers-hacked-in-recent-weeks-per-report/",
+        "timestamp": "Tue, 24 Nov 2026 21:09:04 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
+        "url": "https://buttons.joshwcomeau.com/",
+        "timestamp": "2026-11-25T11:53:33.463544",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Riemann Hypothesis Proof as a Mediaeval Fantasy RPG Map",
+        "url": "https://marioschlosser.org/riemann/",
+        "timestamp": "2026-11-25T11:53:33.463579",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
+        "url": "https://gpu-demo-gallery.pages.dev/",
+        "timestamp": "2026-11-25T11:53:33.463806",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Getting old Java phones online again",
+        "url": "https://antcating.github.io/2026/11/23/getting-old-java-phones-online-again.html",
+        "timestamp": "2026-11-25T11:53:33.463845",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
+        "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
+        "timestamp": "2026-11-25T11:53:33.463862",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The short age of dragon riders",
+        "url": "https://atilloy.com/2026/11/16/the-short-age-of-dragon-riders/",
+        "timestamp": "2026-11-25T11:53:33.463879",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Windows Loudness Equalization, reverse-engineered and ported to PipeWire",
+        "url": "https://github.com/xoxorwr/pw-loudness-eq",
+        "timestamp": "2026-11-25T11:53:33.463914",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Taking over US Treasury subdomains for $3 each",
+        "url": "https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each",
+        "timestamp": "2026-11-25T11:53:33.463930",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The algebra of dependent types (2025)",
+        "url": "https://dotat.at/@/2025-05-28-types.html",
+        "timestamp": "2026-11-25T11:53:33.463965",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Shapes of Rivers",
+        "url": "https://dominicroye.github.io/shapes-of-rivers/",
+        "timestamp": "2026-11-25T11:53:33.463998",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Top open problems in mathematics ranked by LLM-assessed importance",
+        "url": "https://www.proofatlas.ai/open-problems/",
+        "timestamp": "2026-11-25T11:53:33.464062",
+        "source": "Hacker News"
+    },
+    {
+        "title": "When in Doubt, Flail About",
+        "url": "https://www.seangoedecke.com/when-in-doubt-flail-about/",
+        "timestamp": "2026-11-25T11:53:33.464078",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Serving Qwen via AWS Lambdas for fun and 80x negative profit",
+        "url": "https://noahbuilt.it/writing/qwen-on-5600-lambdas",
+        "timestamp": "2026-11-25T11:53:33.464111",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Lua for data representation (2025)",
+        "url": "https://citrons.xyz/journal/2025-07-23",
+        "timestamp": "2026-11-25T11:53:33.464127",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Turning raw air traffic control recordings into lo-fi beats",
+        "url": "https://finalapproach.fm/field-notes/how-a-track-is-made/",
+        "timestamp": "2026-11-25T11:53:33.464143",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
+        "url": "https://news.ycombinator.com/item?id=50630809",
+        "timestamp": "2026-11-25T11:53:33.464159",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A faster algorithm for extracting hexadecimal digits of π",
+        "url": "https://www.stylewarning.com/posts/faster-digit-extraction/",
+        "timestamp": "2026-11-25T11:53:33.464176",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Macrohistory in Six Facts",
+        "url": "https://basilhalperin.com/essays/macrohistory.html",
+        "timestamp": "2026-11-25T11:53:33.464193",
+        "source": "Hacker News"
+    },
+    {
+        "title": "New rewritable antimony selenide display shows an image for months without power",
+        "url": "https://tmos.org.au/news/new-rewritable-displays-can-show-an-image-for-months-without-power/",
+        "timestamp": "2026-11-25T11:53:33.464241",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Claude Code vs. Gato AI Translations: Translating a WordPress Site to 100%",
+        "url": "https://gatoaitranslations.com/blog/claude-code-vs-gato-ai-translations",
+        "timestamp": "2026-11-25T11:53:33.570999",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Educational OS fundamentals interactive tool",
+        "url": "https://claude.ai/artifact/92CFxQiGu7rarFhhtkf1e1",
+        "timestamp": "2026-11-25T11:53:33.571031",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Stop paying an LLM to re-plan the same agent task every day",
+        "url": "https://github.com/hotpath-run/hotpath/blob/main/docs/HOTPATH-EXPLAINED.md",
+        "timestamp": "2026-11-25T11:53:33.571070",
+        "source": "Hacker News"
+    },
+    {
+        "title": "700% Price Hike on DRAM in Gaming Consoles? Blame a 25-Year Cartel",
+        "url": "https://www.thebignewsletter.com/p/a-700-price-hike-on-a-key-component",
+        "timestamp": "2026-11-25T11:53:33.571093",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A Deep Dive into JVM Startup",
+        "url": "https://inside.java/2025/01/28/jvm-start-up/",
+        "timestamp": "2026-11-25T11:53:33.571110",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Agents are just string concatenation",
+        "url": "https://simmsreeve.com/blog/agents-are-just-string-concatenation/",
+        "timestamp": "2026-11-25T11:53:33.571127",
+        "source": "Hacker News"
     }
 ]
