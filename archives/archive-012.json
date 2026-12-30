@@ -40396,5 +40396,317 @@
         "url": "https://www.producthunt.com/products/heyarlo",
         "timestamp": "2026-11-28T00:54:52-08:00",
         "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "August Cyber",
+        "url": "https://www.producthunt.com/products/august-cyber",
+        "timestamp": "2026-11-29T12:28:16-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "fastn",
+        "url": "https://www.producthunt.com/products/fastn-ai",
+        "timestamp": "2026-11-25T14:27:36-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Nobody Knows My App",
+        "url": "https://www.producthunt.com/products/nobody-knows-my-app-nykma",
+        "timestamp": "2026-11-22T13:56:06-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "AEOsome",
+        "url": "https://www.producthunt.com/products/aeosome",
+        "timestamp": "2026-11-23T10:08:21-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+        "url": "https://cirg.org/statements/1/?dedupe",
+        "timestamp": "2026-11-30T23:19:10.859881",
+        "source": "Hacker News"
+    },
+    {
+        "title": "CrowdGPT – A Collaboratively Trained AI",
+        "url": "https://www.crowdgpt.net/",
+        "timestamp": "2026-11-30T23:19:10.859918",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+        "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+        "timestamp": "2026-11-30T23:19:10.859942",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Cryptanalytic result from Anthropic: paper title leaked",
+        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+        "timestamp": "2026-11-30T23:19:10.859964",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+        "url": "https://scottaaronson.blog/?p=10405",
+        "timestamp": "2026-11-30T23:19:10.859985",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Usb2shell: Root on Linux from a USB Plug-In",
+        "url": "https://usb2shell.com/",
+        "timestamp": "2026-11-30T23:19:10.860025",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "url": "https://weights-as-code.pages.dev/",
+        "timestamp": "2026-11-30T23:19:10.860044",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Behringer shuts down its German development center after 37 Years",
+        "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+        "timestamp": "2026-11-30T23:19:10.860062",
+        "source": "Hacker News"
+    },
+    {
+        "title": "We Must Pace the Frontier, Part 2",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "timestamp": "2026-11-30T23:19:10.860081",
+        "source": "Hacker News"
+    },
+    {
+        "title": "ItaliaCiv",
+        "url": "https://italiaciv.it/",
+        "timestamp": "2026-11-30T23:19:10.860100",
+        "source": "Hacker News"
+    },
+    {
+        "title": "People must remain in control of the future",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+        "timestamp": "2026-11-30T23:19:10.860118",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+        "url": "https://devicedaw.github.io/",
+        "timestamp": "2026-11-30T23:19:10.860137",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A 5090 has more transistors than existed on the planet in 1972",
+        "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+        "timestamp": "2026-11-30T23:19:10.860156",
+        "source": "Hacker News"
+    },
+    {
+        "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+        "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+        "timestamp": "2026-11-30T23:19:10.860174",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Writing a paper is no longer a signal",
+        "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+        "timestamp": "2026-11-30T23:19:10.860192",
+        "source": "Hacker News"
+    },
+    {
+        "title": "iOS on iPod Nano",
+        "url": "https://github.com/nfzerox/iOSOniPodNano",
+        "timestamp": "2026-11-30T23:19:10.860210",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Roc version 0.1.0, eight years in the making",
+        "url": "https://rtfeldman.com/roc-0.1.0",
+        "timestamp": "2026-11-30T23:19:10.860229",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+        "timestamp": "2026-11-30T23:19:10.860247",
+        "source": "Hacker News"
+    },
+    {
+        "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+        "url": "https://github.com/maam00/fujikit",
+        "timestamp": "2026-11-30T23:19:10.860266",
+        "source": "Hacker News"
+    },
+    {
+        "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+        "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+        "timestamp": "2026-11-30T23:19:10.860304",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+        "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+        "timestamp": "2026-11-30T23:19:10.860321",
+        "source": "Hacker News"
+    },
+    {
+        "title": "No WiFi on British Airways today: SSL certificate expired",
+        "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+        "timestamp": "2026-11-30T23:19:10.860339",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How to Crochet Hyperbolic Space",
+        "url": "https://crochetcoralreef.org/artscience/hyperbolicspace/",
+        "timestamp": "2026-11-30T23:19:10.860369",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A Visual Guide to Agent Harnesses",
+        "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+        "timestamp": "2026-11-30T23:19:10.860390",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How we got RCE in ARTEX",
+        "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
+        "timestamp": "2026-11-30T23:19:10.860410",
+        "source": "Hacker News"
+    },
+    {
+        "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+        "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+        "timestamp": "2026-11-30T23:19:10.860429",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+        "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+        "timestamp": "2026-11-30T23:19:10.860448",
+        "source": "Hacker News"
+    },
+    {
+        "title": "TrenTorch: Learn machine learning by building it",
+        "url": "https://trentorch.com/",
+        "timestamp": "2026-11-30T23:19:10.860466",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Nvidia Remediation Orchestrator",
+        "url": "https://github.com/dsx-ai-factory/remediation-orchestrator",
+        "timestamp": "2026-11-30T23:19:11.070794",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How Can Retries Cause an Outage? [video]",
+        "url": "https://www.youtube.com/shorts/d77qK6ixJ-U",
+        "timestamp": "2026-11-30T23:19:11.070845",
+        "source": "Hacker News"
+    },
+    {
+        "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+        "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+        "timestamp": "2026-11-30T23:19:11.070865",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: AI yahoo finance built with Neon in 2 hours",
+        "url": "https://www.moatdaily.com/",
+        "timestamp": "2026-11-30T23:19:11.070884",
+        "source": "Hacker News"
+    },
+    {
+        "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+        "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+        "timestamp": "2026-11-30T23:19:11.070903",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Anthropic announcement on the theoretical papers on lattice cryptography",
+        "url": "https://twitter.com/AnthropicAI/status/2127538548119339339",
+        "timestamp": "2026-11-30T23:19:11.070922",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Hire Your McK – I left McKinsey and built an AI version of myself",
+        "url": "https://github.com/brianlee0113/hire-your-mck",
+        "timestamp": "2026-11-30T23:19:11.070940",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Google Authenticator on iOS Crashing for Many",
+        "url": "https://support.google.com/accounts/thread/479697776/google-authenticator-ios-5-2-2-instant-crash-on-ios-27-0-and-above?hl=en",
+        "timestamp": "2026-11-30T23:19:11.070959",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Neil Postman: Five Things We Need to Know About Technological Change (1998)",
+        "url": "https://student.cs.uwaterloo.ca/~cs492/papers/neil-postman--five-things.html",
+        "timestamp": "2026-11-30T23:19:11.070981",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
+        "url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do",
+        "timestamp": "2026-11-30T23:19:11.071000",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Anthropic Papers on Lattice Attacks",
+        "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+        "timestamp": "2026-11-30T23:19:11.071018",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Amazon Launches AI-Native Docs, Sheets, Slides to Challenge Microsoft and Google",
+        "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+        "timestamp": "2026-11-30T23:19:11.071056",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Conventional Pull Requests – a spec for pull request",
+        "url": "https://conventionalpullrequest.org/en/v1.0.0-beta.1/",
+        "timestamp": "2026-11-30T23:19:11.071095",
+        "source": "Hacker News"
+    },
+    {
+        "title": "EIA: Renewables, storage added 20x capacity of fossil fuels and nuclear in 2026",
+        "url": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/",
+        "timestamp": "2026-11-30T23:19:11.071114",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Best Buy will officially sell physical media in stores again",
+        "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+        "timestamp": "2026-11-30T23:19:11.071133",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Advent of Proof 2026 Edition",
+        "url": "https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
+        "timestamp": "2026-11-30T23:19:11.071152",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Why Simon Willison isn't scared of an AI takeover [video]",
+        "url": "https://www.youtube.com/watch?v=izuAcwXLDso",
+        "timestamp": "2026-11-30T23:19:11.071170",
+        "source": "Hacker News"
+    },
+    {
+        "title": "DMARC-Report",
+        "url": "https://speechcode.com/blog/dmarc-report",
+        "timestamp": "2026-11-30T23:19:11.071189",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Jensen Huang on alignment, open models and P(doom), weeks before ouster [video]",
+        "url": "https://www.youtube.com/watch?v=Eqe_EGym_jc",
+        "timestamp": "2026-11-30T23:19:11.071208",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Opus 5.5 is the most condescending model",
+        "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
+        "timestamp": "2026-11-30T23:19:11.071247",
+        "source": "Hacker News"
     }
 ]
