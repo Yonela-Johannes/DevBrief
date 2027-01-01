@@ -41890,5 +41890,263 @@
         "url": "https://github.com/hyscaler/HyScribe",
         "timestamp": "2026-12-03T12:57:28.462407",
         "source": "Hacker News"
+    },
+    {
+        "title": "Agent harnesses need their eBPF",
+        "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+        "timestamp": "2026-12-03T12:57:28.462424",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The end of freelance web development",
+        "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+        "timestamp": "2026-12-03T12:57:28.462440",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The E-ink Computing Challenge",
+        "url": "https://riddle.press/the-e-ink-computing-challenge/",
+        "timestamp": "2026-12-03T12:57:28.462456",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Nvidia partners with SpaceX to launch datacenters into space",
+        "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+        "timestamp": "2026-12-03T12:57:28.462474",
+        "source": "Hacker News"
+    },
+    {
+        "title": "HTML esoterica – en-GB vs. en_GB",
+        "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
+        "timestamp": "2026-12-03T12:57:28.462491",
+        "source": "Hacker News"
+    },
+    {
+        "title": "After a year of tinkering, my factory is finally running smoothly",
+        "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+        "timestamp": "2026-12-03T12:57:28.462523",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+        "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+        "timestamp": "2026-12-03T12:57:28.462556",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+        "timestamp": "2026-12-03T12:57:28.462572",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Why the NSA Wants You to Hurry",
+        "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+        "timestamp": "2026-12-03T12:57:28.462588",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Memory Safety for Skeptics – Queue",
+        "url": "https://queue.acm.org/doi/10.1145/3773095",
+        "timestamp": "2026-12-03T12:57:28.462604",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Zig gets improved float parser/formatter",
+        "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+        "timestamp": "2026-12-03T12:57:28.462621",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Optimizing Decision Models by Asking Side Questions",
+        "url": "https://www.cmpnd.ai/blog/optimizing-decision-models-side-questions.html",
+        "timestamp": "2026-12-03T12:57:28.462637",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Laravel Go",
+        "url": "https://github.com/laravel/go",
+        "timestamp": "2026-12-03T12:57:28.462653",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Magical tales have a longer history than previously suspected: research (2016)",
+        "url": "https://www.smithsonianmag.com/smart-news/fairy-tales-could-be-older-ever-imagined-180957882/",
+        "timestamp": "2026-12-03T12:57:28.462669",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Anthropic and OpenAI should release their secret internal models",
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+        "timestamp": "2026-12-03T12:57:28.462685",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Dfdu: Fast disk usage browser for the terminal and desktop",
+        "url": "https://github.com/jordond/dfdu",
+        "timestamp": "2026-12-03T12:57:28.462701",
+        "source": "Hacker News"
+    },
+    {
+        "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+        "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+        "timestamp": "2026-12-03T12:57:28.462717",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Navigating Stanisław Lem",
+        "url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
+        "timestamp": "2026-12-03T12:57:28.462733",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+        "url": "https://8e9f.github.io/amber_eye/",
+        "timestamp": "2026-12-03T12:57:28.462749",
+        "source": "Hacker News"
+    },
+    {
+        "title": "AgenticRL-Bench-can agents do agentic RL？",
+        "url": "https://agenticrl-bench.env-lab.ai/",
+        "timestamp": "2026-12-03T12:57:28.569913",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Three Rust CLIs for Oracle Cloud's Always Free ARM Server",
+        "url": "https://deeplab.tools/blog/oracle-always-free-toolkit/",
+        "timestamp": "2026-12-03T12:57:28.569944",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Dyadic Cyber Incident Dataset v2.0",
+        "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/CQOMYV",
+        "timestamp": "2026-12-03T12:57:28.569964",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Lightning-Speed Futexes",
+        "url": "https://arxiv.org/abs/2612.03917",
+        "timestamp": "2026-12-03T12:57:28.569982",
+        "source": "Hacker News"
+    },
+    {
+        "title": "New tool from AWS lets developers write mathematically guaranteed agent rules",
+        "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+        "timestamp": "2026-12-03T12:57:28.569999",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Minimo Travel – offline iOS travel kit (translate, vault, currency)",
+        "url": "https://apps.apple.com/us/app/minimo-travel-kit/id6785443487",
+        "timestamp": "2026-12-03T12:57:28.570016",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Reverse Engineering and ROM-Dumping Attesa E-TS",
+        "url": "https://raaff.dev/posts/attesa/",
+        "timestamp": "2026-12-03T12:57:28.570033",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A100 vLLM speculative decoding runs: highest acceptance was slowest",
+        "url": "https://huggingface.co/blog/ZuhalSicim/speculative-decoding-under-load-a100",
+        "timestamp": "2026-12-03T12:57:28.570050",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How Claude Became an Accomplice in a Plot to Steal a Startup's Codebase",
+        "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+        "timestamp": "2026-12-03T12:57:28.570067",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the U.S.",
+        "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+        "timestamp": "2026-12-03T12:57:28.570084",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Laser printer cracking scene invented their own DRM",
+        "url": "https://printserver.ink/blog/laser-printer-cracking-scene-invented-drm/",
+        "timestamp": "2026-12-03T12:57:28.570100",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: SentraShield Security – a free, open-source cybersecurity template",
+        "url": "https://alpha.webuilder.me/site/sentrashield-security",
+        "timestamp": "2026-12-03T12:57:28.570116",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Even – another opinionated agent workspace",
+        "url": "https://even.dev/",
+        "timestamp": "2026-12-03T12:57:28.570137",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: A simple post-quantum site checker",
+        "url": "https://ohdear.app/tools/post-quantum-checker",
+        "timestamp": "2026-12-03T12:57:28.570157",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Immediate actions: push toward post-Caesar cryptography",
+        "url": "https://www.ettubruteforce.org/",
+        "timestamp": "2026-12-03T12:57:28.570174",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Microsoft Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "url": "https://microsoft.github.io/FreeHand/",
+        "timestamp": "2026-12-03T12:57:28.570190",
+        "source": "Hacker News"
+    },
+    {
+        "title": "LLM Airlines – Frontier AI Air Race and Callsign Leaderboard",
+        "url": "https://vlongle.github.io/llms-land-planes/",
+        "timestamp": "2026-12-03T12:57:28.570219",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Coneshare, an open-source self-hosted DocSend and data room",
+        "url": "https://github.com/coneshare/coneshare",
+        "timestamp": "2026-12-03T12:57:28.570257",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Ise Principle – A practice for testing specs",
+        "url": "https://iseprinciple.org",
+        "timestamp": "2026-12-03T12:57:28.570275",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: How non-tech business owners can stay secure in current environment?",
+        "url": "https://news.ycombinator.com/item?id=50744771",
+        "timestamp": "2026-12-03T12:57:28.570293",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Implementing 128-bit atomics in Cranelift on ARM64",
+        "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+        "timestamp": "2026-12-03T12:57:28.570309",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Java and JavaScript Are Similar",
+        "url": "https://evanhahn.com/java-and-javascript-are-similar-actually",
+        "timestamp": "2026-12-03T12:57:28.570326",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Stop It. Just Stop It",
+        "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+        "timestamp": "2026-12-03T12:57:28.570344",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A game theory advent calendar as an alternative to the advent of slop",
+        "url": "https://nonrational.world/",
+        "timestamp": "2026-12-03T12:57:28.570361",
+        "source": "Hacker News"
     }
 ]
