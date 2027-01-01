@@ -42148,5 +42148,407 @@
         "url": "https://nonrational.world/",
         "timestamp": "2026-12-03T12:57:28.570361",
         "source": "Hacker News"
+    },
+    {
+        "title": "CSVA – Decoupled real-time voice loop using LFM3-Omni and Qwen 2.5 on a 16GB GPU",
+        "url": "https://github.com/Recaperare/lfm3-cognitive-shunt",
+        "timestamp": "2026-12-03T12:57:28.570377",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Laravel Rust",
+        "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+        "timestamp": "2026-12-03T12:57:28.570393",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Bitcoin plunges 13% as quantum security worries grow",
+        "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+        "timestamp": "2026-12-03T12:57:28.570409",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How Much Would It Cost to Replace RSA Encryption?",
+        "url": "https://www.thepricer.org/how-much-would-it-cost-to-replace-rsa-encryption/",
+        "timestamp": "2026-12-03T12:57:28.570426",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Create a Chatbot with Google Generative AI and Quarkus",
+        "url": "https://www.loicmathieu.fr/wordpress/informatique/create-a-chatbot-with-google-generative-ai-and-quarkus/",
+        "timestamp": "2026-12-03T12:57:28.570442",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Self-hosted Buf-compatible Protobuf registry",
+        "url": "https://github.com/lynicis/hasir",
+        "timestamp": "2026-12-03T12:57:28.570459",
+        "source": "Hacker News"
+    },
+    {
+        "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
+        "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
+        "timestamp": "2026-12-02T17:50:13Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
+        "url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
+        "timestamp": "2026-12-02T13:12:41Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "The Third Cup: A Place to Land",
+        "url": "https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec",
+        "timestamp": "2026-12-03T09:14:18Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+        "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+        "timestamp": "2026-11-28T19:08:58Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
+        "url": "https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k",
+        "timestamp": "2026-11-29T15:10:00Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Dev Insights and Predictions and their Relevance",
+        "url": "https://dev.to/ingosteinke/dev-insights-and-predictions-and-their-relevance-ai2",
+        "timestamp": "2026-11-30T11:19:40Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "TorchTPU Performance: Execution Modes, XProf and Pallas Kernels",
+        "url": "https://dev.to/gde/torchtpu-performance-execution-modes-xprof-and-pallas-kernels-5995",
+        "timestamp": "2026-12-01T00:26:15Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
+        "url": "https://dev.to/gde/the-torchtpu-book-a-free-guide-to-pytorch-on-cloud-tpu-with-numbers-you-can-check-28cj",
+        "timestamp": "2026-12-02T03:22:30Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
+        "url": "https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa",
+        "timestamp": "2026-11-30T15:11:00Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Can AI agents maintain our software architecture documentation?",
+        "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
+        "timestamp": "2026-11-28T19:36:20Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught us",
+        "url": "https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f",
+        "timestamp": "2026-12-01T22:01:53Z",
+        "source": "Dev.to"
+    },
+    {
+        "title": "athletedata MCP",
+        "url": "https://www.producthunt.com/products/athletedata-mcp",
+        "timestamp": "2026-11-30T09:14:23-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "hiCreator",
+        "url": "https://www.producthunt.com/products/hicreator",
+        "timestamp": "2026-11-23T00:40:08-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Faraday for iPhone",
+        "url": "https://www.producthunt.com/products/faraday-4",
+        "timestamp": "2026-11-30T03:48:15-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Eevi",
+        "url": "https://www.producthunt.com/products/eevi",
+        "timestamp": "2026-12-01T08:01:00-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "CreateOS Sandbox OSS",
+        "url": "https://www.producthunt.com/products/createos",
+        "timestamp": "2026-12-01T07:12:25-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Wiro AI",
+        "url": "https://www.producthunt.com/products/wiro-ai",
+        "timestamp": "2026-11-20T18:07:31-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "BiteBye",
+        "url": "https://www.producthunt.com/products/bitebye",
+        "timestamp": "2026-06-01T13:26:38-07:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Waku Agent",
+        "url": "https://www.producthunt.com/products/waku-one",
+        "timestamp": "2026-12-02T12:23:15-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "SPHEREx Space",
+        "url": "https://www.producthunt.com/products/spherex-space",
+        "timestamp": "2026-11-15T14:09:32-08:00",
+        "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+        "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+        "timestamp": "Thu, 03 Dec 2026 11:00:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+        "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+        "timestamp": "Thu, 03 Dec 2026 05:00:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "timestamp": "Thu, 03 Dec 2026 02:10:36 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+        "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+        "timestamp": "Thu, 03 Dec 2026 01:44:59 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+        "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+        "timestamp": "Wed, 02 Dec 2026 22:44:41 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+        "timestamp": "Wed, 02 Dec 2026 21:42:03 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+        "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+        "timestamp": "Wed, 02 Dec 2026 21:41:32 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+        "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+        "timestamp": "Wed, 02 Dec 2026 20:53:33 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "timestamp": "Wed, 02 Dec 2026 20:46:53 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Flock to lay off 28% of its staff",
+        "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+        "timestamp": "Wed, 02 Dec 2026 19:39:10 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "timestamp": "Wed, 02 Dec 2026 19:29:16 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+        "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+        "timestamp": "Wed, 02 Dec 2026 19:10:51 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+        "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+        "timestamp": "Wed, 02 Dec 2026 19:08:06 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
+        "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+        "timestamp": "Wed, 02 Dec 2026 18:35:45 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+        "timestamp": "Wed, 02 Dec 2026 17:02:00 +0000",
+        "source": "TechCrunch"
+    },
+    {
+        "title": "Expanded Font Fallbacks",
+        "url": "https://css-tricks.com/expanded-font-fallbacks/",
+        "timestamp": "Wed, 02 Dec 2026 15:03:43 +0000",
+        "source": "CSS-Tricks"
+    },
+    {
+        "title": "Keeping HTTPS Connections Safe in Chrome",
+        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+        "timestamp": "2026-12-04T08:16:36.559494",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Intellectual Debt After Generative AI",
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "timestamp": "2026-12-04T08:16:36.559557",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+        "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+        "timestamp": "2026-12-04T08:16:36.559599",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I quit big tech to build with AI",
+        "url": "https://drawsolve.com/blog/building-with-ai",
+        "timestamp": "2026-12-04T08:16:36.559637",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How far behind are open-weight models?",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "timestamp": "2026-12-04T08:16:36.559674",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Rex is now available to everyone",
+        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "timestamp": "2026-12-04T08:16:36.559710",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+        "timestamp": "2026-12-04T08:16:36.559744",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "timestamp": "2026-12-04T08:16:36.559779",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Post-quantum key exchange in Tailscale v1.106",
+        "url": "https://tailscale.com/blog/pqc-key-exchange",
+        "timestamp": "2026-12-04T08:16:36.559847",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Future of Software Is Open Source",
+        "url": "https://bexx.io/post/future-of-software-is-open-source/",
+        "timestamp": "2026-12-04T08:16:36.559881",
+        "source": "Hacker News"
+    },
+    {
+        "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "timestamp": "2026-12-04T08:16:36.559916",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Laravel for COBOL",
+        "url": "https://github.com/pihedy/laravel-cobol",
+        "timestamp": "2026-12-04T08:16:36.559951",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Prelude 9B open European model",
+        "url": "https://openeurollm.eu/blog/prelude-announcement",
+        "timestamp": "2026-12-04T08:16:36.559986",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Am I a developer or just a good Googler? (2013)",
+        "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+        "timestamp": "2026-12-04T08:16:36.560019",
+        "source": "Hacker News"
+    },
+    {
+        "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+        "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+        "timestamp": "2026-12-04T08:16:36.560053",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+        "url": "https://github.com/adriantips/boltossource",
+        "timestamp": "2026-12-04T08:16:36.560085",
+        "source": "Hacker News"
+    },
+    {
+        "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+        "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+        "timestamp": "2026-12-04T08:16:36.560117",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+        "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+        "timestamp": "2026-12-04T08:16:36.560150",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Launching S3 Wormhole",
+        "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+        "timestamp": "2026-12-04T08:16:36.560183",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+        "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+        "timestamp": "2026-12-04T08:16:36.560214",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Fingerprinting Chess Players by Their Move Timings",
+        "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+        "timestamp": "2026-12-04T08:16:36.560246",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+        "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+        "timestamp": "2026-12-04T08:16:36.560278",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Flux 3.1 Image",
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "timestamp": "2026-12-04T08:16:36.560309",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Honeypots that hack the hacking agent back",
+        "url": "https://github.com/NebuSec/ArtexPot",
+        "timestamp": "2026-12-04T08:16:36.560340",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+        "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+        "timestamp": "2026-12-04T08:16:36.560405",
+        "source": "Hacker News"
     }
 ]
