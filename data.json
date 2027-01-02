@@ -1,275 +1,5 @@
 [
     {
-        "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-        "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
-        "timestamp": "Thu, 03 Dec 2026 18:00:00 +0000",
-        "source": "TechCrunch"
-    },
-    {
-        "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
-        "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
-        "timestamp": "Thu, 03 Dec 2026 17:40:44 +0000",
-        "source": "TechCrunch"
-    },
-    {
-        "title": "translate3d()",
-        "url": "https://css-tricks.com/almanac/functions/t/translate3d/",
-        "timestamp": "Thu, 03 Dec 2026 16:26:16 +0000",
-        "source": "CSS-Tricks"
-    },
-    {
-        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "url": "https://an.dywa.ng/ecc.html",
-        "timestamp": "2026-12-04T17:09:41.202754",
-        "source": "Hacker News"
-    },
-    {
-        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-        "url": "https://cleanyour.tv",
-        "timestamp": "2026-12-04T17:09:41.202799",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Wax: A User-Friendly Syntax for WebAssembly",
-        "url": "https://tarides.com/blog/2026-11-26-wax/",
-        "timestamp": "2026-12-04T17:09:41.202824",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Got PQC?",
-        "url": "https://www.gotpqc.com",
-        "timestamp": "2026-12-04T17:09:41.202849",
-        "source": "Hacker News"
-    },
-    {
-        "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-        "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-        "timestamp": "2026-12-04T17:09:41.202872",
-        "source": "Hacker News"
-    },
-    {
-        "title": "HN Jobs Trends",
-        "url": "https://hnjobs.mathieularose.com/",
-        "timestamp": "2026-12-04T17:09:41.202906",
-        "source": "Hacker News"
-    },
-    {
-        "title": "How I almost found the eMudhra d=4 Private Key",
-        "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-        "timestamp": "2026-12-04T17:09:41.202928",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-        "timestamp": "2026-12-04T17:09:41.202950",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
-        "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
-        "timestamp": "2026-12-04T17:09:41.202971",
-        "source": "Hacker News"
-    },
-    {
-        "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-        "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-        "timestamp": "2026-12-04T17:09:41.202991",
-        "source": "Hacker News"
-    },
-    {
-        "title": "An OS with no threads: The Actor Model",
-        "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-        "timestamp": "2026-12-04T17:09:41.203012",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
-        "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-        "timestamp": "2026-12-04T17:09:41.203032",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The spectrum between coding and vibe coding",
-        "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-        "timestamp": "2026-12-04T17:09:41.203074",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-        "timestamp": "2026-12-04T17:09:41.203094",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Avoiding embarrassment is getting expensive",
-        "url": "https://tornikeo.com/avoiding-embarrassment/",
-        "timestamp": "2026-12-04T17:09:41.203113",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Where Does the Fourier Transform Come From?",
-        "url": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/",
-        "timestamp": "2026-12-04T17:09:41.203133",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-        "url": "https://github.com/weavon/weavon",
-        "timestamp": "2026-12-04T17:09:41.203154",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Why Aren't We Working Less?",
-        "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
-        "timestamp": "2026-12-04T17:09:41.203394",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Icewind Dale",
-        "url": "https://www.filfre.net/2026/12/icewind-dale/",
-        "timestamp": "2026-12-04T17:09:41.256549",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Economics of Programming Are Shifting",
-        "url": "https://tanstack.com/blog/introducing-tanstack-oracles",
-        "timestamp": "2026-12-04T17:09:41.256585",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Find every host that Chrome's P-256 CA distrust will break",
-        "url": "https://sslboard.com/chrome-p256-check/",
-        "timestamp": "2026-12-04T17:09:41.256609",
-        "source": "Hacker News"
-    },
-    {
-        "title": "King Charles and tech giants set out principles for human-centred AI",
-        "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/",
-        "timestamp": "2026-12-04T17:09:41.256631",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Navigating partnership with AI agents and assistants",
-        "url": "https://brandonwooding.com/blog/navigating-partnership-with-ai-agents",
-        "timestamp": "2026-12-04T17:09:41.256652",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: YourAITimelines: AI and math timelines vs. public benchmarks",
-        "url": "https://youraitimelines.com/",
-        "timestamp": "2026-12-04T17:09:41.256673",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The Perils of Rewriting, Redux (Canonical Edition)",
-        "url": "https://irreal.org/blog/?p=14259",
-        "timestamp": "2026-12-04T17:09:41.256693",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: My little VHS digitization project that turned into a family archive",
-        "url": "https://tapesplit.org",
-        "timestamp": "2026-12-04T17:09:41.256715",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Chained monkeys filmed picking coconuts prompts calls for Thai canned milk ban",
-        "url": "https://www.theguardian.com/world/2026/dec/04/monkey-labour-peta-consumer-ban-thai-canned-coconut-milk",
-        "timestamp": "2026-12-04T17:09:41.256735",
-        "source": "Hacker News"
-    },
-    {
-        "title": "What SWE benchmarks tell us about agentic development, and what they don't",
-        "url": "https://cohesive.sh/library/articles/verify-to-trust/",
-        "timestamp": "2026-12-04T17:09:41.256758",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
-        "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
-        "timestamp": "2026-12-04T17:09:41.256779",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Show HN: Are we post-quantum? Check your site's TLS",
-        "url": "https://arewepostquantum.com/",
-        "timestamp": "2026-12-04T17:09:41.256800",
-        "source": "Hacker News"
-    },
-    {
-        "title": "A 30ft Wall of Trash Looms in the Mojave Desert. Why Won't Anyone Clean It Up?",
-        "url": "https://www.propublica.org/article/illegal-dumping-adobe-mountain-three-sisters-california-enforcement",
-        "timestamp": "2026-12-04T17:09:41.256820",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Malaysia increased load connection charge for new datacenters by 10x",
-        "url": "https://theedgemalaysia.com/node/828425",
-        "timestamp": "2026-12-04T17:09:41.256841",
-        "source": "Hacker News"
-    },
-    {
-        "title": "When Verification Is Not Agreement: Cross-Agent LLM-to-Dafny Formalization",
-        "url": "https://arxiv.org/abs/2611.07073",
-        "timestamp": "2026-12-04T17:09:41.256860",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Experiential Labs (S26) acquires Helicone (W23)",
-        "url": "https://www.experientiallabs.ai/blog/observability-and-helicone",
-        "timestamp": "2026-12-04T17:09:41.256891",
-        "source": "Hacker News"
-    },
-    {
-        "title": "For young Seattleites, weed is the new wine",
-        "url": "https://www.seattletimes.com/seattle-news/data/for-young-seattleites-weed-is-the-new-wine/",
-        "timestamp": "2026-12-04T17:09:41.256912",
-        "source": "Hacker News"
-    },
-    {
-        "title": "The Much-Criticized UN Cybercrime Convention Could Get Worse",
-        "url": "https://www.lawfaremedia.org/article/the-much-criticized-un-cybercrime-convention-could-get-worse",
-        "timestamp": "2026-12-04T17:09:41.256934",
-        "source": "Hacker News"
-    },
-    {
-        "title": "PQC at bunny.net and what Chrome's certificate change means for you",
-        "url": "https://bunny.net/blog/post-quantum-cryptography-at-bunny-net-and-what-chromes-certificate-change-means-for-you/",
-        "timestamp": "2026-12-04T17:09:41.256955",
-        "source": "Hacker News"
-    },
-    {
-        "title": "China's AI entrepreneurs are trying to leave the country",
-        "url": "https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
-        "timestamp": "2026-12-04T17:09:41.256975",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Self host Workers and Durable Objects with workerd clustering",
-        "url": "https://developers.cloudflare.com/changelog/post/2026-12-03-workerd-self-hosted-durable-objects/",
-        "timestamp": "2026-12-04T17:09:41.256996",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Rethinking agent harnesses in the age of frontier models",
-        "url": "https://shivam.dev/blog/augmentative-scaffolding",
-        "timestamp": "2026-12-04T17:09:41.257017",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Software, mathematics, and the occasional job interview",
-        "url": "https://kbr.is-a.dev/comics/",
-        "timestamp": "2026-12-04T17:09:41.257038",
-        "source": "Hacker News"
-    },
-    {
-        "title": "Cybersecurity for Web Apps in 2027",
-        "url": "https://www.speedshop.co/blog/cybersecurity-and-ai/",
-        "timestamp": "2026-12-04T17:09:41.257080",
-        "source": "Hacker News"
-    },
-    {
         "title": "Show HN: Mechy",
         "url": "https://twitter.com/farevalo27/status/2128891951617323027",
         "timestamp": "2026-12-04T17:09:41.257102",
@@ -29998,5 +29728,275 @@
         "url": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
         "timestamp": "Thu, 31 Dec 2026 09:00:00 GMT",
         "source": "Articles on Smashing Magazine — For Web Designers And Developers"
+    },
+    {
+        "title": "Ask HN: What tools are you using to avoid AI lock in?",
+        "url": "https://news.ycombinator.com/item?id=51147014",
+        "timestamp": "2027-01-02T01:40:04.390126",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+        "url": "https://ooopsie.dev/",
+        "timestamp": "2027-01-02T01:40:04.390224",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Vim flaw allows Linux, macOS command execution when opening files",
+        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+        "timestamp": "2027-01-02T01:40:04.390261",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Detecting speech without AI in just 18 KiB of C",
+        "url": "https://arxiv.org/abs/2612.49265",
+        "timestamp": "2027-01-02T01:40:04.390332",
+        "source": "Hacker News"
+    },
+    {
+        "title": "OpenAudible Has Been Discontinued",
+        "url": "https://openaudible.org/",
+        "timestamp": "2027-01-02T01:40:04.390434",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Is there anything left in the dream of cold fusion?",
+        "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+        "timestamp": "2027-01-02T01:40:04.390467",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Outperforming Rust's HashMap with 300 Lines of C",
+        "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+        "timestamp": "2027-01-02T01:40:04.390500",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+        "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+        "timestamp": "2027-01-02T01:40:04.390534",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: What hidden gems did you ship in 2026?",
+        "url": "https://news.ycombinator.com/item?id=51144935",
+        "timestamp": "2027-01-02T01:40:04.390567",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+        "url": "https://www.heliosinc.ai/engineer",
+        "timestamp": "2027-01-02T01:40:04.390633",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
+        "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
+        "timestamp": "2027-01-02T01:40:04.390730",
+        "source": "Hacker News"
+    },
+    {
+        "title": "6K Monitors",
+        "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+        "timestamp": "2027-01-02T01:40:04.390826",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: Print magazines worth supporting?",
+        "url": "https://news.ycombinator.com/item?id=51149801",
+        "timestamp": "2027-01-02T01:40:04.390859",
+        "source": "Hacker News"
+    },
+    {
+        "title": "2026 Letter",
+        "url": "https://danwang.co/2026-letter/",
+        "timestamp": "2027-01-02T01:40:04.390891",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Forest Trail",
+        "url": "https://foresttrail.pages.dev/",
+        "timestamp": "2027-01-02T01:40:04.390988",
+        "source": "Hacker News"
+    },
+    {
+        "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+        "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+        "timestamp": "2027-01-02T01:40:04.391020",
+        "source": "Hacker News"
+    },
+    {
+        "title": "How to squeeze a ballet into 64KiB",
+        "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
+        "timestamp": "2027-01-02T01:40:04.391067",
+        "source": "Hacker News"
+    },
+    {
+        "title": "U.S. and Israel launch major new attack on Iran",
+        "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414",
+        "timestamp": "2027-01-02T01:40:04.605538",
+        "source": "Hacker News"
+    },
+    {
+        "title": "AI Has Dehumanized Me",
+        "url": "https://news.ycombinator.com/item?id=51154938",
+        "timestamp": "2027-01-02T01:40:04.605589",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Elephant-1, a 123M model with 1M context and 512 bytes/token KV cache",
+        "url": "https://github.com/francozanardi/elephant",
+        "timestamp": "2027-01-02T01:40:04.605633",
+        "source": "Hacker News"
+    },
+    {
+        "title": "StatementToAny",
+        "url": "https://statementtoany.com/",
+        "timestamp": "2027-01-02T01:40:04.605670",
+        "source": "Hacker News"
+    },
+    {
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "timestamp": "2027-01-02T01:40:04.605706",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Mochi – free, offline dictation for Windows and Mac, written in Blood",
+        "url": "https://github.com/hatif03/mochi",
+        "timestamp": "2027-01-02T01:40:04.605749",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Ask HN: Why is Hacker News suppressing news critical of Anthropic?",
+        "url": "https://news.ycombinator.com/item?id=51154811",
+        "timestamp": "2027-01-02T01:40:04.605785",
+        "source": "Hacker News"
+    },
+    {
+        "title": "I still prefer paper statements",
+        "url": "https://b3n.org/why-i-still-prefer-paper-statements/",
+        "timestamp": "2027-01-02T01:40:04.605819",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A man who walked around Japan – and then from China to Vietnam",
+        "url": "https://walkingtheworld.substack.com/p/the-man-who-walked-around-japan-and",
+        "timestamp": "2027-01-02T01:40:04.605857",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A.I. Coaxes Us to Turn Off Our Brains. We May Not Be Able to Turn Them Back On",
+        "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+        "timestamp": "2027-01-02T01:40:04.605892",
+        "source": "Hacker News"
+    },
+    {
+        "title": "What's New in Pandas 3.0: Expressions, Copy-on-Write, and Faster Strings",
+        "url": "https://codecut.ai/pandas-3-whats-new/",
+        "timestamp": "2027-01-02T01:40:04.605925",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Findex – Computer Ads from the Past",
+        "url": "https://computeradsfromthepast.substack.com/p/findex",
+        "timestamp": "2027-01-02T01:40:04.605958",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Anthropic Situation Was Bad It Just Got Worse [video]",
+        "url": "https://www.youtube.com/watch?v=HGkvIC_IU-8",
+        "timestamp": "2027-01-02T01:40:04.606021",
+        "source": "Hacker News"
+    },
+    {
+        "title": "US and Israel Striking Iran on Jan 1",
+        "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t",
+        "timestamp": "2027-01-02T01:40:04.606069",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Pixel 6a running mainline Linux 7.3 with full hardware support",
+        "url": "https://github.com/lava/omamobile/tree/pixel6a",
+        "timestamp": "2027-01-02T01:40:04.606104",
+        "source": "Hacker News"
+    },
+    {
+        "title": "NeoMag – Heavy-Load Mechanical-Magnetic Mounting Architecture IP ($6–$9 BOM)",
+        "url": "https://github.com/cvanepps21-netizen/neomag-ip-acquisition",
+        "timestamp": "2027-01-02T01:40:04.606136",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A Brief History of Modern AI Systems",
+        "url": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+        "timestamp": "2027-01-02T01:40:04.606168",
+        "source": "Hacker News"
+    },
+    {
+        "title": "The Steve Jobs Roll Your Own Calculator Construction Set",
+        "url": "https://www.folklore.org/Calculator_Construction_Set.html",
+        "timestamp": "2027-01-02T01:40:04.606200",
+        "source": "Hacker News"
+    },
+    {
+        "title": "DiscordX a governor for Discord that can save up 55% of Discord Memory",
+        "url": "https://github.com/jx-0-rx/DiscordX",
+        "timestamp": "2027-01-02T01:40:04.606232",
+        "source": "Hacker News"
+    },
+    {
+        "title": "US Seizes $475M in Iranian Regime Cryptocurrency",
+        "url": "https://www.voanews.com/a/persian-voanews-terror-victims-compensation/8242678.html",
+        "timestamp": "2027-01-02T01:40:04.606267",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Australia's Economy Is Faltering and Fears of Recession Are Growing",
+        "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+        "timestamp": "2027-01-02T01:40:04.606299",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Systemd's Security Model Documented with What Constitutes a Security Issue",
+        "url": "https://www.phoronix.com/news/systemd-Security-Model",
+        "timestamp": "2027-01-02T01:40:04.606331",
+        "source": "Hacker News"
+    },
+    {
+        "title": "A Hash Table for Data-Intensive Work",
+        "url": "https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/",
+        "timestamp": "2027-01-02T01:40:04.606362",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Steam On Linux Ends 2026 With 4.4% Marketshare",
+        "url": "https://www.phoronix.com/news/Steam-Survey-December-2026",
+        "timestamp": "2027-01-02T01:40:04.606394",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC from 1983",
+        "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
+        "timestamp": "2027-01-02T01:40:04.606457",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Open source should be more open in the age of AI",
+        "url": "https://www.monicahq.com/en/blog/open-source-should-be-more-open/",
+        "timestamp": "2027-01-02T01:40:04.606490",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Delta, ARM64 only experimental WASM runtime",
+        "url": "https://github.com/ziggy42/delta",
+        "timestamp": "2027-01-02T01:40:04.606523",
+        "source": "Hacker News"
+    },
+    {
+        "title": "Testing a sign-up flow with a real screen reader and an AI agent [video]",
+        "url": "https://www.youtube.com/watch?v=9fbYSfMysC8",
+        "timestamp": "2027-01-02T01:40:04.606557",
+        "source": "Hacker News"
     }
 ]
